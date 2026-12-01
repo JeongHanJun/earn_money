@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T20:01:31.309955+00:00",
+  "fetched_at": "2026-12-01T21:01:36.321793+00:00",
   "data": {
     "country_code": "tw",
     "country_name": "대만",
@@ -7,36 +7,66 @@
     "google_trends": [
       {
         "rank": 1,
+        "keyword": "tesla",
+        "traffic": "100+",
+        "pub_date": "2026-12-01T20:50:00+00:00",
+        "articles": []
+      },
+      {
+        "rank": 2,
         "keyword": "chanel",
         "traffic": "100+",
         "pub_date": "2026-12-01T17:50:00+00:00",
         "articles": []
       },
       {
-        "rank": 2,
+        "rank": 3,
         "keyword": "米高肯恩",
         "traffic": "1000+",
         "pub_date": "2026-12-01T17:20:00+00:00",
         "articles": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "keyword": "michael caine",
         "traffic": "2000+",
         "pub_date": "2026-12-01T17:10:00+00:00",
         "articles": []
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "keyword": "供水",
+        "traffic": "100+",
+        "pub_date": "2026-12-01T16:20:00+00:00",
+        "articles": [
+          {
+            "title": "快儲水！12/8起連停23小時 影響路段、供水站一覽",
+            "url": "https://tw.news.yahoo.com/%E5%BF%AB%E5%84%B2%E6%B0%B4-12-8%E8%B5%B7%E9%80%A3%E5%81%9C23%E5%B0%8F%E6%99%82-%E5%BD%B1%E9%9F%BF%E8%B7%AF%E6%AE%B5-%E4%BE%9B%E6%B0%B4%E7%AB%99-141800683.html",
+            "source": "Yahoo新聞"
+          },
+          {
+            "title": "12/8板橋7313戶大停水 長達23小時、5 處供水站位置一次看",
+            "url": "https://cnews.com.tw/248261201a02/",
+            "source": "匯流新聞網"
+          },
+          {
+            "title": "新北板橋部分地區 12/8至12/9停水",
+            "url": "https://news.ltn.com.tw/news/life/breakingnews/5659103",
+            "source": "自由時報"
+          }
+        ]
+      },
+      {
+        "rank": 6,
         "keyword": "謝立功",
         "traffic": "100+",
         "pub_date": "2026-12-01T16:10:00+00:00",
         "articles": []
       },
       {
-        "rank": 5,
+        "rank": 7,
         "keyword": "寒流",
-        "traffic": "1000+",
+        "traffic": "2000+",
         "pub_date": "2026-12-01T15:20:00+00:00",
         "articles": [
           {
@@ -57,30 +87,7 @@
         ]
       },
       {
-        "rank": 6,
-        "keyword": "coco都可",
-        "traffic": "500+",
-        "pub_date": "2026-12-01T15:20:00+00:00",
-        "articles": [
-          {
-            "title": "星巴克連3天「大杯飲品半價」！ CoCo都可咖啡買1送1",
-            "url": "https://tw.news.yahoo.com/%E6%98%9F%E5%B7%B4%E5%85%8B%E9%80%A33%E5%A4%A9-%E5%A4%A7%E6%9D%AF%E9%A3%B2%E5%93%81%E5%8D%8A%E5%83%B9-coco%E9%83%BD%E5%8F%AF%E5%92%96%E5%95%A1%E8%B2%B71%E9%80%811-001500923.html",
-            "source": "Yahoo新聞"
-          },
-          {
-            "title": "星巴克熊寶寶換上羽絨冬裝！大熊還揹迷你斜背包、全台僅兩門市首賣",
-            "url": "https://istyle.ltn.com.tw/article/41772",
-            "source": "自由時報"
-          },
-          {
-            "title": "星巴克12/2香烤蘋果那堤回歸、草莓蜜桃茶登場！羽絨Bearista熊與台北限定提袋亮相",
-            "url": "https://travel.yam.com/article/141768",
-            "source": "輕旅行"
-          }
-        ]
-      },
-      {
-        "rank": 7,
+        "rank": 8,
         "keyword": "彭金隆",
         "traffic": "200+",
         "pub_date": "2026-12-01T15:20:00+00:00",
@@ -103,9 +110,32 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 9,
+        "keyword": "coco都可",
+        "traffic": "500+",
+        "pub_date": "2026-12-01T15:20:00+00:00",
+        "articles": [
+          {
+            "title": "星巴克連3天「大杯飲品半價」！ CoCo都可咖啡買1送1",
+            "url": "https://tw.news.yahoo.com/%E6%98%9F%E5%B7%B4%E5%85%8B%E9%80%A33%E5%A4%A9-%E5%A4%A7%E6%9D%AF%E9%A3%B2%E5%93%81%E5%8D%8A%E5%83%B9-coco%E9%83%BD%E5%8F%AF%E5%92%96%E5%95%A1%E8%B2%B71%E9%80%811-001500923.html",
+            "source": "Yahoo新聞"
+          },
+          {
+            "title": "星巴克熊寶寶換上羽絨冬裝！大熊還揹迷你斜背包、全台僅兩門市首賣",
+            "url": "https://istyle.ltn.com.tw/article/41772",
+            "source": "自由時報"
+          },
+          {
+            "title": "星巴克12/2香烤蘋果那堤回歸、草莓蜜桃茶登場！羽絨Bearista熊與台北限定提袋亮相",
+            "url": "https://travel.yam.com/article/141768",
+            "source": "輕旅行"
+          }
+        ]
+      },
+      {
+        "rank": 10,
         "keyword": "spacex 股票",
-        "traffic": "200+",
+        "traffic": "500+",
         "pub_date": "2026-12-01T15:10:00+00:00",
         "articles": [
           {
@@ -119,39 +149,9 @@
             "source": "經濟日報"
           },
           {
-            "title": "SpaceX併特斯拉接近達成協議 WSJ：最快年底敲定",
-            "url": "https://stock.ltn.com.tw/article/tzvzh4nbw61v",
-            "source": "自由時報"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "keyword": "be stock",
-        "traffic": "100+",
-        "pub_date": "2026-12-01T15:10:00+00:00",
-        "articles": []
-      },
-      {
-        "rank": 10,
-        "keyword": "曾峻岳",
-        "traffic": "1000+",
-        "pub_date": "2026-12-01T15:00:00+00:00",
-        "articles": [
-          {
-            "title": "MLB／韓籍重砲旅美夢恐破滅？美媒爆乏人問津 亞洲選手拚簽約剩曾峻岳",
-            "url": "https://tw.sports.yahoo.com/news/mlb-%E9%9F%93%E7%B1%8D%E9%87%8D%E7%A0%B2%E6%97%85%E7%BE%8E%E5%A4%A2%E6%81%90%E7%A0%B4%E6%BB%85-%E7%BE%8E%E5%AA%92%E7%88%86%E4%B9%8F%E4%BA%BA%E5%95%8F%E6%B4%A5-%E4%BA%9E%E6%B4%B2%E9%81%B8%E6%89%8B%E6%8B%9A%E7%B0%BD%E7%B4%84%E5%89%A9%E6%9B%BE%E5%B3%BB%E5%B2%B3-061400423.html",
-            "source": "Yahoo運動"
-          },
-          {
-            "title": "中職／史上第一人！曾峻岳傳與大都會簽小聯盟合約 開啟入札赴美新頁",
-            "url": "https://udn.com/news/story/7001/9914164",
-            "source": "UDN"
-          },
-          {
-            "title": "赴美機票都訂了！韓國29轟重砲盧施煥留韓華　美媒看見一項隱憂",
-            "url": "https://sports.ettoday.net/news/3281304",
-            "source": "ETtoday運動雲"
+            "title": "SpaceX 近期有望併 Tesla？恐須溢價 20%、監管添憂",
+            "url": "https://finance.technews.tw/2026/11/30/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire/",
+            "source": "TechNews 科技新報"
           }
         ]
       }
@@ -164,8 +164,8 @@
         "channel": "SMTOWN",
         "thumbnail": "https://i.ytimg.com/vi/facbcD1b2B4/mqdefault.jpg",
         "published_at": "2026-11-30T09:00:35Z",
-        "view_count": 1249804,
-        "like_count": 54759
+        "view_count": 1254701,
+        "like_count": 55010
       },
       {
         "rank": 2,
@@ -174,8 +174,8 @@
         "channel": "超粒方",
         "thumbnail": "https://i.ytimg.com/vi/mSzWE455tns/mqdefault.jpg",
         "published_at": "2026-11-25T10:00:07Z",
-        "view_count": 1285541,
-        "like_count": 8513
+        "view_count": 1286234,
+        "like_count": 8515
       },
       {
         "rank": 3,
@@ -184,8 +184,8 @@
         "channel": "有感筆電 Daptoper",
         "thumbnail": "https://i.ytimg.com/vi/Ww6qqVsSr50/mqdefault.jpg",
         "published_at": "2026-11-30T10:00:03Z",
-        "view_count": 398220,
-        "like_count": 7730
+        "view_count": 398841,
+        "like_count": 7738
       },
       {
         "rank": 4,
@@ -194,8 +194,8 @@
         "channel": "TAEYEON - Topic",
         "thumbnail": "https://i.ytimg.com/vi/PuJRiSCuOnI/mqdefault.jpg",
         "published_at": "2026-11-30T09:03:40Z",
-        "view_count": 348306,
-        "like_count": 4596
+        "view_count": 349572,
+        "like_count": 4618
       },
       {
         "rank": 5,
@@ -204,7 +204,7 @@
         "channel": "MarvelTW",
         "thumbnail": "https://i.ytimg.com/vi/9kLJIKNamHg/mqdefault.jpg",
         "published_at": "2026-11-23T14:17:31Z",
-        "view_count": 3100265,
+        "view_count": 3100606,
         "like_count": 12956
       },
       {
@@ -214,8 +214,8 @@
         "channel": "DE JuN",
         "thumbnail": "https://i.ytimg.com/vi/CTnzISPagl8/mqdefault.jpg",
         "published_at": "2026-11-29T07:49:02Z",
-        "view_count": 275351,
-        "like_count": 3272
+        "view_count": 275694,
+        "like_count": 3273
       },
       {
         "rank": 7,
@@ -224,8 +224,8 @@
         "channel": "潤少 Litzangboy",
         "thumbnail": "https://i.ytimg.com/vi/-Qa8W-sJfXw/mqdefault.jpg",
         "published_at": "2026-11-30T14:00:08Z",
-        "view_count": 55887,
-        "like_count": 1545
+        "view_count": 56422,
+        "like_count": 1548
       },
       {
         "rank": 8,
@@ -234,18 +234,18 @@
         "channel": "Star Wars TW",
         "thumbnail": "https://i.ytimg.com/vi/1OX-yx9I_QI/mqdefault.jpg",
         "published_at": "2026-12-01T02:00:03Z",
-        "view_count": 280320,
-        "like_count": 1165
+        "view_count": 285080,
+        "like_count": 1170
       },
       {
         "rank": 9,
-        "video_id": "cfLrKpkDt0Q",
-        "title": "【館長直播完整版】2026/11/29   星期日 恐怖遊戲~  今天選舉之後的檢討 今天毫無保留 有一說一 十點開講 電商開賣澎場一下拉",
+        "video_id": "fYyW5geyfJo",
+        "title": "【館長直播完整版】2026/12/01   星期二 兩人成行  吵吧 再吵一起地獄開局 新品保溫袋滿三千開送",
         "channel": "館長惡名昭彰",
-        "thumbnail": "https://i.ytimg.com/vi/cfLrKpkDt0Q/mqdefault.jpg",
-        "published_at": "2026-11-29T16:20:09Z",
-        "view_count": 413406,
-        "like_count": 6197
+        "thumbnail": "https://i.ytimg.com/vi/fYyW5geyfJo/mqdefault.jpg",
+        "published_at": "2026-12-01T16:18:45Z",
+        "view_count": 213129,
+        "like_count": 3555
       },
       {
         "rank": 10,
@@ -254,8 +254,8 @@
         "channel": "A-Lin - Topic",
         "thumbnail": "https://i.ytimg.com/vi/8MSzMUUUZkA/mqdefault.jpg",
         "published_at": "2026-11-30T16:02:07Z",
-        "view_count": 29573,
-        "like_count": 309
+        "view_count": 29858,
+        "like_count": 313
       },
       {
         "rank": 11,
@@ -264,8 +264,8 @@
         "channel": "Team Cherry",
         "thumbnail": "https://i.ytimg.com/vi/7hj4g173FhM/mqdefault.jpg",
         "published_at": "2026-11-27T15:13:54Z",
-        "view_count": 3805096,
-        "like_count": 200573
+        "view_count": 3814357,
+        "like_count": 200787
       },
       {
         "rank": 12,
@@ -284,8 +284,8 @@
         "channel": "aMEI - Topic",
         "thumbnail": "https://i.ytimg.com/vi/2E5Q1gam1rk/mqdefault.jpg",
         "published_at": "2026-11-26T16:02:06Z",
-        "view_count": 155405,
-        "like_count": 1297
+        "view_count": 155705,
+        "like_count": 1298
       },
       {
         "rank": 14,
@@ -294,8 +294,8 @@
         "channel": "IGN",
         "thumbnail": "https://i.ytimg.com/vi/BaRFGlaVsR8/mqdefault.jpg",
         "published_at": "2026-12-01T14:00:17Z",
-        "view_count": 1723039,
-        "like_count": 37360
+        "view_count": 2132598,
+        "like_count": 39749
       },
       {
         "rank": 15,
@@ -304,8 +304,8 @@
         "channel": "Yuan2020",
         "thumbnail": "https://i.ytimg.com/vi/tSAnMxMZ5S0/mqdefault.jpg",
         "published_at": "2026-11-28T01:45:16Z",
-        "view_count": 364372,
-        "like_count": 6967
+        "view_count": 364480,
+        "like_count": 6969
       },
       {
         "rank": 16,
@@ -314,8 +314,8 @@
         "channel": "BIGBANG",
         "thumbnail": "https://i.ytimg.com/vi/4EFxXjiWDOM/mqdefault.jpg",
         "published_at": "2026-11-25T09:00:03Z",
-        "view_count": 6684676,
-        "like_count": 234146
+        "view_count": 6698553,
+        "like_count": 234432
       },
       {
         "rank": 17,
@@ -324,8 +324,8 @@
         "channel": "TEEPR 叭啦叭啦研究室",
         "thumbnail": "https://i.ytimg.com/vi/1OkJjYGw-m4/mqdefault.jpg",
         "published_at": "2026-11-24T09:00:22Z",
-        "view_count": 310939,
-        "like_count": 3656
+        "view_count": 310994,
+        "like_count": 3657
       },
       {
         "rank": 18,
@@ -334,8 +334,8 @@
         "channel": "阿斯asu",
         "thumbnail": "https://i.ytimg.com/vi/q_-ZG5f9-Es/mqdefault.jpg",
         "published_at": "2026-12-01T09:00:17Z",
-        "view_count": 97483,
-        "like_count": 1744
+        "view_count": 98797,
+        "like_count": 1757
       },
       {
         "rank": 19,
@@ -344,8 +344,8 @@
         "channel": "Gareth.T - Topic",
         "thumbnail": "https://i.ytimg.com/vi/QpWoKwdza8M/mqdefault.jpg",
         "published_at": "2026-11-26T10:05:02Z",
-        "view_count": 306450,
-        "like_count": 3857
+        "view_count": 307243,
+        "like_count": 3858
       },
       {
         "rank": 20,
@@ -354,8 +354,8 @@
         "channel": "GUNDAM CHANNEL INTL",
         "thumbnail": "https://i.ytimg.com/vi/nhmAwClN1ak/mqdefault.jpg",
         "published_at": "2026-11-28T08:30:28Z",
-        "view_count": 437779,
-        "like_count": 5175
+        "view_count": 438394,
+        "like_count": 5178
       },
       {
         "rank": 21,
@@ -364,8 +364,8 @@
         "channel": "Stanley 史丹利",
         "thumbnail": "https://i.ytimg.com/vi/cJvYR066DdY/mqdefault.jpg",
         "published_at": "2026-12-01T09:45:39Z",
-        "view_count": 117971,
-        "like_count": 1206
+        "view_count": 120787,
+        "like_count": 1212
       },
       {
         "rank": 22,
@@ -374,8 +374,8 @@
         "channel": "PLAVE - Topic",
         "thumbnail": "https://i.ytimg.com/vi/zQhJGoSvyAg/mqdefault.jpg",
         "published_at": "2026-11-30T03:04:53Z",
-        "view_count": 262394,
-        "like_count": 10743
+        "view_count": 263547,
+        "like_count": 10772
       },
       {
         "rank": 23,
@@ -384,8 +384,8 @@
         "channel": "KADOKAWAanime",
         "thumbnail": "https://i.ytimg.com/vi/TC_BqJdg03E/mqdefault.jpg",
         "published_at": "2026-11-28T09:00:04Z",
-        "view_count": 1601826,
-        "like_count": 24527
+        "view_count": 1610304,
+        "like_count": 24586
       },
       {
         "rank": 24,
@@ -394,7 +394,7 @@
         "channel": "R子_第2頻道",
         "thumbnail": "https://i.ytimg.com/vi/GAiQyDEMrts/mqdefault.jpg",
         "published_at": "2026-11-29T03:10:41Z",
-        "view_count": 208997,
+        "view_count": 209074,
         "like_count": 1785
       },
       {
@@ -404,53 +404,53 @@
         "channel": "Jia Wei Li - Topic",
         "thumbnail": "https://i.ytimg.com/vi/-Op_pVsp3RM/mqdefault.jpg",
         "published_at": "2026-11-30T04:01:33Z",
-        "view_count": 27017,
-        "like_count": 154
+        "view_count": 27171,
+        "like_count": 155
       }
     ],
     "google_news": {
       "top": [
         {
           "title": "【即時短評】回應逼宮聲浪鄭麗文應立台中立委補選軍令狀| 重磅快評| 評論",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yQm11UE53bGlWd1VlaWpyZ0Q1eFJCVC04QWlyVndkQklNWGtvdU4xdVhDZDZIQnBZOVA2MjRqYkE3OE5JQ0xLMnNjcERzV1dMZ0hN?oc=5",
-          "description": "【即時短評】回應逼宮聲浪鄭麗文應立台中立委補選軍令狀| 重磅快評| 評論  UDN江啟臣敗選引爆黨主席路線之爭盧秀燕補考該做三件事| 焦點話題  聯合報數位版傳藍委醞釀「倒鄭」 許宇甄：未聽聞但憂黨中央未負起責任  Rti 中央廣播電臺太輕敵？國民黨九合一挫敗 傳30藍委醞釀「倒鄭聯盟」逼宮  台視新聞網才脫口沒救了！王鴻薇點名「這人接黨主席」：否則國民黨2028必敗無疑  三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5scGg4VU1YcmhfLUtHZTVQQU1DbVYyUFloNy1GSllRcGo2OUVlbFprYWNvLVdDYzN1WEhFdW8wZ1h2eHV5aDE3ejhUdmUtMDAtQ0E?oc=5",
+          "description": "【即時短評】回應逼宮聲浪鄭麗文應立台中立委補選軍令狀| 重磅快評| 評論  UDN【即時短評】回應逼宮聲浪鄭麗文應立台中立委補選軍令狀| 大選結果各界評| 要聞  UDN傳藍委醞釀「倒鄭」 許宇甄：未聽聞但憂黨中央未負起責任  Rti 中央廣播電臺國民黨中央開內部檢討會議鄭麗文留任黨務主管擬下鄉溝通｜20261130 公視晚間新聞｜ 公視新聞PNN  公視新聞太輕敵？國民黨九合一挫敗 傳30藍委醞",
           "publisher": "UDN",
           "pub_date": "2026-12-01T12:43:57+00:00"
         },
         {
           "title": "未來一週高溫飆33度！粉專示警「日夜溫差大」：最低溫下探10度",
           "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQdzNlTnpuMjY0bC05aHMzUmNtYktkcnU5RTJfT2VyblVkZTNheUdHNzdwOGtuckVmbEJKM0dwQ0JoUXBXZ1ZXMlJNWG1wcXRHdkZkaWtGdlp0X3dTTWc3QzNOS2JRT21mWHVpMnEwTFo5bEI3TE96NzYzNHk0RjZxUWFsM2wxaDdSUWliY194bUJ3ekZTZjZLUmNzd1ZXV2tIWUVQRV82V0VQNzNxYnNNdUJJZnZaX2JMQWQ2c0pmU2huUFViMG9aN0NFN1lQSkltdmtYcXNQbmM2WkFIZXhVR0w4Q3NHbzR3Rnk2eXpOS013YUdKazBxRnc5VmVtRk5HZmRIekJ2R09XbDVNNDFUalh6Snk5VkgzdV9nV0xqaW9WaHo5N0hJS2NsYnpYQUlxTDJaOVRkRnVrNTV0UlBJRmh2YmRJdFFRUWNPd2F5aVZGWEFDdjRJZnBZdjZvMFN2ZHVwSGhn?oc=5",
-          "description": "未來一週高溫飆33度！粉專示警「日夜溫差大」：最低溫下探10度  Yahoo新聞明天天氣高溫上看30℃ 中部以北及宜蘭留意日夜溫差  Yahoo新聞天氣預報／關西清晨10.5度 各地白天暖如春  Rti 中央廣播電臺羽絨衣掰了！明白天高溫上看30度 中部以北及宜蘭留意日夜溫差  UDN20261130 公視AI手語天氣報導 ｜清晨輻射冷卻影響 氣溫偏低 西半部日夜溫差大  公視新聞",
+          "description": "未來一週高溫飆33度！粉專示警「日夜溫差大」：最低溫下探10度  Yahoo新聞明天天氣高溫上看30℃ 中部以北及宜蘭留意日夜溫差  Yahoo新聞天氣預報／關西清晨10.5度 各地白天暖如春  Rti 中央廣播電臺20261201 公視AI手語天氣報導 ｜白天舒適早晚冷 西半部日夜溫差大  公視新聞明天天氣12/2高溫上看30度！日夜溫差逾10度，兩波東北季風報到時間一次看  ELLE",
           "publisher": "Yahoo新聞",
           "pub_date": "2026-12-01T11:36:00+00:00"
         },
         {
-          "title": "北市林森北路驚傳街頭喋血！男遭刺肩頸一度無心跳送醫搶救",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WWGg4Y3RoTzk0WjI3NWM5T1ptVkxmbGZpX29ZTkVlaXJpbU5sYXBGWVcyVnpObzlvY3lBSThMc1htSFljbFgtRk15eDVwZzM0TlFpejA1TVJkWllaaUREaEFwU2tXSE1J0gFuQVVfeXFMTjIwcEZET1p6eWhaSVRJeElIRXpLb3hzVWRhSl95VlB1bkh6Y1lNUVJnMmZGSGx4YnZtN0c4blBOQUozM3Y2REFVNXlxT214aGdCeEQzSkF4VFVBRzhtdzFWLUp1MlR0SFF3cFZVMHc?oc=5",
-          "description": "北市林森北路驚傳街頭喋血！男遭刺肩頸一度無心跳送醫搶救  自由時報驚悚！台北林森北路晚間爆砍人案 40歲男倒臥血泊  Yahoo新聞爭「新楓之谷」道具引殺機？男約人林森北路談判遭刺頸命危 警追緝凶嫌  自由時報林森北砍人竟因打電動起衝突！DC互嗆「約真人PK」內容曝光  ETtoday新聞雲《楓之谷》玩家疑因遊戲糾紛引爆街頭喋血！兩男相約林森北路談判 男遭刺一度失去心跳  上報Up Media",
-          "publisher": "自由時報",
-          "pub_date": "2026-12-01T14:43:58+00:00"
+          "title": "林森北砍人竟因打電動起衝突！DC互嗆「約真人PK」內容曝光",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTX2ZiX28wdjFvODdXZGVLdE80LXRBeUF2UHlKNUJGNDFDMGtZOFVIU0p3dUg2Q0wxVks2aXJhN05yMHh5UjNMbl8wZUF2QUh3TFFVSkJET0YxMExCTGfSAUtBVV95cUxQamNwc2NyaEdFTUY4OTB4Y1BMUkRUSVp3WEUzXzVGNm1ybjFJbXQwSVVpeXFibVpNZGJ6RUlTSnVpZkpOTjJ0cVlJV0k?oc=5",
+          "description": "林森北砍人竟因打電動起衝突！DC互嗆「約真人PK」內容曝光  ETtoday新聞雲北市中山區林森北路驚傳刺殺案 1男頸部被捅無呼吸心跳...嫌犯逃逸  UDN為「新楓之谷」道具翻臉！30歲男赴林森北路談判...遭刺頸命危  Yahoo新聞疑網路遊戲揪輸贏！北市男子頸部中刀倒血泊　白衣嫌搭小黃往松山區逃逸  ETtoday新聞雲北市林森北路驚傳街頭喋血！男遭刺肩頸一度無心跳送醫搶救  自由時報",
+          "publisher": "ETtoday新聞雲",
+          "pub_date": "2026-12-01T16:40:00+00:00"
         },
         {
           "title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LMUlHRkxtNVdQdFJVZEQwWGo0SFJzUzRCODNkdTdXTmExNkV5WXJ2VVZnNTBaVW53bG82RHYzUGNHY21VV0RUX2pabjZYS3lnZWswSkRmMVd3Vk1VTnF1VS1LZ0Iwd0XSAWxBVV95cUxPaVZQUURWaC1ZNmY1anJfZnJnZFRINW1uSUI1QXMxX1BwYzJNRmpVZmJ2dENwYmRaQ1Zld0JMd3lfd0I0QVdPZDVnR0dhVThnSGJXMkpJcjBwV2Y1QVBGRW0tLW1ZQjRHQ0U1UHE?oc=5",
-          "description": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼  BBC習近平見金正恩 金正恩：把兩國打造成最鞏固關係  Yahoo股市金正恩歷經7度訪中 才首獲北京國是訪問規格款待  中央社 CNA月中川習會前 習打北韓牌增添籌碼  UDN習近平與金正恩會談：以兩國關係確定性應對外部不確定性  Rti 中央廣播電臺",
+          "description": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼  BBC習近平見金正恩 金正恩：把兩國打造成最鞏固關係  Yahoo股市金正恩歷經7度訪中 才首獲北京國是訪問規格款待  中央社 CNA月中川習會前 習打北韓牌增添籌碼  UDN「習金會」談了什麼？習近平促推進跨境建設，金正恩盼擴大經貿與旅遊合作 | 李忠謙 | 新聞  風傳媒",
           "publisher": "BBC",
           "pub_date": "2026-12-01T09:47:03+00:00"
         },
         {
           "title": "花蓮縣長選票封袋被開封過？ 張峻陣營盼檢調調查| 政治",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10QlNhMFFpVmVZX2w3M0d5WWhIUXBIQ08xYV9wdC13TFBFdlVoSlZNSE42Q1dOMjBpWklEWUVqVHRwMmlkT1JYam93dlExeHlpMjNuUWJ6TmtrY2huNE5j?oc=5",
-          "description": "花蓮縣長選票封袋被開封過？ 張峻陣營盼檢調調查| 政治  中央社 CNA差357票左右勝敗！張峻競選總部揭「4處投開票所異常」爭議票高達1532張  Yahoo新聞花蓮縣長選舉驗票民進黨團籲中選會儘速調查| 政治  中央社 CNA選票封存出現破口？張峻競總驚爆4處票袋疑遭拆 不排除提當選無效訴訟  UDN花蓮縣長選舉驗票 法院4日起重新計票  Rti 中央廣播電臺",
+          "description": "花蓮縣長選票封袋被開封過？ 張峻陣營盼檢調調查| 政治  中央社 CNA差357票左右勝敗！張峻競選總部揭「4處投開票所異常」爭議票高達1532張  Yahoo新聞選票封存出現破口？張峻競總驚爆4處票袋疑遭拆 不排除提當選無效訴訟  UDN花蓮縣長選舉驗票 法院4日起重新計票  Rti 中央廣播電臺花蓮選後驗票4彌封票袋遭拆封雲林選舉人名冊遺失｜20261201 公視晚間新聞｜ 公視新聞PNN  ",
           "publisher": "中央社 CNA",
           "pub_date": "2026-12-01T03:49:00+00:00"
         },
         {
-          "title": "雲林縣長驗票鐵定翻盤？謝寒冰看張嘉郡輸173票「列4點事實」： 張麗善都這麼說了| 李瑋萱 | 新聞",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4ycFRDUWRBczRTaW10NUR1eW1BYlRoaHBCTFd0NWs0MVhFOV9DSDRkSDZRWExMM1NDcFpDQ2ZhTWdJTUVrRlAyQUl2R0tSUQ?oc=5",
-          "description": "雲林縣長驗票鐵定翻盤？謝寒冰看張嘉郡輸173票「列4點事實」： 張麗善都這麼說了| 李瑋萱 | 新聞  Storm.mg雲林縣長選舉驗票 2選舉名冊、3袋用餘票未尋獲  公視新聞許宇甄揭雲林選舉3疑點律師憂選舉人名冊不見恐難驗票| 百里侯選戰焦點| 要聞  UDN花蓮雲林要驗票！他轟「這2人」搞爛中選會：台灣恐嚐惡果  三立新聞2026決戰九合一》選情地圖AI全解析：你的鄰居投給誰？全國7781村",
-          "publisher": "Storm.mg",
-          "pub_date": "2026-12-01T02:27:00+00:00"
+          "title": "陳玉珍選後赴北京見宋濤　卓榮泰：事前沒有經過任何的說明",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3SlRuXzB2LWJUbkVKVXVfaTc1S0lUU0M0N0QtWXV0U2w5SnBsc1c2OFhWaHplcVE4OUpjOE1YbjNPampGdEJRQdIBTEFVX3lxTE16QVVSVGpucmgxMU1aWmlWWFMwWjFWMnVVdkdackp2WUhjR2hXMzcyQldXUFpGaGphSklxRnBKU0FiRS1qck5zWVhhbjg?oc=5",
+          "description": "陳玉珍選後赴北京見宋濤　卓榮泰：事前沒有經過任何的說明  三立新聞陳玉珍選後赴中見宋濤 綠：勿將人民託付變成向中國示好的籌碼  Rti 中央廣播電臺陳玉珍選後陪張榮恭赴北京 宋濤當面稱：歡迎陳縣長  公視新聞新當選的的台灣金門縣長陳玉珍訪問大陸  Yahoo新聞影／陳玉珍上任前赴中 民進黨團：鑽漏洞 欺騙金門選民  UDN",
+          "publisher": "三立新聞",
+          "pub_date": "2026-12-01T03:27:00+00:00"
         },
         {
           "title": "不知發票中獎！4幸運兒接警來電才知成千萬富翁 他激動喊：一定赴澎湖致謝",
@@ -460,18 +460,18 @@
           "pub_date": "2026-12-01T11:13:00+00:00"
         },
         {
-          "title": "江啟臣吞敗韓國瑜喊惋惜　被追問「盧秀燕扛責」兩人展現默契",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jYkJnYmo1N2ZZLVU5dlF4RGtycHhZNzZ4cHJxRXEtVzBFRnA4U2FLWlBRS0syTjBHUnNKQ3I1OW54RTFVbE53ZXFWdkbSAVJBVV95cUxPdjVZLUcxd2pUdXhZcHgwUUNtUDNSYUR0RTRpYTdpdjFVUEpFRXRJNmhqWkRGOWRZWE5MZ2p4WVhuWGdhLU9sVVNRanV2Q2tVWWJB?oc=5",
-          "description": "江啟臣吞敗韓國瑜喊惋惜　被追問「盧秀燕扛責」兩人展現默契  NOWnews今日新聞何欣純翻轉台中展開謝票車掃 上任盤點財政普發現金  公視新聞喊不分黨派！何欣純點名他接副市長 本人回應了  Yahoo新聞何欣純車掃謝票收暖心禮物喉糖貼布水果全都有| 政治  中央社 CNA中市府成立市政交接小組 何欣純有意延攬  中華新聞雲／中華日報",
-          "publisher": "NOWnews今日新聞",
-          "pub_date": "2026-11-30T09:03:11+00:00"
-        },
-        {
           "title": "桃園人整頓兒子下次輪太后！她喊：于北辰輸710票拿到戰萬美玲最好門票",
           "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BVzZvNUpZbVY5ZVhRRmpNel9RVTNvT1pjd3p4T2htOUR4bF82dWtmNzU0b1cxbGVkTngtN1lpczFQb0hBYmpBYtIBTEFVX3lxTE9TYktDZkh2alhXSG9vTHIyR1Vqemg2UllRSHJzOVVOT1VZbEdseU83OEFNZUNXMDdaR0NEalY0TW9mMW1CM2hDdzdaTWE?oc=5",
           "description": "桃園人整頓兒子下次輪太后！她喊：于北辰輸710票拿到戰萬美玲最好門票  三立新聞于北辰意外落選！宣布轉戰萬美玲 小商人發聲了：一定要來歡樂一下  Yahoo新聞「王妃」為何高票當選？于北辰：佀廣洋喊搶救、激起反霸凌選民投票| 2026九合一選舉  UDN打賭于北辰只是叫板！詹江村：他若真的選立委，我捐10萬政治獻金  三立新聞喊「將軍戰太后」！于北辰宣布2028挑戰萬美玲　詹江村賭10萬嗆聲  N",
           "publisher": "三立新聞",
           "pub_date": "2026-12-01T06:19:00+00:00"
+        },
+        {
+          "title": "江啟臣吞敗韓國瑜喊惋惜　被追問「盧秀燕扛責」兩人展現默契",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jYkJnYmo1N2ZZLVU5dlF4RGtycHhZNzZ4cHJxRXEtVzBFRnA4U2FLWlBRS0syTjBHUnNKQ3I1OW54RTFVbE53ZXFWdkbSAVJBVV95cUxPdjVZLUcxd2pUdXhZcHgwUUNtUDNSYUR0RTRpYTdpdjFVUEpFRXRJNmhqWkRGOWRZWE5MZ2p4WVhuWGdhLU9sVVNRanV2Q2tVWWJB?oc=5",
+          "description": "江啟臣吞敗韓國瑜喊惋惜　被追問「盧秀燕扛責」兩人展現默契  NOWnews今日新聞喊不分黨派！何欣純點名他接副市長 本人回應了  Yahoo新聞何欣純車掃謝票收暖心禮物喉糖貼布水果全都有| 政治  中央社 CNA中市府成立市政交接小組 何欣純有意延攬  中華新聞雲／中華日報何欣純釋出善意盼留任黃國榮：該退了| 2026九合一選舉  UDN",
+          "publisher": "NOWnews今日新聞",
+          "pub_date": "2026-11-30T09:03:11+00:00"
         },
         {
           "title": "為敗選負責！張火爐請辭民進黨桃市黨部主委 議員黃瓊慧表態投入補選",
@@ -483,16 +483,9 @@
         {
           "title": "黃仁勳赴國會約談！輝達股價仍狂飆4% 美股四大指數走揚、台積電ADR勁揚2.5%",
           "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQX0pJUnQ3VHdINU56Vkg4UXN5SXVrRk1fdkg0WlF5QzJqWlE0VXZjdmxpTU9XcktIZ3dJSG45bVRMN3d6aHg2LWFGck1tcFZ4NFFJa3FBbzFhNmF5Qlh6d0tzRmF6OTJzTzNMUmYxbV9RakY4dHkzeWFhUFNXYVBlcTJ3UkJXcGJlTG1wSDdvWlc0UHd2SmpEa3JFNS1MYVpCZHlPYjV4UGo5R0NRS2pCcW8zT1BJN1d6SGtKRkkxZ01JWmhIbmxaSEVyVXA4ZlhXQ1JOeUVBbUsxeUxxZ21heXdmZjJFYlpBMk9EVFJ0VXBUSHEtRkhkdGlVQjdrbWhhdHBQRXppcmVfbmVMWFFFcElaNjZ0OGhSM0hra0Y4TmtBNFNLd2hoSzFWUGhiRUdLMlN4b0tObl9ZODhRbTZXV2lWS2YwOGJnUXJLZFBiTUl4ZFZCR2RQQWZwNzZadUF4ODdWQ0NNLVRHRFdyQlZ6LXNXcWxPTzR4WW5UZWdPUlA2S0hwQVpKYkR3QW1VeFRWUWVfTUVQZ2FUNnBuQmxTOUs1SUlxdGxYM1NUaFpHZF9BSXBZNlJCRA?oc=5",
-          "description": "黃仁勳赴國會約談！輝達股價仍狂飆4% 美股四大指數走揚、台積電ADR勁揚2.5%  Yahoo股市科技股便宜本益比藏警訊！華爾街獲利預估恐太樂觀 超微、美光、SanDisk入列  Yahoo股市黃仁勳國會證詞談美中AI競爭：勿重蹈5G覆轍 基礎設施主導權不能讓給中國  鉅亨網黃仁勳國會作證 不認為黃樂是間諜 堅稱未損害美國國安  Rti 中央廣播電臺黃仁勳：沒有向黃樂透露機密 沒有轉運AI晶片給中",
+          "description": "黃仁勳赴國會約談！輝達股價仍狂飆4% 美股四大指數走揚、台積電ADR勁揚2.5%  Yahoo股市川普讚黃仁勳國會證詞「非常誠實」！喊話國會：該讓他回去工作了  Yahoo股市科技股便宜本益比藏警訊！華爾街獲利預估恐太樂觀 超微、美光、SanDisk入列  鉅亨網黃仁勳赴美國會閉門約談預備聲明：未向黃樂提供敏感資訊| 國際  中央社 CNA黃仁勳國會作證 不認為黃樂是間諜 堅稱未損害美國國安  R",
           "publisher": "Yahoo股市",
           "pub_date": "2026-12-01T15:10:00+00:00"
-        },
-        {
-          "title": "第三次世界大戰不遠了？專家示警：川普執政下全球衝突可能擴大成三戰",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zVHFiczF2Y01WTklGbHBETjRGWl9PY0xQbXk5V2ZUeFVzRzRvOG9RVzYzVGFaM3Z6NkJaV3FGR2VCNFE1aVFmN2l6Yw?oc=5",
-          "description": "第三次世界大戰不遠了？專家示警：川普執政下全球衝突可能擴大成三戰  鉅亨網美俄只差沒扣扳機！動盪軸心緊綁 專家示警：中共犯台恐秒爆全面戰  Yahoo新聞我們離第三次世界大戰比想像中更近嗎？  纽约时报中文网遍地烽火 分析人士警告：陸侵台恐引發世界大戰  UDN三戰比想像中更靠近？《紐時》：台海衝突恐把全世界捲入戰爭- 國際  工商時報",
-          "publisher": "鉅亨網",
-          "pub_date": "2026-12-01T08:44:38+00:00"
         },
         {
           "title": "西班牙右翼勝選震撼歐洲 2027超級選舉年考驗歐盟體制與法德軸心",
@@ -500,6 +493,13 @@
           "description": "西班牙右翼勝選震撼歐洲 2027超級選舉年考驗歐盟體制與法德軸心  自由時報西班牙新政府如何處理對中關係？選後四大面向一次看| 國際  中央社 CNA20261130 8點新世界 完整版（無網路版權內容除外）｜西班牙大選變天，桑切斯8年執政告終，極右翼有望50年來首入閣  公視新聞西班牙大選變天、瑞典社民黨組閣失敗，歐盟左派政府為何幾乎「團滅」？  TNL The News Lens 關鍵評論網西",
           "publisher": "自由時報",
           "pub_date": "2026-11-30T22:06:00+00:00"
+        },
+        {
+          "title": "第三次世界大戰不遠了？專家示警：川普執政下全球衝突可能擴大成三戰",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zVHFiczF2Y01WTklGbHBETjRGWl9PY0xQbXk5V2ZUeFVzRzRvOG9RVzYzVGFaM3Z6NkJaV3FGR2VCNFE1aVFmN2l6Yw?oc=5",
+          "description": "第三次世界大戰不遠了？專家示警：川普執政下全球衝突可能擴大成三戰  鉅亨網美俄只差沒扣扳機！動盪軸心緊綁 專家示警：中共犯台恐秒爆全面戰  Yahoo新聞我們離第三次世界大戰比想像中更近嗎？  The New York Times遍地烽火 分析人士警告：陸侵台恐引發世界大戰  UDN衝突年年增紐時：三戰風險不容忽視- 國際  旺得富理財網",
+          "publisher": "鉅亨網",
+          "pub_date": "2026-12-01T08:44:38+00:00"
         },
         {
           "title": "中國留學生涉推女大生落軌致死日本網路怒火延燒| 國際",
@@ -525,18 +525,18 @@
           "pub_date": "2026-12-01T11:13:00+00:00"
         },
         {
-          "title": "江啟臣吞敗韓國瑜喊惋惜　被追問「盧秀燕扛責」兩人展現默契",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jYkJnYmo1N2ZZLVU5dlF4RGtycHhZNzZ4cHJxRXEtVzBFRnA4U2FLWlBRS0syTjBHUnNKQ3I1OW54RTFVbE53ZXFWdkbSAVJBVV95cUxPdjVZLUcxd2pUdXhZcHgwUUNtUDNSYUR0RTRpYTdpdjFVUEpFRXRJNmhqWkRGOWRZWE5MZ2p4WVhuWGdhLU9sVVNRanV2Q2tVWWJB?oc=5",
-          "description": "江啟臣吞敗韓國瑜喊惋惜　被追問「盧秀燕扛責」兩人展現默契  NOWnews今日新聞何欣純翻轉台中展開謝票車掃 上任盤點財政普發現金  公視新聞喊不分黨派！何欣純點名他接副市長 本人回應了  Yahoo新聞何欣純車掃謝票收暖心禮物喉糖貼布水果全都有| 政治  中央社 CNA中市府成立市政交接小組 何欣純有意延攬  中華新聞雲／中華日報",
-          "publisher": "NOWnews今日新聞",
-          "pub_date": "2026-11-30T09:03:11+00:00"
-        },
-        {
           "title": "桃園人整頓兒子下次輪太后！她喊：于北辰輸710票拿到戰萬美玲最好門票",
           "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BVzZvNUpZbVY5ZVhRRmpNel9RVTNvT1pjd3p4T2htOUR4bF82dWtmNzU0b1cxbGVkTngtN1lpczFQb0hBYmpBYtIBTEFVX3lxTE9TYktDZkh2alhXSG9vTHIyR1Vqemg2UllRSHJzOVVOT1VZbEdseU83OEFNZUNXMDdaR0NEalY0TW9mMW1CM2hDdzdaTWE?oc=5",
           "description": "桃園人整頓兒子下次輪太后！她喊：于北辰輸710票拿到戰萬美玲最好門票  三立新聞于北辰意外落選！宣布轉戰萬美玲 小商人發聲了：一定要來歡樂一下  Yahoo新聞「王妃」為何高票當選？于北辰：佀廣洋喊搶救、激起反霸凌選民投票| 2026九合一選舉  UDN打賭于北辰只是叫板！詹江村：他若真的選立委，我捐10萬政治獻金  三立新聞喊「將軍戰太后」！于北辰宣布2028挑戰萬美玲　詹江村賭10萬嗆聲  N",
           "publisher": "三立新聞",
           "pub_date": "2026-12-01T06:19:00+00:00"
+        },
+        {
+          "title": "江啟臣吞敗韓國瑜喊惋惜　被追問「盧秀燕扛責」兩人展現默契",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jYkJnYmo1N2ZZLVU5dlF4RGtycHhZNzZ4cHJxRXEtVzBFRnA4U2FLWlBRS0syTjBHUnNKQ3I1OW54RTFVbE53ZXFWdkbSAVJBVV95cUxPdjVZLUcxd2pUdXhZcHgwUUNtUDNSYUR0RTRpYTdpdjFVUEpFRXRJNmhqWkRGOWRZWE5MZ2p4WVhuWGdhLU9sVVNRanV2Q2tVWWJB?oc=5",
+          "description": "江啟臣吞敗韓國瑜喊惋惜　被追問「盧秀燕扛責」兩人展現默契  NOWnews今日新聞喊不分黨派！何欣純點名他接副市長 本人回應了  Yahoo新聞何欣純車掃謝票收暖心禮物喉糖貼布水果全都有| 政治  中央社 CNA中市府成立市政交接小組 何欣純有意延攬  中華新聞雲／中華日報何欣純釋出善意盼留任黃國榮：該退了| 2026九合一選舉  UDN",
+          "publisher": "NOWnews今日新聞",
+          "pub_date": "2026-11-30T09:03:11+00:00"
         },
         {
           "title": "為敗選負責！張火爐請辭民進黨桃市黨部主委 議員黃瓊慧表態投入補選",
@@ -548,14 +548,21 @@
         {
           "title": "國民黨敗選檢討 鍾東錦：黨內缺少敢講真話的人",
           "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPNnJRNk1wYktQMkd2eVM3X1MweU9xbWpFeVptT3ZoUTR6RHJZdW9ncUszVlc0TjBzWFZUOUMzWWVlOGtxcjRwd0tIWk92RGQ4bTB4bmRPbE9KRzBaZDBJRU41U2ZpaE1TZUV6UmF5R180MEl0TDRWWEpZVmZsS2U0ZElHemtWN00tT2xsZ0FFcFlHMTlCNVBrQzhocXI4bE9TbnNrSm96NHhhcUZSQldmLWdLZUg0V19HSTJQQWNia3c4THBaREl6SXlZN0ZLemNzeFpDT0RXUElMSW5RVV9pVmxsTmkzalUwc3dST2EtVk9Dd0c1YllTdzRWLWRnVGlMOVNueFY4aE5EUkpNc0N3RFgyZ1J1WkRrNDlUMGVPb196NXVoanJfcWJkZlBaQ0xMb0pRMVJ0cDE1SEJsYlhSUDlYN2xnZw?oc=5",
-          "description": "國民黨敗選檢討 鍾東錦：黨內缺少敢講真話的人  Yahoo新聞鍾東錦選後主持縣務會議勉團隊以政績回應鄉親期待| 地方  中央社 CNA藍營檢討敗選 鍾東錦：應找內行人  UDN丟6縣市大敗 藍委籲認真檢討 | 中華日報  LINE TODAY鄭麗文南下拜訪！鍾東錦再批國民黨中央：只是選好玩就不用了  台視新聞網",
+          "description": "國民黨敗選檢討 鍾東錦：黨內缺少敢講真話的人  Yahoo新聞鍾東錦選後主持縣務會議勉團隊以政績回應鄉親期待| 地方  中央社 CNA國民黨敗選 鍾東錦建議檢討會名單要「2類內行人」講真話  UDN丟6縣市大敗 藍委籲認真檢討 | 中華日報  LINE TODAY鄭麗文南下拜訪！鍾東錦再批國民黨中央：只是選好玩就不用了  台視新聞網",
           "publisher": "Yahoo新聞",
-          "pub_date": "2026-12-01T05:55:00+00:00"
+          "pub_date": "2026-12-01T08:23:24+00:00"
+        },
+        {
+          "title": "把握好天氣！ 這天起東北季風增強有雨",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pQ0YtUlltYmhmVmtlVkpYSzNIRWN1VXlYaG1OeGtRWU1aTXdPNThXRE02M1VwbE42ZjNDSFdCNDBsUmNvLW1pR3pYcnVfRUFScDJvYQ?oc=5",
+          "description": "把握好天氣！ 這天起東北季風增強有雨  東森新聞明天天氣高溫上看30℃ 中部以北及宜蘭留意日夜溫差  Yahoo新聞天氣預報／關西清晨10.5度 各地白天暖如春  Rti 中央廣播電臺20261201 公視AI手語天氣報導 ｜白天舒適早晚冷 西半部日夜溫差大  公視新聞明天天氣12/2高溫上看30度！日夜溫差逾10度，兩波東北季風報到時間一次看  ELLE",
+          "publisher": "東森新聞",
+          "pub_date": "2026-11-30T23:35:00+00:00"
         },
         {
           "title": "張峻控花蓮選票「12票袋被拆封」 擬提選舉無效訴訟",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DWG8tLXh1YXlJYV83Yk1XbmV5V09nTmU4RHRSVElZMFFkaDBjX2NOWW9jU3hONlliVzJ1YjRSVjdLdTJ3RmhPM0FyYm1Ka0Joc05jQi1ZUHdyQm8?oc=5",
-          "description": "張峻控花蓮選票「12票袋被拆封」 擬提選舉無效訴訟  上報Up Media差357票左右勝敗！張峻競選總部揭「4處投開票所異常」爭議票高達1532張  Yahoo新聞花蓮縣長選舉驗票民進黨團籲中選會儘速調查| 政治  中央社 CNA選票封存出現破口？張峻競總驚爆4處票袋疑遭拆 不排除提當選無效訴訟  UDN花蓮縣長選舉驗票 法院4日起重新計票  Rti 中央廣播電臺",
+          "description": "張峻控花蓮選票「12票袋被拆封」 擬提選舉無效訴訟  上報Up Media差357票左右勝敗！張峻競選總部揭「4處投開票所異常」爭議票高達1532張  Yahoo新聞選票封存出現破口？張峻競總驚爆4處票袋疑遭拆 不排除提當選無效訴訟  UDN花蓮縣長選票封袋被開封過？ 張峻陣營盼檢調調查| 政治  中央社 CNA花蓮縣長選舉驗票 法院4日起重新計票  Rti 中央廣播電臺",
           "publisher": "上報Up Media",
           "pub_date": "2026-12-01T04:46:00+00:00"
         },
@@ -567,13 +574,6 @@
           "pub_date": "2026-12-01T02:27:00+00:00"
         },
         {
-          "title": "把握好天氣！ 這天起東北季風增強有雨",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pQ0YtUlltYmhmVmtlVkpYSzNIRWN1VXlYaG1OeGtRWU1aTXdPNThXRE02M1VwbE42ZjNDSFdCNDBsUmNvLW1pR3pYcnVfRUFScDJvYQ?oc=5",
-          "description": "把握好天氣！ 這天起東北季風增強有雨  東森新聞明天天氣高溫上看30℃ 中部以北及宜蘭留意日夜溫差  Yahoo新聞天氣預報／關西清晨10.5度 各地白天暖如春  Rti 中央廣播電臺羽絨衣掰了！明白天高溫上看30度 中部以北及宜蘭留意日夜溫差  UDN20261130 公視AI手語天氣報導 ｜清晨輻射冷卻影響 氣溫偏低 西半部日夜溫差大  公視新聞",
-          "publisher": "東森新聞",
-          "pub_date": "2026-11-30T23:35:00+00:00"
-        },
-        {
           "title": "陳玉珍選後赴北京見宋濤　卓榮泰：事前沒有經過任何的說明",
           "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3SlRuXzB2LWJUbkVKVXVfaTc1S0lUU0M0N0QtWXV0U2w5SnBsc1c2OFhWaHplcVE4OUpjOE1YbjNPampGdEJRQdIBTEFVX3lxTE16QVVSVGpucmgxMU1aWmlWWFMwWjFWMnVVdkdackp2WUhjR2hXMzcyQldXUFpGaGphSklxRnBKU0FiRS1qck5zWVhhbjg?oc=5",
           "description": "陳玉珍選後赴北京見宋濤　卓榮泰：事前沒有經過任何的說明  三立新聞陳玉珍選後赴中見宋濤 綠：勿將人民託付變成向中國示好的籌碼  Rti 中央廣播電臺陳玉珍選後陪張榮恭赴北京 宋濤當面稱：歡迎陳縣長  公視新聞新當選的的台灣金門縣長陳玉珍訪問大陸  Yahoo新聞影／陳玉珍上任前赴中 民進黨團：鑽漏洞 欺騙金門選民  UDN",
@@ -583,7 +583,7 @@
         {
           "title": "評國民黨重挫 張亞中：寄託某「太陽」候選人及藍白合 恐繼續挨打",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50SEZpQjVPejNYMGc2VDR6aTU3NEs1eWd3UzhmbEs5NmhKaGVxdFd5c3ZrWXBjcGplaU5YeEpaQzVDOC1pN3ZCbG00TkNpRDFoM1Zz0gFYQVVfeXFMT3dzQXEzQm9jd2NOVEVUV0UyMDJZMnUtY3N5YTNfemtuTkVxc3NhbDFRbTdWM25kSGpfS3lhNm5LM0o2YXdCbl84czlqTFNKVmtod3B5NmZPMQ?oc=5",
-          "description": "評國民黨重挫 張亞中：寄託某「太陽」候選人及藍白合 恐繼續挨打  UDN江啟臣敗選引爆黨主席路線之爭盧秀燕補考該做三件事| 焦點話題  聯合報數位版傳藍委醞釀「倒鄭」 許宇甄：未聽聞但憂黨中央未負起責任  Rti 中央廣播電臺太輕敵？國民黨九合一挫敗 傳30藍委醞釀「倒鄭聯盟」逼宮  台視新聞網才脫口沒救了！王鴻薇點名「這人接黨主席」：否則國民黨2028必敗無疑  三立新聞",
+          "description": "評國民黨重挫 張亞中：寄託某「太陽」候選人及藍白合 恐繼續挨打  UDN【即時短評】回應逼宮聲浪鄭麗文應立台中立委補選軍令狀| 大選結果各界評| 要聞  UDN傳藍委醞釀「倒鄭」 許宇甄：未聽聞但憂黨中央未負起責任  Rti 中央廣播電臺國民黨中央開內部檢討會議鄭麗文留任黨務主管擬下鄉溝通｜20261130 公視晚間新聞｜ 公視新聞PNN  公視新聞太輕敵？國民黨九合一挫敗 傳30藍委醞釀「倒鄭聯",
           "publisher": "UDN",
           "pub_date": "2026-11-30T23:34:16+00:00"
         },
@@ -593,13 +593,6 @@
           "description": "苗博雅宣布「因1事」154萬選舉補助款全捐　喊天道酬勤是真的  三立新聞北市議員選舉16新人當選6區域選區榜首由女性囊括| 地方  中央社 CNA民進黨北市議員增至23席 市黨部：「洋流」助益  Rti 中央廣播電臺拿下台北第1高票連任！苗博雅宣布選舉補助款154萬全捐出  自由時報北市議員最高票苗博雅：選舉補助款154萬全數捐出| 2026九合一選舉  UDN",
           "publisher": "三立新聞",
           "pub_date": "2026-12-01T14:14:00+00:00"
-        },
-        {
-          "title": "蔣萬安親致電感謝「水庫阿姨」 街訪主持人曝一舉動好暖",
-          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQWWN6cVdGU2JpOWs5bXN3Qmw2ZllQQ092cG90QmRjUlh5YUUwOFF3dDJ6SUI0OVBBeWptdkRjMlBhYkpjUk9VZ25rdUozaGxqQUl2UlJJbFdWS09GVHVkMk93M0dxWVNfQmM4X0tzLUdsRkRXM3pGU2xyM1JYcnFNOXA5RlpJNVd0MjZqcndCR0kxMWQ4c0FZc3hJaXUzN3BKcGhjYkNSSEF3MmtvMGc1M1hUTjZkaW9WMUhsS1FoQmFVc2pMMlUwbGVfWkJ5WVZyeWxMeFFEXzk4RXVFanQ4cVRPaGNoQlk3eXI5cUxKQS1tNVZGa2thNUktcE9WU0NTN1NDRzlkbDliMlJhQUhLSmJjbFNQbTlscHJYR1VaSExYTmhNdGZnQWd1dXVQaExrazBmOFFrVUZlQkJ6UGZrRGtnRk81cjIyNzB3SEhzZzUteFVNTXl6LWRLSzRDczg?oc=5",
-          "description": "蔣萬安親致電感謝「水庫阿姨」 街訪主持人曝一舉動好暖  Yahoo新聞超驚喜！蔣萬安打電話致謝 「水庫阿姨」街訪網紅Kimi曝最感動這件事  UDN陳沂接到蔣萬安電話！親曝對話內容 當面點出他1問題  Yahoo新聞蔣萬安親自打電話道謝！陳沂曝私下對話：有這種市長是台北福氣 | 蔣季容 | 新聞  Storm.mg蔣萬安本人致電道謝！陳沂公開對話：有這麼真誠的市長是市民福氣  NOWnews今日新",
-          "publisher": "Yahoo新聞",
-          "pub_date": "2026-12-01T08:24:46+00:00"
         },
         {
           "title": "劉寶傑：蘇巧慧成也洋流敗也洋流- 政治",
@@ -621,27 +614,41 @@
           "description": "陳世軒30歲財產破8600萬！家世背景被起底 網一面倒讚爆：要是我早就躺平 | 張庭維 | 新聞  Storm.mg狂吸5.9萬票寫全國議員紀錄！陳世軒不靠政二代光環 一句「我處理」獲封新莊土地公  Yahoo新聞新北議長之爭 藍拚連任 綠3人表態  UDN陳世軒拒演《我的少女時代》才換王大陸！　30歲擁8600萬資產遭起底  三立新聞陳世軒30歲身家8600萬！父子合計擁53筆房地產　陳明義狂背",
           "publisher": "Storm.mg",
           "pub_date": "2026-12-01T03:34:00+00:00"
+        },
+        {
+          "title": "北市夏莉絲幼兒園涉不當管教8幼童 2教保員遭依強制罪起訴",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0SUlCa3E2N0R4M0FrSTNoeWhnQTFUbTE5a01YSVFLaTVBZ295UXJpMG5sYk1yQWh0bHkwa255SmV1NDhFWUFWb25xUVhFYjA?oc=5",
+          "description": "北市夏莉絲幼兒園涉不當管教8幼童 2教保員遭依強制罪起訴  公視新聞夏莉絲幼兒園案起訴2教保員受害家長5點聲明盼重刑| 社會  中央社 CNA摔幼兒、罰跳床10分鐘...夏莉絲涉不當管教8童受害，北檢起訴2教保員  遠見雜誌夏莉絲幼兒園8童遭摔地、踢踹、罰睡走廊，檢方認未達凌虐程度依強制罪起訴2教保員  TNL The News Lens 關鍵評論網夏莉絲虐童案偵結起訴家長自救會發聲要咎責園長更要",
+          "publisher": "公視新聞",
+          "pub_date": "2026-12-01T03:57:00+00:00"
         }
       ],
       "world": [
         {
           "title": "黃仁勳赴國會約談！輝達股價仍狂飆4% 美股四大指數走揚、台積電ADR勁揚2.5%",
           "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQX0pJUnQ3VHdINU56Vkg4UXN5SXVrRk1fdkg0WlF5QzJqWlE0VXZjdmxpTU9XcktIZ3dJSG45bVRMN3d6aHg2LWFGck1tcFZ4NFFJa3FBbzFhNmF5Qlh6d0tzRmF6OTJzTzNMUmYxbV9RakY4dHkzeWFhUFNXYVBlcTJ3UkJXcGJlTG1wSDdvWlc0UHd2SmpEa3JFNS1MYVpCZHlPYjV4UGo5R0NRS2pCcW8zT1BJN1d6SGtKRkkxZ01JWmhIbmxaSEVyVXA4ZlhXQ1JOeUVBbUsxeUxxZ21heXdmZjJFYlpBMk9EVFJ0VXBUSHEtRkhkdGlVQjdrbWhhdHBQRXppcmVfbmVMWFFFcElaNjZ0OGhSM0hra0Y4TmtBNFNLd2hoSzFWUGhiRUdLMlN4b0tObl9ZODhRbTZXV2lWS2YwOGJnUXJLZFBiTUl4ZFZCR2RQQWZwNzZadUF4ODdWQ0NNLVRHRFdyQlZ6LXNXcWxPTzR4WW5UZWdPUlA2S0hwQVpKYkR3QW1VeFRWUWVfTUVQZ2FUNnBuQmxTOUs1SUlxdGxYM1NUaFpHZF9BSXBZNlJCRA?oc=5",
-          "description": "黃仁勳赴國會約談！輝達股價仍狂飆4% 美股四大指數走揚、台積電ADR勁揚2.5%  Yahoo股市科技股便宜本益比藏警訊！華爾街獲利預估恐太樂觀 超微、美光、SanDisk入列  Yahoo股市黃仁勳國會證詞談美中AI競爭：勿重蹈5G覆轍 基礎設施主導權不能讓給中國  鉅亨網黃仁勳國會作證 不認為黃樂是間諜 堅稱未損害美國國安  Rti 中央廣播電臺黃仁勳：沒有向黃樂透露機密 沒有轉運AI晶片給中",
+          "description": "黃仁勳赴國會約談！輝達股價仍狂飆4% 美股四大指數走揚、台積電ADR勁揚2.5%  Yahoo股市川普讚黃仁勳國會證詞「非常誠實」！喊話國會：該讓他回去工作了  Yahoo股市科技股便宜本益比藏警訊！華爾街獲利預估恐太樂觀 超微、美光、SanDisk入列  鉅亨網黃仁勳赴美國會閉門約談預備聲明：未向黃樂提供敏感資訊| 國際  中央社 CNA黃仁勳國會作證 不認為黃樂是間諜 堅稱未損害美國國安  R",
           "publisher": "Yahoo股市",
           "pub_date": "2026-12-01T15:10:00+00:00"
         },
         {
           "title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LMUlHRkxtNVdQdFJVZEQwWGo0SFJzUzRCODNkdTdXTmExNkV5WXJ2VVZnNTBaVW53bG82RHYzUGNHY21VV0RUX2pabjZYS3lnZWswSkRmMVd3Vk1VTnF1VS1LZ0Iwd0XSAWxBVV95cUxPaVZQUURWaC1ZNmY1anJfZnJnZFRINW1uSUI1QXMxX1BwYzJNRmpVZmJ2dENwYmRaQ1Zld0JMd3lfd0I0QVdPZDVnR0dhVThnSGJXMkpJcjBwV2Y1QVBGRW0tLW1ZQjRHQ0U1UHE?oc=5",
-          "description": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼  BBC習近平見金正恩 金正恩：把兩國打造成最鞏固關係  Yahoo股市金正恩歷經7度訪中 才首獲北京國是訪問規格款待  中央社 CNA月中川習會前 習打北韓牌增添籌碼  UDN習近平與金正恩會談：以兩國關係確定性應對外部不確定性  Rti 中央廣播電臺",
+          "description": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼  BBC習近平見金正恩 金正恩：把兩國打造成最鞏固關係  Yahoo股市金正恩歷經7度訪中 才首獲北京國是訪問規格款待  中央社 CNA月中川習會前 習打北韓牌增添籌碼  UDN「習金會」談了什麼？習近平促推進跨境建設，金正恩盼擴大經貿與旅遊合作 | 李忠謙 | 新聞  風傳媒",
           "publisher": "BBC",
           "pub_date": "2026-12-01T09:47:03+00:00"
         },
         {
+          "title": "西班牙右翼勝選震撼歐洲 2027超級選舉年考驗歐盟體制與法德軸心",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xbGdmbjJNTlZ6R0FPLVFwUl9XWXpCQW1xWlpla2tOeGU4NnNvamZKYlAyeHlDWlppOUtNd3pXTGQyOVdZSnA4c2Z3b21XbG82SHo0c2c3UFg2Um5yWldqVkFNOXQyUdIBa0FVX3lxTE4zSTlpT0ZYd3hVeldvczM4OHdjUHZIYkwzT2NNT0t4MmVFU2ZTOFczSWJJc1hLUEl1NGxWNDBnS1JrWExqUURibVowRGdpMW9HWG9DcGYyYzJkZVcwVFp5ZWZhYmlWV1d6YXlZ?oc=5",
+          "description": "西班牙右翼勝選震撼歐洲 2027超級選舉年考驗歐盟體制與法德軸心  自由時報西班牙新政府如何處理對中關係？選後四大面向一次看| 國際  中央社 CNA20261130 8點新世界 完整版（無網路版權內容除外）｜西班牙大選變天，桑切斯8年執政告終，極右翼有望50年來首入閣  公視新聞西班牙大選變天、瑞典社民黨組閣失敗，歐盟左派政府為何幾乎「團滅」？  TNL The News Lens 關鍵評論網西",
+          "publisher": "自由時報",
+          "pub_date": "2026-11-30T22:06:00+00:00"
+        },
+        {
           "title": "第三次世界大戰不遠了？專家示警：川普執政下全球衝突可能擴大成三戰",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zVHFiczF2Y01WTklGbHBETjRGWl9PY0xQbXk5V2ZUeFVzRzRvOG9RVzYzVGFaM3Z6NkJaV3FGR2VCNFE1aVFmN2l6Yw?oc=5",
-          "description": "第三次世界大戰不遠了？專家示警：川普執政下全球衝突可能擴大成三戰  鉅亨網美俄只差沒扣扳機！動盪軸心緊綁 專家示警：中共犯台恐秒爆全面戰  Yahoo新聞我們離第三次世界大戰比想像中更近嗎？  纽约时报中文网遍地烽火 分析人士警告：陸侵台恐引發世界大戰  UDN三戰比想像中更靠近？《紐時》：台海衝突恐把全世界捲入戰爭- 國際  工商時報",
+          "description": "第三次世界大戰不遠了？專家示警：川普執政下全球衝突可能擴大成三戰  鉅亨網美俄只差沒扣扳機！動盪軸心緊綁 專家示警：中共犯台恐秒爆全面戰  Yahoo新聞我們離第三次世界大戰比想像中更近嗎？  纽约时报中文网遍地烽火 分析人士警告：陸侵台恐引發世界大戰  UDN衝突年年增紐時：三戰風險不容忽視- 國際  旺得富理財網",
           "publisher": "鉅亨網",
           "pub_date": "2026-12-01T08:44:38+00:00"
         },
@@ -653,25 +660,11 @@
           "pub_date": "2026-12-01T06:31:00+00:00"
         },
         {
-          "title": "西班牙右翼勝選震撼歐洲 2027超級選舉年考驗歐盟體制與法德軸心",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xbGdmbjJNTlZ6R0FPLVFwUl9XWXpCQW1xWlpla2tOeGU4NnNvamZKYlAyeHlDWlppOUtNd3pXTGQyOVdZSnA4c2Z3b21XbG82SHo0c2c3UFg2Um5yWldqVkFNOXQyUdIBa0FVX3lxTE4zSTlpT0ZYd3hVeldvczM4OHdjUHZIYkwzT2NNT0t4MmVFU2ZTOFczSWJJc1hLUEl1NGxWNDBnS1JrWExqUURibVowRGdpMW9HWG9DcGYyYzJkZVcwVFp5ZWZhYmlWV1d6YXlZ?oc=5",
-          "description": "西班牙右翼勝選震撼歐洲 2027超級選舉年考驗歐盟體制與法德軸心  自由時報西班牙新政府如何處理對中關係？選後四大面向一次看| 國際  中央社 CNA20261130 8點新世界 完整版（無網路版權內容除外）｜西班牙大選變天，桑切斯8年執政告終，極右翼有望50年來首入閣  公視新聞西班牙大選變天、瑞典社民黨組閣失敗，歐盟左派政府為何幾乎「團滅」？  TNL The News Lens 關鍵評論網西",
-          "publisher": "自由時報",
-          "pub_date": "2026-11-30T22:06:00+00:00"
-        },
-        {
           "title": "國際刑警組織「銀色通緝令」：新機制會否被中國、俄羅斯濫用？",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jTU5yOEZSOF9HZ0tma3ZlSk5LMkRFamh4dWR4TEczdUYtUTB3cGRzaHprWk9od3FvR1NHcDgtUWlyVWllSXhzX2RqN3Jrbm1UdXN6WDNZVEdhLXNxMGRnZHN6WkpCSTjSAWxBVV95cUxPa1BwMGtBSFFuaG12MzQxaFNDTzF0X2JuNzh6Q2U0Z3ZJVHB4SENFNWRQUHlhakJoLUZpME03dTZGLUVnUkROLVJNRjJVRTJvNktEWERzeHhIWWtrV3lrNmNqcTBzQWdpaGJ0X3c?oc=5",
           "description": "國際刑警組織「銀色通緝令」：新機制會否被中國、俄羅斯濫用？  BBC英國人權律師：台灣入會INTERPOL 對執法合作至關重要  Rti 中央廣播電臺國際刑警大會首度在香港舉行 全港禁飛無人機 | 港澳話題 | 兩岸  經濟日報INTERPOL設「銀色通報」 外交部：接納台灣分享打詐經驗 | 中央廣播電臺  LINE TODAY邱紹洲投書以媒籲國際刑警組織大會邀請台灣參加| 政治  中央社 CNA",
           "publisher": "BBC",
           "pub_date": "2026-11-30T14:24:59+00:00"
-        },
-        {
-          "title": "德、義總理警告烏克蘭勿擴大戰場 梅洛尼：我真的受夠了",
-          "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPd0ZHSUIydXJfTGQ3cmp6U0xZUEw4MEhGMkVRaW9MZlI0eXczWk9qYk8xcUkyR3hrbnZVTnFMTUQ4QzEyVmg5MVJvbWZjcmdCc0Q0U1JaUEZYZk5kU1VqTV9xS1I1YThsS0ZfTkNjemExcUluUmp3STY1cXlVN2E1TkRWSWgzam0wUTlkSXM4eDRTOEdFM3dqUnE3MVdDSjN2LWxQSGNYTlRlYVZfTjFJNU8wTUJGUFZrWVBoaW95MUpIdW1NaTkzWm1UV242ajBlSnRCa3lUc2RheTNWVzZObmYzTVNGVmtYclJaZVFQcjBRZzEtbXNqazNibDZYU0tCTEU3bXRmWGJGc1p1dEllVEpKRmlDa2h5c0dzeHIxQVlVNjc3RlM4QjI2SjhRQXVyMzh6Q1dOekZIcG56elBzdmp3Z19jOHJzVU44U0UzaFhaVlI5SWthRl9sQjJNQlRzR1NtRkM5cE85OXc?oc=5",
-          "description": "德、義總理警告烏克蘭勿擴大戰場 梅洛尼：我真的受夠了  Yahoo新聞烏克蘭跨海獵殺俄船！戰線延燒地中海、波羅的海 德國總理出聲示警  自由軍武頻道外媒：烏對俄縱深打擊範圍擴大 波及第三國  UDN俄貨輪埃及外海疑遭無人機襲擊 傳船隻沉沒15船員獲救 | 民視新聞網  LINE TODAY〈專文〉烏克蘭無人艇遠征利比亞擊沉俄艦！不對稱戰力重創俄軍海上走廊  蕃新聞",
-          "publisher": "Yahoo新聞",
-          "pub_date": "2026-12-01T09:51:00+00:00"
         },
         {
           "title": "烏方讓步 澤倫斯基：願沿目前戰線停火",
@@ -681,9 +674,16 @@
           "pub_date": "2026-11-29T16:03:57+00:00"
         },
         {
+          "title": "德、義總理警告烏克蘭勿擴大戰場 梅洛尼：我真的受夠了",
+          "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPd0ZHSUIydXJfTGQ3cmp6U0xZUEw4MEhGMkVRaW9MZlI0eXczWk9qYk8xcUkyR3hrbnZVTnFMTUQ4QzEyVmg5MVJvbWZjcmdCc0Q0U1JaUEZYZk5kU1VqTV9xS1I1YThsS0ZfTkNjemExcUluUmp3STY1cXlVN2E1TkRWSWgzam0wUTlkSXM4eDRTOEdFM3dqUnE3MVdDSjN2LWxQSGNYTlRlYVZfTjFJNU8wTUJGUFZrWVBoaW95MUpIdW1NaTkzWm1UV242ajBlSnRCa3lUc2RheTNWVzZObmYzTVNGVmtYclJaZVFQcjBRZzEtbXNqazNibDZYU0tCTEU3bXRmWGJGc1p1dEllVEpKRmlDa2h5c0dzeHIxQVlVNjc3RlM4QjI2SjhRQXVyMzh6Q1dOekZIcG56elBzdmp3Z19jOHJzVU44U0UzaFhaVlI5SWthRl9sQjJNQlRzR1NtRkM5cE85OXc?oc=5",
+          "description": "德、義總理警告烏克蘭勿擴大戰場 梅洛尼：我真的受夠了  Yahoo新聞烏克蘭跨海獵殺俄船！戰線延燒地中海、波羅的海 德國總理出聲示警  自由軍武頻道外媒：烏對俄縱深打擊範圍擴大 波及第三國  UDN俄貨輪埃及外海疑遭無人機襲擊 傳船隻沉沒15船員獲救 | 民視新聞網  LINE TODAY〈專文〉烏克蘭無人艇遠征利比亞擊沉俄艦！不對稱戰力重創俄軍海上走廊  蕃新聞",
+          "publisher": "Yahoo新聞",
+          "pub_date": "2026-12-01T09:51:00+00:00"
+        },
+        {
           "title": "整理包／神舟3.5小時閃送「巴鐵」登天宮5天之旅隱藏什麼科技秘密| 編輯精選| 生活 | 世界新聞網",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HRTdnV1ZxclVLZkx6SFNVSHdlQVNwbTZvemo0c3R5RE1nTUZyeDlucGo2ZXl4MnUxSjktaDlRRzVHY1B2cGktVTU4OHdVU1J2a0dXWE1lYVFOa2NkX2pLb193?oc=5",
-          "description": "整理包／神舟3.5小時閃送「巴鐵」登天宮5天之旅隱藏什麼科技秘密| 編輯精選| 生活 | 世界新聞網  世界新聞網巴基斯坦民眾熱烈慶祝航天員齊尚·阿里凱旋  中國評論新聞中國空間站第十一批實驗樣品返回交付 科學家將開展物種全基因組測序等分析  橙新聞巴基斯坦總理秀中文！天地通話祝巴籍太空人「一路平安」：2.4億人自豪的一天- 兩岸  工商時報巴基斯坦首位太空人返航 結束中國太空站歷史性5天任務 |",
+          "description": "整理包／神舟3.5小時閃送「巴鐵」登天宮5天之旅隱藏什麼科技秘密| 編輯精選| 生活 | 世界新聞網  世界新聞網巴基斯坦民眾熱烈慶祝航天員齊尚·阿里凱旋  中國評論新聞神舟23飛5小時著陸帶回天宮「土特產」麥穗、甘薯和薄荷葉| 大陸傳真| 兩岸  UDN中國空間站第十一批實驗樣品返回交付 科學家將開展物種全基因組測序等分析  橙新聞巴基斯坦總理秀中文！天地通話祝巴籍太空人「一路平安」：2.4億人",
           "publisher": "世界新聞網",
           "pub_date": "2026-11-30T06:10:17+00:00"
         },
@@ -718,23 +718,23 @@
         {
           "title": "等北約決定太慢了 憂第五條失效 若俄攻擊「這裡」 波蘭將直接出兵交戰",
           "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxOaEg0bW1CZnJoQlV6QVVEalYyWDVRU3ZfdlZZcjhQbTJxLWhjXzZGZnpaV1p0QThMeHE5ZmRzY2xBQ3lCeW5HMXItZlhtcXc3bnNSbE41Zm1yWmljWHJwUXBmbG9LbUVfTGRMalBMZU5tVUpzdVAtenQ4T2lCbHdsVFo0NnZ0TVVtNmRxZndyTktydDdsV1ZrUFY4QVA2MmFTLXk0eklhTHBGQTZ4U1dZV1h6OHRDZmNPdDNBUzZrS2xMSXV6dUF5dFZUdmkzVHFoTU15VGVwZ01RTkppTjE1d2ZCZEQ2SUtMV3pObU1PbmswOHFkU1IxN2NDS2FNMFZ4dHQ1QWJheElmNTYzNEhiR1RZVktkYWgwZEdjOW0xdE8zcm9US1NtSUdQUTRDSWhBQUljbk9uQS1zWHhDckdWbVNCa1dLRzQxQkszclRJQU9ydU1DN1B2RVcwRW1mRHQ0MEtrLUZSSXZfb1FHWkFMWmNmQV82MHA5eEUtX1M5N09nYU5ZV2ZHX2hEY0JuU1AwbUl2WVE1SklOSzloZEN1UUNSOFF6NmloOGF5ZkQzM3hsZEMw?oc=5",
-          "description": "等北約決定太慢了 憂第五條失效 若俄攻擊「這裡」 波蘭將直接出兵交戰  Yahoo新聞澤倫斯基會北約最高司令警告「俄近日恐再發動攻擊」｜波蘭高層：俄若犯波羅的海「將立刻出兵宣戰」｜2026/12/01 中央社全球晚間新聞  中央社 CNA波蘭防長：北約東翼若遭攻擊 將立即馳援  Rti 中央廣播電臺因應俄軍襲擊烏克蘭 波蘭軍機出動熱舒夫機場暫停航班 | 民視新聞網  LINE TODAY俄若攻波羅",
+          "description": "等北約決定太慢了 憂第五條失效 若俄攻擊「這裡」 波蘭將直接出兵交戰  Yahoo新聞澤倫斯基會北約最高司令警告「俄近日恐再發動攻擊」｜波蘭高層：俄若犯波羅的海「將立刻出兵宣戰」｜2026/12/01 中央社全球晚間新聞  中央社 CNA波蘭防長：北約東翼若遭攻擊 將立即馳援  Rti 中央廣播電臺俄若攻波羅的海 波蘭擬不等北約出兵  短新聞SHOTNEWS因應俄軍襲擊烏克蘭 波蘭軍機出動熱舒夫機",
           "publisher": "Yahoo新聞",
           "pub_date": "2026-12-01T04:50:17+00:00"
         },
         {
-          "title": "宣戰來真的！開火了",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5WERTeEI2d1U5OFVPaXg0Y25WWlFZclJVQ2VYOHVjNHpoazAtYV9ST3lVcGstRXdPcV9rM0VLbzdZUnZmNnAzQjlManpObUJHeGt3?oc=5",
-          "description": "宣戰來真的！開火了  東森新聞美軍在加勒比海打擊涉販毒船隻 擊斃6人  Rti 中央廣播電臺美軍攻擊加勒比海船隻 6人喪生 | 路透社  LINE TODAY有片｜美軍稱在加勒比海打擊「販毒快艇」 致6人死亡  橙新聞美軍在加勒比海打擊一艘「販毒船」 致6人死亡- 國際  香港文匯報",
-          "publisher": "東森新聞",
-          "pub_date": "2026-12-01T07:11:00+00:00"
+          "title": "陳吉寧落馬後 胡春華撰文對習近平表忠「擁戴核心」",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81VEQwUHhaVnl0SjluYXBxSVB4dGJwNGtUaEU0TTJUM2pWNU5MV1c4QzhsNnhYeVpoakN0dFgxNTdmRmdNYTFTOFppVy15MHlxQUsyTk5lMmFoVnl6NV9EdnJ30gFnQVVfeXFMTzVtTWp5U29DdW9iLURLRzF5eVJiQjliOG9xOG5oNk5mb0hlZHA5Q2FfNHdXSnJTTVc5WnZMa2RGdzlVQkRhUHhsenRtaUMyNjFzcWNBSHhFYzdCN05QZGZ2RDhvaFhNWQ?oc=5",
+          "description": "陳吉寧落馬後 胡春華撰文對習近平表忠「擁戴核心」  世界新聞網習近平會讓血親接班？ 學者看法分歧 後習黨內格局成關鍵  Rti 中央廣播電臺陸人事震盪學者：增添經濟風險- 日報  工商時報觀點投書：上海市委書記陳吉寧「被下台」的北京表態 | 孫榮富 | 評論  Storm.mgWSJ：習近平讓官員怕到不敢做事 問題緊迫也不願動作只渴望退休  Yahoo新聞",
+          "publisher": "世界新聞網",
+          "pub_date": "2026-11-30T20:09:49+00:00"
         }
       ],
       "business": [
         {
           "title": "黃仁勳赴國會約談！輝達股價仍狂飆4% 美股四大指數走揚、台積電ADR勁揚2.5%",
           "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQX0pJUnQ3VHdINU56Vkg4UXN5SXVrRk1fdkg0WlF5QzJqWlE0VXZjdmxpTU9XcktIZ3dJSG45bVRMN3d6aHg2LWFGck1tcFZ4NFFJa3FBbzFhNmF5Qlh6d0tzRmF6OTJzTzNMUmYxbV9RakY4dHkzeWFhUFNXYVBlcTJ3UkJXcGJlTG1wSDdvWlc0UHd2SmpEa3JFNS1MYVpCZHlPYjV4UGo5R0NRS2pCcW8zT1BJN1d6SGtKRkkxZ01JWmhIbmxaSEVyVXA4ZlhXQ1JOeUVBbUsxeUxxZ21heXdmZjJFYlpBMk9EVFJ0VXBUSHEtRkhkdGlVQjdrbWhhdHBQRXppcmVfbmVMWFFFcElaNjZ0OGhSM0hra0Y4TmtBNFNLd2hoSzFWUGhiRUdLMlN4b0tObl9ZODhRbTZXV2lWS2YwOGJnUXJLZFBiTUl4ZFZCR2RQQWZwNzZadUF4ODdWQ0NNLVRHRFdyQlZ6LXNXcWxPTzR4WW5UZWdPUlA2S0hwQVpKYkR3QW1VeFRWUWVfTUVQZ2FUNnBuQmxTOUs1SUlxdGxYM1NUaFpHZF9BSXBZNlJCRA?oc=5",
-          "description": "黃仁勳赴國會約談！輝達股價仍狂飆4% 美股四大指數走揚、台積電ADR勁揚2.5%  Yahoo股市科技股便宜本益比藏警訊！華爾街獲利預估恐太樂觀 超微、美光、SanDisk入列  Yahoo股市黃仁勳國會證詞談美中AI競爭：勿重蹈5G覆轍 基礎設施主導權不能讓給中國  鉅亨網黃仁勳國會作證 不認為黃樂是間諜 堅稱未損害美國國安  Rti 中央廣播電臺黃仁勳：沒有向黃樂透露機密 沒有轉運AI晶片給中",
+          "description": "黃仁勳赴國會約談！輝達股價仍狂飆4% 美股四大指數走揚、台積電ADR勁揚2.5%  Yahoo股市川普讚黃仁勳國會證詞「非常誠實」！喊話國會：該讓他回去工作了  Yahoo股市科技股便宜本益比藏警訊！華爾街獲利預估恐太樂觀 超微、美光、SanDisk入列  鉅亨網黃仁勳赴美國會閉門約談預備聲明：未向黃樂提供敏感資訊| 國際  中央社 CNA黃仁勳國會作證 不認為黃樂是間諜 堅稱未損害美國國安  R",
           "publisher": "Yahoo股市",
           "pub_date": "2026-12-01T15:10:00+00:00"
         },
@@ -746,32 +746,25 @@
           "pub_date": "2026-12-01T06:15:00+00:00"
         },
         {
-          "title": "Insta360 Ace Pro 3 首款支援「AF」運動相機｜可換鏡頭+可變光圈，街拍 / Vlog 通吃！",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDa2p2QnVkeFlCSWlUdS1zWHNxYXg1c3gzc1dFNWdOUTNlWXFTQnNwVDVJQlhDQWhsMTZ4YWtpckdQSldXemp1dnpnWXRxbTJUQTQzTnJ3ak9XMUJlVTNBU09aaWJTRnpR?oc=5",
-          "description": "Insta360 Ace Pro 3 首款支援「AF」運動相機｜可換鏡頭+可變光圈，街拍 / Vlog 通吃！  Mobile01Vogue潮科技｜史上最像微單眼的運動相機！Insta360 Ace Pro 3 攜手徠卡登場：可變光圈、自動對焦，一台抵三台太犯規  Vogue TaiwanInsta360 Ace Pro 3開賣玩法大升級！裝上復古手把秒變街拍數位相機  UDNInsta360公布",
-          "publisher": "Mobile01",
-          "pub_date": "2026-12-01T12:00:00+00:00"
+          "title": "美股反彈是真底還是假底？標普過去29次經驗透露玄機",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4SU1UN2M5ZHJKSExFbV9iNnVwZ2tSR2FOMDVOWTh0WjJBVG5FOGNEcHdIRWwybmhQZ2FPSmNzRUFLaEszeWZYTW5WaW9Qbnc?oc=5",
+          "description": "美股反彈是真底還是假底？標普過去29次經驗透露玄機  鉅亨網前往 Google 新聞瀏覽更多頭條新聞和觀點",
+          "publisher": "鉅亨網",
+          "pub_date": "2026-12-01T15:58:20+00:00"
         },
         {
-          "title": "傳黃仁勳擬「棄車保帥」平息高層內鬨 將撤換女財務長、限期騰空辦公室",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yaU1iakNLc2dtUk1xRE55blQyZndfQWt5bHpoTU5vSnFYRHVVT2hDUDR0T0ZKYjh3ZFdodGVvaWZYU0Y1UWs4QTM0dTVaQ1EyRm1YLWEyZkN1ZGRYdmFz0gFkQVVfeXFMTnM3MnIxeEJGUXlNYXhwU3dYdlc3MnFwR0FPc2sybGhESmJmTnF5VTg5TUQzVlVkVWxfdUpGS25wUFZmcE1FaTRYdFdHTTd1SFNMRWRxVDBVcXlOcHoxSFdLbVlyWQ?oc=5",
-          "description": "傳黃仁勳擬「棄車保帥」平息高層內鬨 將撤換女財務長、限期騰空辦公室  自由財經黃仁勳赴國會聽證前夕 川普力挺並稱超強晶片將登場  Rti 中央廣播電臺觀點｜黃仁勳回鍋掌舵，但那個「一呼百諾」的輝達可能回不去了  數位時代黃仁勳至少3度求見不成盧比歐如何保持距離同時效忠川普- 國際  工商時報黃仁勳告白：每天接受心理治療，與妻子那場對話最難  天下雜誌",
+          "title": "輝達保住黃仁勳代價曝光！董事會恐大洗牌",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EMEdacEhhTFlIeEdjZzNkWE1UMDI0N2p5QTF5OHFmcE4zenRtZkxCZHd0S3FnTXlsSGZUbjNLdHkwY0xXT0k5S3RTT3RZRjdhamtpVUJQc1MwYnFYa21B0gFkQVVfeXFMTnNVSnprelZJRE44Z3I2TkIzYzhPQzl3cTFUVVQ2UFduMmpacGpoU0VXczFCNmFVSWtNbXN2c1FWWDdzUlY2cEFUU3dBcy1zTmdDWXB2dkFlTEFLVTFFTFdrdDlKUQ?oc=5",
+          "description": "輝達保住黃仁勳代價曝光！董事會恐大洗牌  自由財經前往 Google 新聞瀏覽更多頭條新聞和觀點",
           "publisher": "自由財經",
-          "pub_date": "2026-12-01T09:40:00+00:00"
+          "pub_date": "2026-12-01T01:32:50+00:00"
         },
         {
           "title": "00918一口氣買進100張！陳重銘揭3大投資優勢：高配息、高填息、高報酬| 存股族愛ETF | 股市",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54d190SG1rQXBCOC1kYVF4bURycnQ0QTBUazZFUTdCa1ZPNTNfV1BzT0Jwd1NwOXpoSWNBY2s5RG1kajlkMnpNQnBLRzdQNXg4S2Vv?oc=5",
-          "description": "00918一口氣買進100張！陳重銘揭3大投資優勢：高配息、高填息、高報酬| 存股族愛ETF | 股市  UDN台股反攻ETF買哪檔？ 專家點名「這2支」：大漲不怕有遺憾  Yahoo股市投信：近3次「限空令」實施後2周 台股上漲機率高  自由時報00631L含「積」量120％ 今年來績效飆7成  工商時報一檔抱AI、一檔拚翻倍！00881、00685L布局策略一次看| 財經  Newtalk新聞",
+          "description": "00918一口氣買進100張！陳重銘揭3大投資優勢：高配息、高填息、高報酬| 存股族愛ETF | 股市  UDN台股反攻ETF買哪檔？ 專家點名「這2支」：大漲不怕有遺憾  Yahoo股市投信：近3次「限空令」實施後2周 台股上漲機率高  自由時報一檔抱AI、一檔拚翻倍！00881、00685L布局策略一次看| 財經  Newtalk新聞主動式 ETF 再添新兵！野村台灣科技收益主動式 ETF 獲",
           "publisher": "UDN",
           "pub_date": "2026-11-30T00:06:10+00:00"
-        },
-        {
-          "title": "〈美股盤後〉AI股強彈難救11月！費半漲近3%、Anthropic飆近16% 標普寫3月來最慘",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11V3h5WUNDazVyT2ZEY3RCaHFDUGJDTUZXcnZrUWVwa2NGcURIUncyRlJqUzZMOWQwR2FXMGtFOEVLcTdoVENFNHhCOA?oc=5",
-          "description": "〈美股盤後〉AI股強彈難救11月！費半漲近3%、Anthropic飆近16% 標普寫3月來最慘  鉅亨網走勢大脫鉤！費半狂飆2.74% 台指期夜盤逆勢下跌  Yahoo股市〈美股早盤〉AI買氣回來了！輝達跳漲助攻 主要指數開高  鉅亨網《美股》Anthropic、Alphabet帶領AI股衝 費半嗨-新聞內容-基金  MoneyDJ美股收盤》11月最後交易日收紅、三大指數月線收黑 台積電ADR漲3",
-          "publisher": "鉅亨網",
-          "pub_date": "2026-12-01T08:14:43+00:00"
         },
         {
           "title": "【美股盤前】美股震撼宣布：新制啟動！終於可以告別熬夜盯盤",
@@ -781,32 +774,18 @@
           "pub_date": "2026-12-01T14:15:00+00:00"
         },
         {
-          "title": "被動元件旺、日廠電子零件出貨衝史高電容破紀錄- 新聞",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLXk3M2hackZWd20xRFdyRWlNa2NsSVdtRGlHTXV2d3V2NTluM1RiUi15RmtLT0JLaEZwZUhCVXJkUjVIcVBpSnN3NlBsUjU4S2JWS1FxeUxnWFFGOXhZMUpZWkRMcFRvOFh2SHJoRHFabDJkSEw3Q3VIOTNfSWVCR3ZLRV9BaVVyWm8tcWdGdHlRdw?oc=5",
-          "description": "被動元件旺、日廠電子零件出貨衝史高電容破紀錄- 新聞  MoneyDJ三星電機拒降價成「被動元件春燕」？華新科漲停、國巨漲半根直逼400元  Yahoo股市村田5年砸1兆日圓擴產MLCC 資料中心用途將佔營收一半  DIGITIMES研調：消費訂單減、AI缺口擴大 明年首季MLCC合約價漲勢延續  鉅亨網村田：2030年度資料中心用MLCC營收佔比估5成  台視全球資訊網",
-          "publisher": "MoneyDJ",
-          "pub_date": "2026-11-30T23:00:00+00:00"
-        },
-        {
-          "title": "她棄台積電買中華電慘賠！網：廟蓋在哪？",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QdFRIMEU5MlNMUlA5Wk9CNG55ZnF0Y1ZqTlZ0ZmVYRWVLdU9XSjZoU1RJRG9VWVFjbnhua25UeGl5clQtOE5tNzJIOHJCNGRyWUNpTExCYmw3c2dl?oc=5",
-          "description": "她棄台積電買中華電慘賠！網：廟蓋在哪？  鏡週刊Mirror Media台股重返40K！巴逆逆突曬單「該直接全停損？」　股民集體嗨爆  ETtoday新聞雲台股狂飆1300點！「反指標女神」巴逆逆突喊停損 股民狂喊：年底五萬靠你了  FTNN新聞巴逆逆兩天前開始「賣台積電買中華電」！驚人損失曝光網友看傻眼- 生活  中時新聞網巴逆逆換股兩天少賺15萬 台積電彈上2335元、中華電走弱  BigGo",
-          "publisher": "鏡週刊Mirror Media",
-          "pub_date": "2026-12-01T16:36:00+00:00"
-        },
-        {
-          "title": "輝達攜SpaceX把AI送上太空！新超級電腦搭載72顆GPU 預計明年升空",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51NExwNWNBYkd3MUdzaTRwd1pWa3ZPeXNWVzM0S0RMT0pCSklCOVB6TzFWZUpxalFnZXhuV3ZyX1l1cEhwdGlfWFBLaDRGMVE?oc=5",
-          "description": "輝達攜SpaceX把AI送上太空！新超級電腦搭載72顆GPU 預計明年升空  鉅亨網前往 Google 新聞瀏覽更多頭條新聞和觀點",
+          "title": "〈美股盤後〉AI股強彈難救11月！費半漲近3%、Anthropic飆近16% 標普寫3月來最慘",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11V3h5WUNDazVyT2ZEY3RCaHFDUGJDTUZXcnZrUWVwa2NGcURIUncyRlJqUzZMOWQwR2FXMGtFOEVLcTdoVENFNHhCOA?oc=5",
+          "description": "〈美股盤後〉AI股強彈難救11月！費半漲近3%、Anthropic飆近16% 標普寫3月來最慘  鉅亨網走勢大脫鉤！費半狂飆2.74% 台指期夜盤逆勢下跌  Yahoo股市〈美股早盤〉AI買氣回來了！輝達跳漲助攻 主要指數開高  鉅亨網《美股》Anthropic、Alphabet帶領AI股衝費半嗨- 新聞  MoneyDJ美股收盤》11月最後交易日收紅、三大指數月線收黑 台積電ADR漲3.40  ",
           "publisher": "鉅亨網",
-          "pub_date": "2026-12-01T12:50:03+00:00"
+          "pub_date": "2026-12-01T08:14:43+00:00"
         },
         {
-          "title": "【美股盤前】黃仁勳今22點接受閉門問話 2巨頭再喊放慢AI開發！真相曝",
-          "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPSmFnLUJiRWZQSTJpdEJtN2E0QXpKeVowQnlUSW5sUGwtNWlOcjJyT01sQUE4S0M3bVlmdWZzNHBkVHBBemVUaVZnZHlBZmprTTA5UWRyZ0FpZTc4dlFSM3QydUw1WTZJRUlfYjRmMVpVOXBFa245ekJSUXJLTmhJek1QalJrSDZMZGlOa0xVcXQ3TURRVTNFNzFWMXpHeEpiTm80RjJEcC1ZYU0ydXdSZDR6Y2FOdUdFdjU1T1QtRW9mVWtqTW5ETnRxVUY3RkotMFl3WGZVUjdNbDc1ZmFwM2J3Yjk3TmZGNWl3NnJBZlJGZFViUTZ6YVRWLUJnLS03QU4yZ0JHODVPOVZ6YUpab3NSZlhnNW9mejc1NXFLRFpvOEllWDVGRXVuRlpWZzF3OElhaFFicHJpM2JUMTJjTFhleDAtU29ibk9ZdlBDa2pkS3hRU2QyWlR6WU9BNERNRFJZOXotbklqRFdkTDBIRVY0dzJWalhfRXNRY0Rkdzd5QXZBZnNTMGFPS3doaFlaLWRQX2ln?oc=5",
-          "description": "【美股盤前】黃仁勳今22點接受閉門問話 2巨頭再喊放慢AI開發！真相曝  Yahoo新聞Anthropic一句話引爆股價大漲超15% 軟體股反遭重挫  鉅亨網Anthropic與OpenAI主張為AI設下限制 對投資人意味著什麼？  Yahoo股市Anthropic CEO提五大原則 再籲政府立法管控AI發展  DIGITIMESOpenAI與Anthropic再度呼籲放慢AI發展速度，避免超級智",
-          "publisher": "Yahoo新聞",
-          "pub_date": "2026-12-01T13:15:00+00:00"
+          "title": "黃仁勳至少3度求見不成 盧比歐如何保持距離同時效忠川普",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBId0NXVTk1Y2VMRG9ubDgtUERqYmVodG5KYjUtZ0UxRExvRWdfVWlhbkhQcUFjc0I2czE5LUVWNXNRS0xNcTlOLUdqVWNLYjNiWHhvMGlETWllMHdybzJNLU5kQVc0NHlkWFBaeXZB?oc=5",
+          "description": "黃仁勳至少3度求見不成 盧比歐如何保持距離同時效忠川普  中時新聞網前往 Google 新聞瀏覽更多頭條新聞和觀點",
+          "publisher": "中時新聞網",
+          "pub_date": "2026-12-01T12:26:57+00:00"
         },
         {
           "title": "低軌衛星股價旺翻天！「這2檔」得三大法人青睞被補貨1.8萬張 連4日掃入華通又注資23.2億元",
@@ -816,25 +795,46 @@
           "pub_date": "2026-12-01T13:00:00+00:00"
         },
         {
+          "title": "輝達攜SpaceX把AI送上太空！新超級電腦搭載72顆GPU 預計明年升空",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51NExwNWNBYkd3MUdzaTRwd1pWa3ZPeXNWVzM0S0RMT0pCSklCOVB6TzFWZUpxalFnZXhuV3ZyX1l1cEhwdGlfWFBLaDRGMVE?oc=5",
+          "description": "輝達攜SpaceX把AI送上太空！新超級電腦搭載72顆GPU 預計明年升空  鉅亨網英偉達宣布進軍太空數據中心，加碼美國本土製造  鉅亨網AI 明年上太空！輝達、SpaceX 重磅合作 台鏈跟著起飛  經濟日報Elon Musk挺黃仁勳後再聯手 NVIDIA把Vera Rubin送上太空  DIGITIMES輝達攜手台積電、鴻海與美光擴大美AI製造估創30萬就業機會| 產經  中央社 CNA",
+          "publisher": "鉅亨網",
+          "pub_date": "2026-12-01T12:50:03+00:00"
+        },
+        {
+          "title": "被動元件旺、日廠電子零件出貨衝史高電容破紀錄- 新聞",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLXk3M2hackZWd20xRFdyRWlNa2NsSVdtRGlHTXV2d3V2NTluM1RiUi15RmtLT0JLaEZwZUhCVXJkUjVIcVBpSnN3NlBsUjU4S2JWS1FxeUxnWFFGOXhZMUpZWkRMcFRvOFh2SHJoRHFabDJkSEw3Q3VIOTNfSWVCR3ZLRV9BaVVyWm8tcWdGdHlRdw?oc=5",
+          "description": "被動元件旺、日廠電子零件出貨衝史高電容破紀錄- 新聞  MoneyDJ三星電機拒降價成「被動元件春燕」？華新科漲停、國巨漲半根直逼400元  Yahoo股市村田5年砸1兆日圓擴產MLCC 資料中心用途將佔營收一半  DIGITIMES研調：消費訂單減、AI缺口擴大 明年首季MLCC合約價漲勢延續  鉅亨網村田：2030年度資料中心用MLCC營收佔比估5成  台視全球資訊網",
+          "publisher": "MoneyDJ",
+          "pub_date": "2026-11-30T23:00:00+00:00"
+        },
+        {
           "title": "輝達GPU不再搶破頭？出口管制引爆庫存海嘯 租金兩週暴跌逾30％",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtbDAzRTNLRDRvdmY2YzBwNE9ubGlNYTZIeHhnVWVkY0FqUnI1bEw3d2R4SnM0N2VKMm9tTDN6akFjUVlwSGd3b1VoLXBSYnpOYUx3OTlYTlJ0S1BHend3?oc=5",
-          "description": "輝達GPU不再搶破頭？出口管制引爆庫存海嘯 租金兩週暴跌逾30％  工商時報Megaspeed爆133億美元輝達晶片交易牽涉阿里巴巴子公司- 國際  工商時報美肯定新加坡防堵晶片轉運 盼打造可信賴AI資料中心  DIGITIMES路透揭黃樂老東家Megaspeed面紗短短兩年AI硬體交易金額133億美元| 全球財經| 全球  UDN美國收緊AI晶片出口管制 英商Nscale與騰訊合約面臨嚴審  自",
+          "description": "輝達GPU不再搶破頭？出口管制引爆庫存海嘯 租金兩週暴跌逾30％  工商時報馬來西亞要求美方提供輝達AI晶片進口商名單 以配合落實出口管制  Yahoo股市路透：Megaspeed涉133億美元輝達AI硬體合約  Rti 中央廣播電臺馬來西亞拒絕限制外國企業投資半導體安華強調避免選邊站| 全球財經| 全球  UDN美國收緊AI晶片出口管制 英商Nscale與騰訊合約面臨嚴審  自由時報",
           "publisher": "工商時報",
           "pub_date": "2026-12-01T02:08:00+00:00"
         },
         {
           "title": "新台幣成最弱亞幣！央行揭貶值原因強調無特定防守價位- 日報",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NYWJBeFZyaTkxM3htMUU0YXFrREc0cmo0T3FUa2hKRHJTbDJTdElMQjdiNHcwZ2ljM3BLdFhlc3RXclJBaWxIalNJNkRVdktVWGxzNXNaSzloN0NFc05V?oc=5",
-          "description": "新台幣成最弱亞幣！央行揭貶值原因強調無特定防守價位- 日報  工商時報新台幣11月貶值 央行提四數據駁斥台美利差擴大說  Yahoo股市台股連4紅 新台幣微升0.3分收32.943元  中央社 CNA聯準會升息預期撐腰美元 新台幣震盪1.22角收小紅  自由時報新台幣開貶走升、升破32.9元 12月有機會終止月線連3黑？  UDN",
+          "description": "新台幣成最弱亞幣！央行揭貶值原因強調無特定防守價位- 日報  工商時報新台幣11月貶值 央行提四數據駁斥台美利差擴大說  Yahoo股市台股連4紅 新台幣微升0.3分收32.943元  中央社 CNA聯準會升息預期撐腰美元 新台幣震盪1.22角收小紅  自由時報〈台幣〉升貶互見觀望聯準會動態 升值0.3分收32.943元  鉅亨網",
           "publisher": "工商時報",
           "pub_date": "2026-11-30T19:00:00+00:00"
         },
         {
-          "title": "AI多頭驚現恐怖訊號！PCB女王揭五層蛋糕變「倒三角形」真相 欣興、台光電打折能撿便宜？",
-          "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNOUlOZS1DbzVBR2Q5VXF3ZzVPbEkwQ3NpUmVzczFxbVQ3OUdfUXMtcV9lc0NyaTB5bDFYSFFJVWlueWVnRjd2ZXY5a1JCWW5KdVIxa0U3Yzg1bXg2TFV5c2liRzUtTDJaX1l5V0F3UkF2V2l4eDd5VFNTaFhJNUpRb3Y2eEt6dEtoV1UwejhnZkJKOUoyemFTLURhSnA3OVNodnN4dmgyQU5XRERrekpiV2dEVV9aSVdkWUNkelZEUmljUmNRQWtoeFVicXVEdlFmeGFhQnNuZFA3R0VjcExjOG9KWEtrSjhJMEEzMjc3Z0NLQXh3OVNqSVB6SnUwalRQZkMxQVZveFU2QmxPdE56MnRNbTFtSHFnWENGLVBEcHFkTW9FTXkzWU1qZFFmRG41VWJHTmNLbERNejcydGRwemRSc2h6am82WXFtUDFfLVh0bFM4TkFScldFT256d0pZQzZBRS1LcXVKVFJsWWlSS1MxVjBadzhac1kyamxJY0xnQ1BkYzVJ?oc=5",
-          "description": "AI多頭驚現恐怖訊號！PCB女王揭五層蛋糕變「倒三角形」真相 欣興、台光電打折能撿便宜？  Yahoo股市7檔台股基金衝 周漲逾2成  工商時報〈財經週報-國際展望〉注定不平靜的Q4 輝達人事風波、聯準會升息機率高  自由財經跨過AI修正期　股市迎向新一輪榮景  ETtoday新聞雲AI去泡沫非熊市！中租：去槓桿迎長線買點，分批布局供應鏈  中華新聞雲／中華日報",
+          "title": "12月台股勝率高達80％！兩大集團作帳行情要發動了 可關注誰??",
+          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPS3BlN3JIZnktNTQ1ZlZlVlRLdE5ZQTdMdzQ1UFdQYkE4ZVlLc3JUUzlOWHFvWC1tV0ZHNW1raHhlQzE2WnBSX3Y3d3Y5RlpzZDI4eHducWtOSG1KWjJmNGlqbl95U3h1SkVjU3VtUlI1VDRrTWhVUDRjUU1ScHpxYzNOenhqeWJNZmdtWUxwazltVlZuemQ0ckNsMHFCRnFEbWtQSzRqb0k2RnBoSE9uT1ppSFh3UFpQYktfclBaV1R6UmVwN21qWUlTS1V4ck9Ub2NlMlRhMXNWM1hCMzlnci1ULWNfcm9RcFNnekpSUE1kN3dfR0VlWVNWRVE4dWpLSDI3bFhxMUNBY0RfTlBxc3lxdlpmMjVmY3NKOXlLcnNOR0dXQk5Fcjh6Rk5uaGVJa01rMXRwcUw1TF9QX3ZMb2N1RkNtVVVSSG9OZnNPTHJ5UHJuUld4UTIyUTUzQ3RUZ1VXSEd0TWhPSm5Ya2puQVh6MkNEbUk?oc=5",
+          "description": "12月台股勝率高達80％！兩大集團作帳行情要發動了 可關注誰??  Yahoo股市台股內資盤 大戶回來了 顯示市場信心回溫中  經濟日報年底作帳+紅包行情開跑、鎖定被錯殺的大成長飆股、光聖⊕、建榮⊕、華新科⊕、國巨  鉅亨網好股票發動了，會漲都是這原因；下一波會在....?  聚財網台股繼續向上推升，今日多檔好股現買現燈燈  華冠投顧",
           "publisher": "Yahoo股市",
-          "pub_date": "2026-11-30T21:37:30+00:00"
+          "pub_date": "2026-12-01T07:00:24+00:00"
+        },
+        {
+          "title": "台股12月迎耶誕行情！內外資搶搭作帳列車法人看好這3大族群- 日報",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FWTE4VEpXODcyQmNhT0pNYWN2ZGh5SVMySmJpNzB2VlBMeld5SnZwMTNISjNvcHNPcTduazg4VS1qWVJxTXFScFZEQ2U1TDNqRk96VkF2R3ljVVpLak40?oc=5",
+          "description": "台股12月迎耶誕行情！內外資搶搭作帳列車法人看好這3大族群- 日報  工商時報12月作帳行情登場！盤中加油「18檔」  三立新聞輝達、亞馬遜年底盛會登場 都首度把AI資安列入議題 零壹、華經等衝鋒  經濟日報年底作帳行情怎麼看？投信與集團作帳5大特徵、追蹤主力動向3大籌碼指標整理｜豐雲學堂2026 年 12 月  永豐金證券TWA00 加權指數- 12月作帳行情開跑，這波反彈看到哪？ - 股市爆料",
+          "publisher": "工商時報",
+          "pub_date": "2026-11-30T19:00:00+00:00"
         }
       ],
       "technology": [
@@ -844,6 +844,13 @@
           "description": "黃仁勳赴國會前 5頁重磅聲明講稿公開  Yahoo新聞",
           "publisher": "Yahoo新聞",
           "pub_date": "2026-12-01T15:05:15+00:00"
+        },
+        {
+          "title": "輝達董事會爆「大洗牌」！這人傳已遭解職 限期下週三前清空座位",
+          "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNUlQ2TWlNMkpCV21HX1N3dnY1ZkdwQmdRQ3FKTEdFNS0zV25iWDB4UnNvakhTZXJ2STZCd1NPSzBENnI5ekJvWHotSHJSRUlDdGlqaFNnR29wOFZCdktQLUVpR0dudUJuUldEM0E1ckFSQTV5QmJaX3FKLTRqdXl6VmtwaHFPc255ZVZKUkpzeTZ2OUE3UUhuSDFmdDZiNG5ZWHBxRFpQOVhDbXJlWkRUVnFHNEVBelFTOHNteWsyY2w0Mzd3alE1UHNwOEFKaVA1aVN5YW03enI5eGR1SEt2MFFET0FGU2lxM2xUQnF3OS1pQ3JqOVBfNG9uUTRuOTFSQ2s2aS1OVjJXQ3JhODRxUU9SVGpQaXNXTGY4d2xqODhKWVVZYy11VFZqY1ZsRWRZTUxOZ1NfLWhyaDRCN2JtRTE2QjJPUmdWMGNrdTl2WC1HVUoybGtpTHZjVU5ocEFwSnpKLXFwUVJTMlU1WGVqT0FINWhSRnNFVzcwOTZLVmVBRUFrX1A2ckRhQ0pEcW8?oc=5",
+          "description": "輝達董事會爆「大洗牌」！這人傳已遭解職 限期下週三前清空座位  Yahoo新聞",
+          "publisher": "Yahoo新聞",
+          "pub_date": "2026-12-01T08:50:00+00:00"
         },
         {
           "title": "SpaceX與特斯拉傳年底合併！盟立、所羅門10檔機器人概念股飆漲停",
@@ -895,13 +902,6 @@
           "pub_date": "2026-12-01T09:40:00+00:00"
         },
         {
-          "title": "輝達大整頓！「代理CEO」傳被黃仁勳逼退　限期清空座位",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtODlkUFFhakl2ZXhvakY5TGY1dGhIbWNDQ1p5cDV6MEFVanUyRFhxODdoRzBTR0JiNnVMMmNCbm1zTVF3Y0piVmtOZF8zOXpPTVFYUEx3ZmZnWUQ1eXfSAUtBVV95cUxPN2tOOVpEeXdWMjA0SzZvNWZYQ3QwRm9sWWtadXNzUWZfVDJxM0FQeFNEalpxMklVTHdSVUV5RFNXZ2tuRWhYbUlZZUU?oc=5",
-          "description": "輝達大整頓！「代理CEO」傳被黃仁勳逼退　限期清空座位  ETtoday新聞雲",
-          "publisher": "ETtoday新聞雲",
-          "pub_date": "2026-12-01T08:34:00+00:00"
-        },
-        {
           "title": "輝達重大宣布！",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GWkFmT3FqNXQ2V01IakVraWxUeEc3dEtlUHNVNjdJR0x5TERTbmhjTFhGdW5Pd3J1UWtTZzRNM2traHN5VnRxajdNbTZmUXVNVUh0YjZDRQ?oc=5",
           "description": "輝達重大宣布！  東森新聞",
@@ -914,13 +914,6 @@
           "description": "Gemini 黑五新用戶優惠不用再等了！Google 官方證實取消，理由是需求超乎預期  電腦王阿達",
           "publisher": "電腦王阿達",
           "pub_date": "2026-12-01T01:54:41+00:00"
-        },
-        {
-          "title": "《星之卡比躍然世界》發售日確定同步推出卡比主題Joy-Con 2 控制器《Kirby and the World Beyond》",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qc1VsRndOUlRERGxFcGNzUDhLSlpJTTRqMGVjSDBGUlkyNmJISm1maW9pUndONkVxN1lwb3pRekdUUU50VzJBTjQ0bncxUFkyNFN1c1JBMUo?oc=5",
-          "description": "《星之卡比躍然世界》發售日確定同步推出卡比主題Joy-Con 2 控制器《Kirby and the World Beyond》  GNN 新聞網",
-          "publisher": "GNN 新聞網",
-          "pub_date": "2026-12-01T16:30:56+00:00"
         },
         {
           "title": "倘若追求的是現代化的耳機音質與體驗，Sony MDR-3R也許並不是最合宜的選擇#sony walkman (254448)",
@@ -942,29 +935,36 @@
           "description": "Gemini Notebook 開放 API 與官方 MCP，個人帳號預覽期間免費使用  INSIDE",
           "publisher": "INSIDE",
           "pub_date": "2026-11-30T11:30:28+00:00"
+        },
+        {
+          "title": "AI多頭驚現恐怖訊號！PCB女王揭五層蛋糕變「倒三角形」真相 欣興、台光電打折能撿便宜？",
+          "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNOUlOZS1DbzVBR2Q5VXF3ZzVPbEkwQ3NpUmVzczFxbVQ3OUdfUXMtcV9lc0NyaTB5bDFYSFFJVWlueWVnRjd2ZXY5a1JCWW5KdVIxa0U3Yzg1bXg2TFV5c2liRzUtTDJaX1l5V0F3UkF2V2l4eDd5VFNTaFhJNUpRb3Y2eEt6dEtoV1UwejhnZkJKOUoyemFTLURhSnA3OVNodnN4dmgyQU5XRERrekpiV2dEVV9aSVdkWUNkelZEUmljUmNRQWtoeFVicXVEdlFmeGFhQnNuZFA3R0VjcExjOG9KWEtrSjhJMEEzMjc3Z0NLQXh3OVNqSVB6SnUwalRQZkMxQVZveFU2QmxPdE56MnRNbTFtSHFnWENGLVBEcHFkTW9FTXkzWU1qZFFmRG41VWJHTmNLbERNejcydGRwemRSc2h6am82WXFtUDFfLVh0bFM4TkFScldFT256d0pZQzZBRS1LcXVKVFJsWWlSS1MxVjBadzhac1kyamxJY0xnQ1BkYzVJ?oc=5",
+          "description": "AI多頭驚現恐怖訊號！PCB女王揭五層蛋糕變「倒三角形」真相 欣興、台光電打折能撿便宜？  Yahoo股市",
+          "publisher": "Yahoo股市",
+          "pub_date": "2026-11-30T21:37:30+00:00"
         }
       ],
       "entertainment": [
         {
-          "title": "「5星座」冬至財運到！ 雙魚吃飯都能賺錢 牡羊正偏財皆旺",
-          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPTDFZLXMyLTE3NGNOX3U2c0hDaHdKQXdIS2ZPNHRranU0UU85WjZNZ0pfdndrZGFxY1JzRTZ2WlRCa3p2WXFEdWlxTkFfWElMZXd6cEdLN1d2c3A2VzVkWlBJNVRMNjJ5THZpRUwzTGJuMEJSYXJlZ2d3aUUzMDhwWmVLSXhmbTJIUUNHWGVWRDlHU1lpTjQtcDBDRHNqcDhKZmRiNTFveUY2emhielRYYnJ3UG5jdTJ0eFdlaWFHSjZVbXc4c0NxM3BiTDR0WVQtWGp3azh5VGdoU1QzN19MRUhoVkxXWHRrSFFGTnJ1eHdhbjlYZmZnV0JSVElLNHhmc2duM0k3MTFEMFRBMnBDRVhjdl91MFFQZjhlOUFFazhDbVpSTG9TMWFYbEJURWptUVVZR0trUW1NU1E1LTA1RThoeS1hUXlwTjJrc2tONU1ZZ0ZVNGdqSm9pQll5TzA3R0ZLZUlYYnk?oc=5",
-          "description": "「5星座」冬至財運到！ 雙魚吃飯都能賺錢 牡羊正偏財皆旺  Yahoo股市【星座運勢】12/01：雙魚得到各方讚賞，「這星座」職場工作做事不宜急躁  Bella.tw儂儂誰能抱走年終大紅包？12月「暗財」大爆發 5星座揭榜「冠軍是它」  自由娛樂「5星座」熬出頭了！金牛荷包進帳 雙子有貴人相助  東森電視2026年12月風象星座運勢｜雙子別感情用事、天秤拒絕內耗、水瓶迎創新契機  ELLE",
-          "publisher": "Yahoo股市",
-          "pub_date": "2026-12-01T04:32:21+00:00"
+          "title": "永遠的阿福！ 英國資深演員米高‧肯恩 1 日辭世 享耆壽 93 歲",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vX2xvRDA2UWlQbXo3dkhUZ0dtWkxhdUNrdFNLTTlWN2s1Wk5TSG02cXlHQ29kWXNoMlRraEJCelNvRGVFVDdSQnBuOXFBeUtMZjNJSjBGMnk?oc=5",
+          "description": "永遠的阿福！ 英國資深演員米高‧肯恩 1 日辭世 享耆壽 93 歲  GNN 新聞網奧斯卡金像獎得主演員 Michael Caine 逝世享壽93歲  Business Insider Taiwan蝙蝠俠管家阿福走了！米高肯恩93歲辭世 傳奇人生謝幕  自由娛樂阿福離開了！傳奇演員米高肯恩93歲去世，《蝙蝠俠》與《金牌特務》讓年輕一代記住他| 李靖棠| 新聞  風傳媒曾與米高肯恩合作「麻辣女王」！",
+          "publisher": "GNN 新聞網",
+          "pub_date": "2026-12-01T19:15:06+00:00"
         },
         {
           "title": "健康網》楊謹華迎懷孕喜訊！ 國健署揭高齡孕婦掌7法平安生產",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EdnNYQnNUY0ZzdXFDTU1sb2tXdjRaM0RMX0NNTDMzUGdnalZoVFVtanJ5d2w3cWFub19aZjAxelkwZThqQ2t3TUM3N2M2NXZscGc5a2hHQnQxdXR2NmVFcWpWUUU?oc=5",
-          "description": "健康網》楊謹華迎懷孕喜訊！ 國健署揭高齡孕婦掌7法平安生產  自由健康網楊謹華49歲生日迎喜訊？ 楊祐寧1句調侃掀熱議  Yahoo新聞蔡淑臻51歲仍無生子念頭！凍卵13年超越「醫學奇蹟」免了  噓！星聞48歲女星楊謹華爆懷孕！醫嘆高齡懷孕超辛苦：40歲後留意4大妊娠風險  TVBS 健康2.0楊謹華爆「小腹微凸」疑似懷孕！經紀人鬆口「正在享受幸福時光」藏玄機| 娛樂  Newtalk新聞",
+          "description": "健康網》楊謹華迎懷孕喜訊！ 國健署揭高齡孕婦掌7法平安生產  自由健康網48歲楊謹華赴美3個月「小腹凸起」傳懷孕 經紀人正面回應了  Yahoo48歲女星楊謹華爆懷孕！醫嘆高齡懷孕超辛苦：40歲後留意4大妊娠風險  TVBS 健康2.0蔡淑臻51歲仍無生子念頭！凍卵13年超越「醫學奇蹟」免了  噓！星聞48歲楊謹華爆懷孕！老公Ben是「石油大亨」 夫妻竟由同個醫師接生  三立新聞",
           "publisher": "自由健康網",
           "pub_date": "2026-12-01T09:01:00+00:00"
         },
         {
-          "title": "吳建豪親密摟抱愛妻放閃！英日混血超高顏值合照　背後金主意外曝光",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zT09PbmlDU09SOE01SGxETG1YQXQ2Rkg4eVJVWW9YRmhlVjktcEo4Yk5uOVdSYWVUVnJ2SmNZbW90U1dHLWlPYtIBTEFVX3lxTE5YVlAtMUFYbTRnc3pEYjhWTmN0RmlLeDFVSWJ0blFrYksxTTNNTzh6dFdMNXAyOWpEczVQdkJpZDZrN2E3enR5YzR2Qzg?oc=5",
-          "description": "吳建豪親密摟抱愛妻放閃！英日混血超高顏值合照　背後金主意外曝光  三立新聞",
-          "publisher": "三立新聞",
-          "pub_date": "2026-12-01T07:09:00+00:00"
+          "title": "吳建豪混血美女老婆現身台北甜蜜放閃 泰國女星也來相挺",
+          "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxPMzBJanh0VGp4aGctTGJVekNJaHdMandhUWttd0YyZHNrOHI5eUtTSlNRQ29GR0J6dnVHajNreGQzcGpGT2FTNzBxVXphcXVjTVNzTFIxU2VLVW1lZklFcFgzY2JPWTVUWVZWX2hrSmNVSzVjaWowQmhfQ1pzVWhfMmZ2VllwNTI4RlA1dnFwbkdJYVU3YVpDOEJ0cEZKakVGVHVYUGFGMUQycDVsQk1YellzT1FveUVuWEY1d3dKdE5YLTRsbFVxMGdEVEE3ZjlHVmNHU2sxTzkxOHZGTzA1clNDRUdqcENKUzdSa2k2TG93cmVKbl8xQlNQSHAwc01FbXZTS3dxLTJoZlNqRkdTMTFiY0dVVC1vVzRmNjZralFWNDlMSHZZR3RzbHRyQWF3a0dXVTdyLWNsdkxzWmJKOFQwYllGdE9HUmdtTk9aNUhEQzRFX3RVTEdzYTJMbXN0X29EZVNDbG5vRnplbU80VW1Oel9uRXdyR2dYOVpqa0Q?oc=5",
+          "description": "吳建豪混血美女老婆現身台北甜蜜放閃 泰國女星也來相挺  Yahoo新聞",
+          "publisher": "Yahoo新聞",
+          "pub_date": "2026-12-01T05:43:49+00:00"
         },
         {
           "title": "台灣壽司郎《進擊的巨人》主題合作即日起開跑「瑪利亞之牆盛合」等聯名餐點亮相",
@@ -988,25 +988,25 @@
           "pub_date": "2026-12-01T00:10:19+00:00"
         },
         {
+          "title": "「4星座」12月運勢開掛！巨蟹正偏財開花、雙子事業大豐收",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBUlF0YnctSWhZQjZaUnFFVC1HM3JBNTYxU25YbnB3YzBxRTA5eFlnb3BFejhNOENoTjdiN1FhdGdDVktTOXFUYkxJXzNzZ295eXBfcg?oc=5",
+          "description": "「4星座」12月運勢開掛！巨蟹正偏財開花、雙子事業大豐收  東森電視【星座運勢】12/01：雙魚得到各方讚賞，「這星座」職場工作做事不宜急躁  Bella.tw儂儂誰能抱走年終大紅包？12月「暗財」大爆發 5星座揭榜「冠軍是它」  自由娛樂「5星座」熬出頭了！金牛荷包進帳 雙子有貴人相助  東森電視2026年12月風象星座運勢｜雙子別感情用事、天秤拒絕內耗、水瓶迎創新契機  ELLE",
+          "publisher": "東森電視",
+          "pub_date": "2026-11-30T09:59:00+00:00"
+        },
+        {
+          "title": "《聖戰士》真人版電影釋出宣傳影片 亨利卡維爾等人參與演出 2027 年 5 月於 Prime Video 登場",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpb2t6VS1FZFhTajFfd1JaWDktZFZVdDlaMTV2MVBaOElHdE00WWZIWm5HcVVKU2FTN3EwLTh0UFpONlZ0T3QzRlhaSnRZcXJuMEhIbWhYYTY?oc=5",
+          "description": "《聖戰士》真人版電影釋出宣傳影片 亨利卡維爾等人參與演出 2027 年 5 月於 Prime Video 登場  GNN 新聞網亨利卡維爾主演《聖戰士》 首批劇照公開  大紀元「超人」化身宇宙國王！亨利卡維爾主演《聖戰士》真人版電影首曝劇照  COOL-STYLE 潮流生活網真人版《百獸王 / 聖戰士》曝首波預告片 + 多張劇照！亨利卡維爾扮「阿爾提亞國王」召喚五獅合體  玩具人 TOY PEOP",
+          "publisher": "GNN 新聞網",
+          "pub_date": "2026-12-01T16:04:22+00:00"
+        },
+        {
           "title": "「9頭身美女」消失10年！親揭賣淫爭議喊冤「再窮也不會做那種事」",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLV0N5X3FfS2FfcnlZa0JpRGQ0UVdPLU9pY1ZTWFhlSjFGeFJFNjVnVC02R3o5d2cxMXFQcXJyLXBBdjJfamFsYS1TaUJUN0xkYWF4aFNDcllQQdIBX0FVX3lxTE9RRDBLdVM1RVFXajNYU0ViV1F4T0o3aGJ1YUg5ektubjRqeTR1QVVTSmZGblozNzhKTzgtNjZYblB5YnREemY1LWY0R21GalEwekctV3Z1U1lUanV3cjM4?oc=5",
           "description": "「9頭身美女」消失10年！親揭賣淫爭議喊冤「再窮也不會做那種事」  噓！星聞捲賣淫風波消失10年！性感女星近況曝 打破沉默：再窮也不會做  Yahoo新聞爆賣淫風波消失10年！女星罕現身曬「驚人近照」　25字洩真實心聲  三立新聞G.NA涉性交易消失10年首打破沉默！　揭罰款內幕喊冤：再窮也不會做  ETtoday星光雲| ETtoday新聞雲消失演藝圈10年…賣淫女星首度發聲！ 她喊冤「那不是我",
           "publisher": "噓！星聞",
           "pub_date": "2026-12-01T07:53:16+00:00"
-        },
-        {
-          "title": "《聖戰士》真人版電影釋出宣傳影片 亨利卡維爾等人參與演出 2027 年 5 月於 Prime Video 登場",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpb2t6VS1FZFhTajFfd1JaWDktZFZVdDlaMTV2MVBaOElHdE00WWZIWm5HcVVKU2FTN3EwLTh0UFpONlZ0T3QzRlhaSnRZcXJuMEhIbWhYYTY?oc=5",
-          "description": "《聖戰士》真人版電影釋出宣傳影片 亨利卡維爾等人參與演出 2027 年 5 月於 Prime Video 登場  GNN 新聞網《聖戰士》真人版首批劇照｜Henry Cavill 飾國王、五獅新卡士及 Prime Video 上架消息  KONGGOK亨利卡維爾主演《聖戰士》 首批劇照公開  大紀元「超人」化身宇宙國王！亨利卡維爾主演《聖戰士》真人版電影首曝劇照  COOL-STYLE 潮流生活網",
-          "publisher": "GNN 新聞網",
-          "pub_date": "2026-12-01T16:04:22+00:00"
-        },
-        {
-          "title": "台北跨年晚會卡司出爐！A-Lin、盧廣仲、戴愛玲連番上陣 南韓歌手YENA也來了",
-          "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQaFdaM3J4d2hnLVZFZWZrZEcxempvY2pTTks0SzdhaEpBOGoxWkxtZnlWcThfdEpucFRvYkNXT0pyOGNsdzBCd3ZpX0tpZHJqVU9MZVpCdG1YRVNva0VhaW42R3k3SjNsQ0hmZEluWHBQeXhDU3pBak1BREMxcUkwVHJ6bVVNTnU0bnJQMlJkOHVfdUl3VzB2LWpETUY5Qk5Ydy1DaExGMTF2Mmltc2l4eE9wdkhHNlE1dXkwb01hajFvaXpBSGxHTElGRkJEVElwcmNqb2NHZnFzcU9reEVxanh0QTNsYTNHcGFHOEhlUXNUYzdnaGhlN0hWQnhRMmx2MXZMa3ZGWVpSWmI5Qmc3Y1M3VlZSVENvNXZIR2gtWm0yMVVGUGQ4V25YYjctTWNwZE1oVndHRmxCOGdWQVpwaDFqZ0hnOFh1VUpLY0Z2TUVQcW9jeUhBZGJqNU5OZ1VVQ1h6LVVRN1NxOWhWdjQ2c3VoTTlFSWN2aG5GSGZiaUF1THc0NmdaRVdTdHhOcmpWLW96VTFDS1NQSV9CSU1OTGF6LTZUQQ?oc=5",
-          "description": "台北跨年晚會卡司出爐！A-Lin、盧廣仲、戴愛玲連番上陣 南韓歌手YENA也來了  Yahoo新聞「臺北最HIGH新年城-2027跨年晚會」 集結海內外獨家黃金陣容 超強卡司一次公開！  臺北市政府觀光傳播局2027跨年攻略》101煙火預告公開 台北跨年卡司、轉播平台及交通懶人包  民報台北屏東跨年卡司較勁 A-Lin、YENA、盧廣仲嗨唱  卡優新聞網台北跨年晚會公布主持及演出陣容 A-Lin、",
-          "publisher": "Yahoo新聞",
-          "pub_date": "2026-12-01T08:09:34+00:00"
         },
         {
           "title": "子瑜黑絲襪配NB鞋誘人美腿太犯規！一次收服愛馬仕7大精品 證明帶貨實力",
@@ -1016,11 +1016,18 @@
           "pub_date": "2026-12-01T02:30:00+00:00"
         },
         {
-          "title": "池昌旭、金智媛「深夜挽手約會照」瘋傳！雙方公司急否認，眼尖網抓包「AI合成破綻」",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JR1lSbXhrYmtQMTV5aWlwR3N1VXNja0JMSFdLaGhuUXBRcjJJTkh4WTBqQlJacmJmWjJNQ0o5d3Ywd3lOUmFYRURCM1FmQldqdXNVR0ZOWDfSAVdBVV95cUxOYmtHTnd0TUxQNWljVnVGMVp6bDVGZ3k5Qkh1ckprOXp0V3dEQXFFNWQ3U0FndWJ1ZTBSR1NwcVBQWXdFMGgyUlJkaE5uUDAxU3I5Z21xZU0?oc=5",
-          "description": "池昌旭、金智媛「深夜挽手約會照」瘋傳！雙方公司急否認，眼尖網抓包「AI合成破綻」  KSD 韓星網金智媛深夜約會池昌旭！照片曝光「經紀公司火速公布真相」  噓！星聞池昌旭、金智媛爆「假戲真做」約會照遭瘋傳！《愛在大都會》CP傳熱戀鐵證，網友瘋喊：拜託是真的  TVBS 女人我最大池昌旭、金智媛遭爆祕戀！戴口罩勾手照瘋傳 真相超荒謬  自由娛樂池昌旭、金智媛爆戀愛「浪漫逛街照瘋傳」 真相曝光「經紀公",
+          "title": "等了10年！金憓秀、李帝勳《第二個信號》無線電再連線！安宰弘加入演「過去人物」掀新局，趙震雄畫面全消失",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zenhUY01VSVRqNlJhRHEtaHJqR0UtQURxWUtOLURPdUhfRDkycUoyUVJGbkV1NGRqbEo4enQzeHpQUENIRFhEdjd1bTR3c3Jqa2E4LXhsSmbSAVdBVV95cUxQTGJrRVBaMHNSZlNlM2xHb1hvYUgteEJmS0g1MlFBNFhqOUxOc0JNdl9YMWRGcEx2bkFjdTJvRXVZdVlXbVBOOE9lMjYyVERBU1ZyMlQzR1U?oc=5",
+          "description": "等了10年！金憓秀、李帝勳《第二個信號》無線電再連線！安宰弘加入演「過去人物」掀新局，趙震雄畫面全消失  KSD 韓星網《第二個信號》綜合預告公開！趙震雄缺席、安在鴻登場！  JUKSY 街星《現在不是外遇的問題》金憓秀化身網紅身材火辣吸睛 與李帝勳主演《信號2》排除爭議播出倒數  上報Up Media《信號2》12/7開播！李材韓消失15年，為何躺在病床上？第一季結局回顧  udn 女子漾李帝勳",
           "publisher": "KSD 韓星網",
-          "pub_date": "2026-12-01T06:59:00+00:00"
+          "pub_date": "2026-12-01T01:06:00+00:00"
+        },
+        {
+          "title": "台北跨年晚會卡司出爐！A-Lin、盧廣仲、戴愛玲連番上陣 南韓歌手YENA也來了",
+          "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQaFdaM3J4d2hnLVZFZWZrZEcxempvY2pTTks0SzdhaEpBOGoxWkxtZnlWcThfdEpucFRvYkNXT0pyOGNsdzBCd3ZpX0tpZHJqVU9MZVpCdG1YRVNva0VhaW42R3k3SjNsQ0hmZEluWHBQeXhDU3pBak1BREMxcUkwVHJ6bVVNTnU0bnJQMlJkOHVfdUl3VzB2LWpETUY5Qk5Ydy1DaExGMTF2Mmltc2l4eE9wdkhHNlE1dXkwb01hajFvaXpBSGxHTElGRkJEVElwcmNqb2NHZnFzcU9reEVxanh0QTNsYTNHcGFHOEhlUXNUYzdnaGhlN0hWQnhRMmx2MXZMa3ZGWVpSWmI5Qmc3Y1M3VlZSVENvNXZIR2gtWm0yMVVGUGQ4V25YYjctTWNwZE1oVndHRmxCOGdWQVpwaDFqZ0hnOFh1VUpLY0Z2TUVQcW9jeUhBZGJqNU5OZ1VVQ1h6LVVRN1NxOWhWdjQ2c3VoTTlFSWN2aG5GSGZiaUF1THc0NmdaRVdTdHhOcmpWLW96VTFDS1NQSV9CSU1OTGF6LTZUQQ?oc=5",
+          "description": "台北跨年晚會卡司出爐！A-Lin、盧廣仲、戴愛玲連番上陣 南韓歌手YENA也來了  Yahoo新聞2027跨年攻略》101煙火預告公開 台北跨年卡司、轉播平台及交通懶人包  民報台北屏東跨年卡司較勁 A-Lin、YENA、盧廣仲嗨唱  卡優新聞網台北跨年晚會公布主持及演出陣容 A-Lin、YENA等歌手接力登台  Taiwan News5566睽違10年回歸！A-Lin、YENA都來了 網見台北跨",
+          "publisher": "Yahoo新聞",
+          "pub_date": "2026-12-01T08:09:34+00:00"
         },
         {
           "title": "朴珍榮《百日謊言》收視奪冠後氣勢旺！驚喜首登《劉Quiz》，再接下國民豆奶代言",
@@ -1030,241 +1037,22 @@
           "pub_date": "2026-12-01T05:22:00+00:00"
         },
         {
-          "title": "等了10年！金憓秀、李帝勳《第二個信號》無線電再連線！安宰弘加入演「過去人物」掀新局，趙震雄畫面全消失",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zenhUY01VSVRqNlJhRHEtaHJqR0UtQURxWUtOLURPdUhfRDkycUoyUVJGbkV1NGRqbEo4enQzeHpQUENIRFhEdjd1bTR3c3Jqa2E4LXhsSmbSAVdBVV95cUxQTGJrRVBaMHNSZlNlM2xHb1hvYUgteEJmS0g1MlFBNFhqOUxOc0JNdl9YMWRGcEx2bkFjdTJvRXVZdVlXbVBOOE9lMjYyVERBU1ZyMlQzR1U?oc=5",
-          "description": "等了10年！金憓秀、李帝勳《第二個信號》無線電再連線！安宰弘加入演「過去人物」掀新局，趙震雄畫面全消失  KSD 韓星網《第二個信號》綜合預告公開！趙震雄缺席、安在鴻登場！  JUKSY 街星《現在不是外遇的問題》金憓秀化身網紅身材火辣吸睛 與李帝勳主演《信號2》排除爭議播出倒數  上報Up Media《信號2》12/7開播！李材韓消失15年，為何躺在病床上？第一季結局回顧  udn 女子漾李帝勳",
-          "publisher": "KSD 韓星網",
-          "pub_date": "2026-12-01T01:06:00+00:00"
-        },
-        {
-          "title": "李亞萍驚傳失智近照曝光！回春20歲剪俏麗短髮　網驚：竟然是姊姊余筱萍",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pNnVxWWhVZEhBdG1yRzliYkQ4VnVXVnFQYTRDT2lQMnl6cFZQTHk1czBJUzNJYUpmalZRRklQU1VoYkZUYWt5T9IBTEFVX3lxTE5BUVk0SlAzWkFXLTl5NlFrZFk1UUNXMWtTZkhiTm9wc25FTnhFSkp4dVFIMGxmU2l2d3B4OFI5SjBXUWluTU4wSWJ4U3I?oc=5",
-          "description": "李亞萍驚傳失智近照曝光！回春20歲剪俏麗短髮　網驚：竟然是姊姊余筱萍  三立新聞",
+          "title": "池昌旭金智媛驚傳熱戀！「深夜緊貼親密照」瘋傳　經紀公司回應了",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9sRk8xVGZCUU5yN3BpXzJoU0txM0VQckpod1ZWa2NCZG43RmFHLUo1NG5ySDRsc2c4YVZ1aUhIUDdTbGkyNWV5N9IBTEFVX3lxTE5SOVM0aTVORlBzSXp5dUw3M3dOeHJhVDk3aGFqTkdkUUZIbjI2Z1NNMUlKckN1WDY1c1pXRklYZzQwdkdRSzY1ZUpvakE?oc=5",
+          "description": "池昌旭金智媛驚傳熱戀！「深夜緊貼親密照」瘋傳　經紀公司回應了  三立新聞金智媛深夜約會池昌旭！照片曝光「經紀公司火速公布真相」  噓！星聞池昌旭、金智媛爆「假戲真做」約會照遭瘋傳！《愛在大都會》CP傳熱戀鐵證，網友瘋喊：拜託是真的  TVBS 女人我最大池昌旭、金智媛遭爆祕戀！戴口罩勾手照瘋傳 真相超荒謬  自由娛樂池昌旭、金智媛爆戀愛「浪漫逛街照瘋傳」 真相曝光「經紀公司傻眼回應了」  鏡週刊M",
           "publisher": "三立新聞",
-          "pub_date": "2026-12-01T08:07:00+00:00"
+          "pub_date": "2026-12-01T07:19:00+00:00"
         },
         {
-          "title": "主持人康康「驚傳病逝」享年45歲！出道23年突傳噩耗 演藝圈好友悲痛送別",
-          "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQOFdJOFpURVo5b1h0bE1lMTVGRTh4WFVJUjl4b0NESXhsZmdDNzhLY2VrQWJuaTdsSlhXd3RXUFE1U0FFU09tMGZhMThwalBtcFlqaFF5LWczSlRFajQxU3JLZ0FoZmVYUUxhWEpDSVBxbDU5bWR2eVpJMkNrT0RDenUwOFJVVG9sc1NBYVg0Ui1BV1pWTmdTNDhZd3pCX2M5Unc4TENJakV2aVByeHh0aDBvQkd1TjBFQlN4cVFDQnhZR1JaTUNTMDg2TkdvQjI4aG9VOGZLenVEOEZtOXNoc1RQb0VCT0pWOFRFY2NXeVFMWnVHVkxIMEJYMGg1V21MRWhIU1Uwdl9XVFlaY0RHVjhpYnhNbXp2LW1DS2hIUGJoVzBRNTV2SEYxQmc1M2dUVS1QT0FaRDdqSjJXRHJCZWZZTUVYSk42NTNQbWdjVTRuS2dITURLYkpkLWhOMDhheVlMZ0dBZldZdC1XWVE1UzVJRzk4Q0Vtc3I2c3hwWm5sNGFRbmREcjdCZzdWOVZzTjVlTGdmeW0wMjZpazJYTFViOFFlLVYtZ0dKMVpn?oc=5",
-          "description": "主持人康康「驚傳病逝」享年45歲！出道23年突傳噩耗 演藝圈好友悲痛送別  Yahoo新聞前往 Google 新聞瀏覽更多頭條新聞和觀點",
+          "title": "李亞萍驚傳失智近照曝光！回春20歲剪俏麗短髮 網驚：竟然是姊姊余筱萍",
+          "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPakRsWVJmR0Q3eFJsLW9kVXZZcWJPejQwZ29VMzBFTzZoVWFBa3oxLWM5VVR5Yks3RW1HdGxmeTRueF9DaFZSZ3MxRmtjeXNGYmVscWpQTk1GRS1uUzh0cXdsdjhCcHA2YjRVMmRSVnNYamtBWWl0Vm4wWUZObkhlWE52S2xfYlpOd0xMWnYtVUR1QmExVk9ZSXFCUmV5amdWRGJYQ3F4UFFfVDJYaEtndW1Rb3d5Y01CR0xSY2NFZUlWSlZTNksxLUp2aTM3elFyS2p5ZHhLZnQ2bGpySVQ0T2RaQUs5Ukt5YVpCbmlZTTdxU3VMWDAyMTEySTgyb2x0alVnZ3dvWnhJUUlDZ2szRzN1bExjOU01c3BacWhRYkhFNnF6eHUyVm1hblA2TUpCMzM4YXV1d1dnM3h2M2RyRGFpWC05cHk0c0lQRU9lOU9CUG12TUg0emp1S1NXNnpIUGVlbFd6Wk96NlhIS08yRjVzTC0zeXI5V3BpZi1iNnRVOXoyZDNxQk45OWNndE0xZFNwN204eTNUa3FtTzRqS2FkME82MnNlbVNKcmIyNUN6NURaQUE?oc=5",
+          "description": "李亞萍驚傳失智近照曝光！回春20歲剪俏麗短髮 網驚：竟然是姊姊余筱萍  Yahoo新聞",
           "publisher": "Yahoo新聞",
-          "pub_date": "2026-12-01T07:23:10+00:00"
+          "pub_date": "2026-12-01T08:12:00+00:00"
         }
       ],
-      "sports": [
-        {
-          "title": "桌球》田曉雯亞帕運捲禁藥1金1銀遭取消 帕總：誤食營養品",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LREMxbEZtZVFxbDBqOFZYcW05eDhOUGk1OThfVldiclpEU0o3cUFSTTYzT2QxQjVBYWJweTFKemJXVlNkV1NDYkhudUUzZG91LWpNdDFBOHBCSW8tVUVNMNIBZkFVX3lxTFBuSmRxRktnZW56Tm01OUsyQUtodE1xaEFUeGZOemkxOHVVdjRpTXl3bFNwV3NkUmZJZUdMeXhkMV9tMXd3MHlZZGFXalVjTVJ2T2ZwVkFwY3lxN2tZdHRaa3RSOUpLUQ?oc=5",
-          "description": "桌球》田曉雯亞帕運捲禁藥1金1銀遭取消 帕總：誤食營養品  自由體育田曉雯藥檢未過亞帕運獎牌遭追回 誤食禁藥成分營養品  Yahoo運動田曉雯亞帕運藥檢未過 中華帕總：誤食有禁藥成分營養品  Rti 中央廣播電臺亞帕運／營養品未標示禁用物質成分 田曉雯誤食禁藥深感愧疚  UDN快訊／誤食禁藥田曉雯深感愧疚　教練王明月證實將提告廠商  ETtoday運動雲",
-          "publisher": "自由體育",
-          "pub_date": "2026-12-01T07:59:00+00:00"
-        },
-        {
-          "title": "桌球》太可惜!決勝局9:7領先連丟4分 台灣遭俄羅斯逆轉吞首敗",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01X3NaLVVtWVNkbDI5RUY4b3dkMC1PVXFVb3IyZnNYNEQxSExLbkloMVdMNHlSa1NWRnF5ck9aVVhzbkNTbDRrN0labjNmbmtSSUJvbEduM3V6Y3dHemRwTtIBZkFVX3lxTFA0cVpDSjdaVEFyT0R0cjhlQ1hfZDgtYXZ3aGlWaW5ab0pLNHZOWXdIWERVYXh4MFk4bDVidDMySXhoa243MTc4QTZaMjIxdzF1MTloMm1TbUxJMjFtT3FjTDNnLTBfQQ?oc=5",
-          "description": "桌球》太可惜!決勝局9:7領先連丟4分 台灣遭俄羅斯逆轉吞首敗  自由體育ITTF混合團體世界盃》中華隊單日1勝1敗 暫居分組第3  Yahoo運動桌球》「勝利方程式」再發威！台灣隊8:1橫掃波蘭奪2連勝  自由體育台灣對斯洛伐克 8:2 彭郁涵女單直落三、葉黃配11:9關門 混團世界盃3連勝  蕃新聞惜敗俄羅斯後回穩　中華隊ITTF混團世界盃擊敗羅馬尼亞奪第4勝  ETtoday運動雲",
-          "publisher": "自由體育",
-          "pub_date": "2026-12-01T05:17:00+00:00"
-        },
-        {
-          "title": "中職》確定有複數球隊對曾峻岳開出合約 最晚23日有結果",
-          "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPaGxzMEZjdDZha1pmLTF2UkdmMEZhbTRZV0Q0RmZOOFhDZ3Fwck1uZlp3WnZDZ29vQzhCQU5sRzcycFh6dmRKVzFfVExFQ2trV2pUcEJxakVaQWNtQ2dObTZKMk9RSnNYVllubFFfTzcwYkVsS2ZCaVd5Z05pSVlFblJydGhHMWgyQ3dORlBWNkZGWEI2UGdDaWNwWi13dnYwZlBTZ3lrUmNWWjRRMHpVemx6ZUlPdzIwZDFtdXB0SXpXZFJHbXljUFRiOXJjclBfd21QWTc5Y1MzZWwzM1hrTkVBME5kNlJYWnVCLU5ZM3hBOVlMMmxiQ2NZVXF1a1dXanZnVUhtS2ZNMHgyRHoydTVUaDAtTVM5Um50M2RLZlY2eFZtTW9yUjExMTNTc1E1UFIzVC04OTJJQnpoU3NxQU9JWGlKcDBaWk9nRTVOMXJ4Z1paOGlrTGp0SFh3b1FEbDlEREctNUNDMHM2OTVjNTMtWnlodw?oc=5",
-          "description": "中職》確定有複數球隊對曾峻岳開出合約 最晚23日有結果  Yahoo運動MLB／韓籍重砲旅美夢恐破滅？美媒爆乏人問津 亞洲選手拚簽約剩曾峻岳  Yahoo運動中職／史上第一人！曾峻岳傳與大都會簽小聯盟合約 開啟入札赴美新頁  UDN赴美機票都訂了！韓國29轟重砲盧施煥留韓華　美媒看見一項隱憂  ETtoday運動雲大都會簽過哪些台灣人？僅1人上大聯盟：曾峻岳有望寫隊史第1紀錄  NOWnews今日",
-          "publisher": "Yahoo運動",
-          "pub_date": "2026-12-01T06:34:29+00:00"
-        },
-        {
-          "title": "中華職棒37年 富邦悍將戰力外名單評比 - 中職 - 棒球",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEbDFHNUROUFl6OUJaUXpidXEtbXFfV080aUNLUFBBelRMbUN2OXBqU3JKanNFNXRYLVN6b01JQWJWaXhMa0ZTeU5GSzZkS3Bn?oc=5",
-          "description": "中華職棒37年 富邦悍將戰力外名單評比 - 中職 - 棒球  運動視界Sports Vision中職》王維中再遭排除60人名單！台鋼續留恐再降薪 其他5隊有意吸收？  Yahoo運動中職》昔日「玉山大曲」嚇壞兄弟打者！前獅1指引退：不繼續催殘自己  自由體育中職60人名單公布後，你最關注哪項發展？  LINE TODAY中職／江少慶恐遭大幅砍薪！黃子鵬有望登土投「薪一哥」  UDN",
-          "publisher": "運動視界Sports Vision",
-          "pub_date": "2026-12-01T07:47:48+00:00"
-        },
-        {
-          "title": "MLB》道奇補強先發輪值！ 2年3400萬美元簽下右投Clay Holmes",
-          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPeEJuRXd3VUVOMlNCMFJQUS1xR0s1Z1dSWEZBbmE1Q2lEQU13eGlxZkpBeVJDR2JfelppeTd0ZUg2OXREd1VMcnZwWGhfSlpJWVcwSG1wYUhRd2xPTHBnVlNuYTk5LXpfWDJ6YV9SckJ1ZmJOWVZjbDFmd0tzRzZRN3llcEcwVlNnOUs0aHZWS2l0ZUZ4amIzLVpPclFxQXlKbWtaWFp1ZFNJLVdhYlRWSEpzd3dlN3VWeS1sN081c080V0t5V1VFR1FWZnNlMTVRR1V2TUNUTEpwNFFjR1U2ZUJNTG5BWjA0VmZDV3RlSThCak5rTmxFZ0tPank4REJDMm1OdGJKNmp3YlFqOVowM1VXMzFPNGZBNGU4N3d0YVYyZHFEb21uajQzR1BIWU9iNVJhRUFLMnM?oc=5",
-          "description": "MLB》道奇補強先發輪值！ 2年3400萬美元簽下右投Clay Holmes  Yahoo運動MLB/道奇衛冕失敗、賽揚又簽不回 封館前出手簽滾地球大師  Yahoo運動MLB》防禦率1.59牛棚大將回歸 洋基2年3.94億續留Blackburn | TSNA  LINE TODAY道奇補強先發輪值！2年10.2億網羅滾地球大師霍姆斯  ETtoday運動雲MLB》終於動起來！道奇簽明星強投後還想",
-          "publisher": "Yahoo運動",
-          "pub_date": "2026-12-01T03:49:29+00:00"
-        },
-        {
-          "title": "快訊／鄭宗哲遭老虎DFA後動向曝光！將加盟波多黎各冬盟螃蟹隊",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tYkJpeDc2U1RMRGxNc3pra19ramR3ZU1Famg3RlVoaG1laGRzQ3ZNcUNYVFJXNjRPbnlQUFBGS1B2TUI4NEVVNkZXRzJxbXk20gFPQVVfeXFMUFZxbXdUMjFLNTl4WkgtMFBTY2FqR2RuY21iY2R5ZkgxMjlPdmZmU2Z3RXlFT0JZcXA2QUpVdXhpNk5mS1ZhM0RhaXpCcDdIWQ?oc=5",
-          "description": "快訊／鄭宗哲遭老虎DFA後動向曝光！將加盟波多黎各冬盟螃蟹隊  ETtoday運動雲MLB》鄭宗哲睽違4年打波多黎各冬盟 休賽季延續手感拚重返大聯盟  Yahoo運動MLB》鄭宗哲遭老虎DFA後動向出爐！打波多黎各冬盟備戰明年球季  自由體育金河成將助攻李灝宇爆發？運動畫刊：有望讓他在二壘解放打擊火力  NOWnews今日新聞MLB／金河成1年500萬美元加盟老虎！年薪縮水至4分之1，韓媒示警恐是",
-          "publisher": "ETtoday運動雲",
-          "pub_date": "2026-12-01T03:15:00+00:00"
-        },
-        {
-          "title": "道奇國聯西區霸主地位受威脅？教士瘋狂補強還想搶37轟重砲",
-          "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxNUVAzUnhCSlFRQi1UMEVYdWc1Y08zUmQzcWJXOFRHYjhYZ3NERzJXcndUb0dYSUJQUE5aY3h0X0g5QkZJb2l6dGVreWpuZWJGLXNGelEyUXI1Q1F1c09yWlZCS0pfS0o3MTE4dHFJTlZTc3hQT0pzdDNEekdvR2Y0aVdGc1BYU3dhdzZSWUp0ak93SWJFSnBnUVgtblQ1LWp5aTdNRDJ1X2I1bU43TmxiX2d3bWkyMTBzUHh5TGlvVndsdGNPakp3ZEJaa1dfWS1saVB3cjJmVjFvR09iNjYwMFlNM0VseURjM2YzTFhwZUoxUHBZaGZtQUJfUzM2eXludEhXNjRDekFTbnI4Rl93YmdhcnVDNHpxQ05IWU5JUWtJLXFkMW9VU21BWV9iVXk2T194c3pOdUJ6cEo3dkplV3NJMmNSd1VGVHZ6WUktTW5CdmlvbmNaSTV0LVRWSFlodjEzcTBvMURWTjNVUTU4VG1LYXRwZ0d1U01XWWtMRVpZRkg4SEtyNFhqTTY?oc=5",
-          "description": "道奇國聯西區霸主地位受威脅？教士瘋狂補強還想搶37轟重砲  Yahoo運動日職雙星轉戰大聯盟｜新聞事件整理與重點摘要  Yahoo股市MLB》道奇新世仇殺瘋了！砸6年27億破紀錄大約 續簽最強火球終結者  自由體育鈴木誠也加盟牽動教士布局！小塔提斯擬重返游擊  ETtoday運動雲MLB／「簡報做得很棒」 佐藤輝明曝選擇小熊原因：最需要我  UDN",
-          "publisher": "Yahoo運動",
-          "pub_date": "2026-12-01T02:54:33+00:00"
-        },
-        {
-          "title": "日本職業格鬥賽奪命意外！33歲選手「昏迷腦出血」 搶救21天仍不治",
-          "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNLV9xY2tNeHRqb2VyVHk2RjlRcFF5RkJPTFFjaDFxc2JKMjRuYU5qaTFvX2lwTGswSFBydnhoODZFWC10NkFUNHN1U2t1OGQwS2gyNWIxWGpDTGFLY1hCMWZHS0JLcVNuZWlBNFBsbDM5elRzSmtGOVotdXhfeFh1dUlELXZhUE5XTFdVNTE0dXdmUGJoajd3Mklid2hOMjQwaXBMQXhxMUZkT1hibVdBNjRSc1JYTE5ueXNfZ2lUZjdySW0wUkNINE82dHl4cFcyZmhfbC0xaUlESkNoMUtNMkpvbzFzWDRPRVpqXzVqVWJQVFNnQjQyRmNkRU9xZ3V4YlpydzdHVWI5c1VMWjZCT1J2dUM5bS1ldmJuTHNMSkRFTHlJM0EyTGp5T3B4S3dyZVdSVWhOQy1rRjVsQVdJOFdWZllUQ2pKdFVxaXNoaWNnWTFtNjYwQ0dkamR4c3hnYmRGYkNMQWd0X2p2THFjZThZWWMzN0xxVng5OG1Ea3hmTEtSQ1JaLUZQNEJEbVo4UEE?oc=5",
-          "description": "日本職業格鬥賽奪命意外！33歲選手「昏迷腦出血」 搶救21天仍不治  Yahoo運動",
-          "publisher": "Yahoo運動",
-          "pub_date": "2026-12-01T09:37:00+00:00"
-        },
-        {
-          "title": "曾雅妮從球后跌入低谷 落淚「曾覺得自己很丟臉」如今重拾冠軍",
-          "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxQMk9HLUNGTnhxWVVxeEZFNHczcDhManhTdHF4c0VyNGVOUlVEVWg4cXF0OUNaTlF0SVpVOGlHX0dLbUhiU2F2cS15Q182cTlsWEljUHBOVjBXNUJZZENmbXFYVTVYekEwMElZa3JtcHJiOXhqb3FkZ2lyQmE3TU1ZR3Q0SDZRLXg3VzhieVpuUkw2X05uck5HZVFMaTd6RnZmNE96azVzcFBvS1E5bjdBcFZiUEtHWDctUXdIOHdUTmhaa05kR0g5TEhZbzhHeXZfdGRfV0lRUUpNRUVvSGVmM2NZRWE2ODBFVVJoOG1tZzg0eDlOY085M0daTUdLOGpjZ0xKbU5JZkVmVTNDVmt4Z0VyNWhsTW51bjhPQk1nTDNjTzR1and2Q0F1Z3g0M2Z3TTRkSlRYblZzNzJ6bEczNHFmWUdRd21NVUZJUVFKdkZLNzdBTG5yZHU4S0hpVW5KTXpSX05nRmhPVk5ULUcwZXBvUC1lellXN0t6bDZEQkxpN0I4MkdkdzBzUEFUZGFNTUtGV3ozemQ3YkJqYXVobFdTTEk?oc=5",
-          "description": "曾雅妮從球后跌入低谷 落淚「曾覺得自己很丟臉」如今重拾冠軍  Yahoo新聞曾雅妮情緒潰堤！紀錄片揭低谷黑暗期 她一看到球桿就發抖：慶幸沒放棄  Yahoo新聞2026年12月電影上映片單一次看！《沙丘：第三部》、《復仇者聯盟：末日崛起》年度壓軸大片登場  TVBS 女人我最大高球／亞運奪銅振奮 曾雅妮宣告：繼續為奧運加油  經濟日報「微笑之後」試映會曾雅妮淚崩感謝每個陪我走過低潮的人| 運動  ",
-          "publisher": "Yahoo新聞",
-          "pub_date": "2026-11-30T22:30:00+00:00"
-        },
-        {
-          "title": "助教與球員同床？南市永仁高中驚傳師生戀與霸凌 校方回應了",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iY3dEUmdWbDRWaXA0RDVmSFRhdGNvQ1BxNzdQVDVDdkhoVmR5U29YZ3N1VmdSaEp2YWNaeHdYRTBFUnZGU3Fqa2FJY3c1NHQz0gFWQVVfeXFMTV80UVAwZk5VZDdkQnd1azJ2S1o3bVpmVzU3dmJhRVk3VGxiRGdPVmYzZGZsWDlLdU5Ea2tqNlUtRFBVenVMcUFXeHg4dFpUQXNMSG40b3c?oc=5",
-          "description": "助教與球員同床？南市永仁高中驚傳師生戀與霸凌 校方回應了  UDNHBL女籃名校遭爆師生戀！檢舉者母女遭霸凌離校 台南市教育局說話了  Yahoo新聞HBL女籃爆助教與球員同床！台南教育局說話了  東森新聞HBL名校「助教與球員同床衣衫不整」 她遭孤立、霸凌被迫轉學！教育局回應了 | 鏡週刊  LINE TODAY校隊畸戀爆霸凌2／包庇女助教卻「解決提出問題的人」 校方加碼恐嚇：查了就沒球打  鏡",
-          "publisher": "UDN",
-          "pub_date": "2026-12-01T08:31:24+00:00"
-        },
-        {
-          "title": "NBA／賈霸之後最強中鋒？瑞佛斯潑冷水：溫班亞瑪還贏不了約柯奇、歐尼爾",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aQzBJVkVGaFJBSmotWTRDaTJxaGJ1d2ZJUnNHU3pUUEp1N0hrMkZ0aGFVY1EzU1IxQ3hINlBZSjE5T0VPZlRhekhtRWlwSFVN0gFWQVVfeXFMT19oNnJ6cTctVXJHaWJoNF9jT0stM3g4TnhrWVpENG8tZDFiVDFubUxvVGItMXhDZUFXTFhjYnlWc3BUOGRqLWtqeTc5RERTYzZPV3RoVXc?oc=5",
-          "description": "NBA／賈霸之後最強中鋒？瑞佛斯潑冷水：溫班亞瑪還贏不了約柯奇、歐尼爾  UDNNBA》Wembanyama還有進化空間？隊友Harper看好其尚未成長至完全體「還有另一個層次的他」  Yahoo運動太狂！溫班亞瑪轟40分10籃板7阻攻　超越唐西奇又破神紀錄  ETtoday運動雲分析／馬刺終止三後衛先發實驗　哈珀回替補反而找回最佳化學反應  NOWnews今日新聞NBA》溫班亞瑪砍40分再創史上",
-          "publisher": "UDN",
-          "pub_date": "2026-11-25T06:32:04+00:00"
-        },
-        {
-          "title": "NBA》Luka Doncic談為何替馬刺球迷求情「不希望他被禁賽」",
-          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOazZXMzIyU1Rfd3RFVFROVHN6VFhiZmh0SlQxSWp6Qm5odVRoWWNwNXBjd2FGWDhGNXEyU2d5X3FMQy1hYmpTMk1sTXRpZEkwXzBfUkNFTS1Rd1hmSkhWZ2lNWTFPcVZqOFMyUTZ4MDNmQnlpVW9TSjlxSGtKNEZhbnhfWllHeEUzSkpTOVNMcXN1bGM2ZElmeHhXcDM0QjJoYTVGYzhfeFhoV25oUkhkLTBGX2IySDNNQWIwVlpZVU1vaHRVbk1NZDZ6Y3hiRTRKVDNvRl9xODBMNFhFVndpaW12Qk9TNGcyUnMxVkkyWXBSNmJnbEh1aGlVejJDSFNYNFgxRk5iODJac0RhSVFiV1labklFdnY4Y2VWaFlBNXlNbHVWbXd4VTQyNDhDZXMtTnZZRVpndHZjZlFmTGlia3ByRnpSNGJqcTVWOU1iUER5eHlqb1c2U0g2UDhlZ3M?oc=5",
-          "description": "NBA》Luka Doncic談為何替馬刺球迷求情「不希望他被禁賽」  Yahoo運動NBA》唐西奇丟護腕風波落幕 球星主動聯繫、馬刺與聯盟不予追究  Yahoo運動被推一把還替他求情？Doncic親電聯盟保住鬧事球迷，盤點NBA最暖心的「以德報怨」時刻！ - NBA - 籃球  運動視界Sports VisionNBA》賽後衝突遭球迷怒推！東契奇主動聯繫對方盼聯盟免罰（影音）  自由體育NBA》",
-          "publisher": "Yahoo運動",
-          "pub_date": "2026-12-01T06:59:59+00:00"
-        },
-        {
-          "title": "MLB》洋基賣掉生涯32轟超級工具人！ 美媒揭曉交易包裹",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yazRBRzMtRExDWngyU2N1djlMNWlhejNRS3BOeUxHcFZ0cFVsLVJ6Ti1GTjZseTU5MTl5aS1vY2ttWjJtTVM5bG9HcjVWTjB1ZUNiQThoM1pDV3lTVnBZbdIBZkFVX3lxTE5ad1BiS1N4UVR0ZUVqNk1yYkNXNlU1WldsV3FKZGh4OUdqWlQwTk1WWXZEazVoaUZ5UVFPc010bk5kUml5LVBQd2YyM29SUXRfcDRWZzlycnRsNE9MdzZ5bmI4UU5uZw?oc=5",
-          "description": "MLB》洋基賣掉生涯32轟超級工具人！ 美媒揭曉交易包裹  自由體育​MLB》洋基終於簽日本投手！小聯盟約網羅22歲火球男  Yahoo運動洋基一換二！送走14轟34盜卡巴耶羅　水手迎回自家出道盜壘王  ETtoday運動雲MLB》2屆安打王來拯救洋基打線 厄萊茲將成全隊唯一個位數背號球員 | 麗台運動  LINE TODAYMLB／打線被K到老闆說重話 洋基3年4500萬美元簽球棒控制王者阿拉斯",
-          "publisher": "自由體育",
-          "pub_date": "2026-12-01T03:03:00+00:00"
-        },
-        {
-          "title": "冬盟／對日職聯隊先發2戰11局僅失2分 雄鷹小將透露自己的簡單策略",
-          "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPdUxrUEFKWUlBRmM3MzNuSzQxSWd2X0Q3VGtkdE1ickhWcE9yQk5PTk5tQ2VHdkZNczBsZUQ4UWNRaVVTd3hLc3c0RE9uYXI1NkNwUlNmdGp3MEhqcUVtN1BTZGV2ajJzU0tVNnZ0Ymxjczk2Wnd6YUV3M1dIOG9IXzBiaTRZZDFUcmk1Rmc2R1M4TWwxRHlHdTVTdjFKRG9qUEM2SGI2V3Q0LTlSMnk5X0JJM2NwTjExem14aTlzUjFGbmIxTGlfQXBNc1R1NXlzNjNyeEF6NkVGeURsVFp1aG5fWFdpTjBnTUExbnlUb3h2ZDRfNC1MTVFmUjFaNVc4RnE1RXVYWEloQkpCcGJacU1yQmlVRlV0RUM2aFFYOXNZM0pTV1Vyb3I4T3o5azBtNTVVNkh6XzhKM0VLR09yYkVsR0xsREhFQ3l5S2JzR21tSXZ3QnNOWVAyWmY1SWVLV0hoa3VjclRaT2VqOTJVQklzbkEyQ2FwTjZyQ3hjdUtxMnUxS3BFdm5QSlQwc0ltRlZpQ3RzcUEyb3pianBPY0RCOW90VWpM?oc=5",
-          "description": "冬盟／對日職聯隊先發2戰11局僅失2分 雄鷹小將透露自己的簡單策略  Yahoo運動冬盟》台灣海洋打跑守狀況一籮筐 「輝總」語重心長  自由體育冬盟／邱立璿5局好投壓制日職潛力新秀群　台灣海洋仍遭完封吞敗  三立新聞冬盟》台鋼潛力新秀徹底壓制日本打者 高國輝大感驚艷  自由體育海洋連續盜壘失敗 高國輝坦言教練也有錯  鏡週刊Mirror Media",
-          "publisher": "Yahoo運動",
-          "pub_date": "2026-12-01T10:13:00+00:00"
-        },
-        {
-          "title": "日職》軟銀王牌18號易主！徐若熙主動讓出 森下暢仁將接手",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RcEg5UGQzYVhGeVVraldRYm5tcENXcHA0SW1TOTVXWjdJd0hnMzdVaVNkQ0tfeFFzcExZSlZna3Jra1JHMHV5VzAtQWtINE9DMlRzMnNNakpnSHc2UzBIcNIBZkFVX3lxTE1NYTQxR3duMEpXMVhfVWxRaTRqa3c2VGpQWnFxTWhNV3pNMEhGU2lIOFcxOEJxbDZIWUd1MWxqcUtzMGZ3UmJYREtvVDJLaE9yTmM2NjVLa0lTaXhSNHR3MFRqYnRFQQ?oc=5",
-          "description": "日職》軟銀王牌18號易主！徐若熙主動讓出 森下暢仁將接手  自由體育徐若熙換掉18號背號「求改運」？獲軟銀球團同意新球季將改穿「這號碼」  Yahoo運動日職／軟銀去年端「18」號球衣當賣點搶人 徐若熙只穿1季改穿「28」  UDN4年20億銀彈奏效！森下暢仁重磅加盟軟銀 日職最強輪值成形？ - 日職 - 棒球  運動視界Sports Vision廣島床田寬樹回應森下暢仁轉軟銀！自己FA去向仍未決",
-          "publisher": "自由體育",
-          "pub_date": "2026-12-01T00:45:00+00:00"
-        }
-      ],
-      "health": [
-        {
-          "title": "愛滋病毒量「測不到」等同康復？ 感染科醫師解開停藥迷思",
-          "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOZW83Tkd1NHNWS2VPREt1STQ1WUJpM1QtdGhlUzZSZzlSRC1xTlh4cTRySm5md3hJa2NvQTl3bWZYY2pfSC1JR0ZZd3lQaTZtX3hzYm1NdGZ5bGJNZ3BlZElZd2wya0ZweWxwNEUyd1E0dGJPMHlWRjBXUUVEX1ZRNHJ5SzNSMFQ5aEZSODBxbXRFRnM3d3dEZUd4YVBTOGViQzNrOGJUTWRPOEhvcVFnUEYzOTRIUFhSRUI3VTlzVDJ4V3dtS0NJNU5YY0twRWowM2tEVTdvVF9uQUpkWVhDYzVsekhuUElrVlJQUVNzQkl3U3dxTnFpcjhvRXZNa2tDMWZIRzJwSHgwRVFNem1Ca1FITkFoQjJOd1dtLTA4Rk9PeW1lcW9EczA3cEI3SFpCMTRNVUc0YS04eDB6Zmp3ZEo4cV9BTWIweEE5SGlzTS1OcmhDS2V3S2pzMDhIQnBrS0pqZXRRWVRCQk9iT1NtWWlBbC16aFhCUkMybWZZRUE1WVhrMFE5VG5pSU8yMWZZQUtnaGtXdkFvQ2lQNWF4am9palNXZWxEZVFFQ3Jmbw?oc=5",
-          "description": "愛滋病毒量「測不到」等同康復？ 感染科醫師解開停藥迷思  台灣好新聞世界愛滋日宇宙啦啦隊應援 衛福部拚「三零」目標  中央社 CNA響應世界愛滋病日 中市衛生局呼籲定期篩檢、及早治療 共同打造零歧視環境  臺中市政府全球資訊網感染愛滋14年仍難忘「被迫分手」 病友盼有天吃藥不必再解釋  自由健康網「終結愛滋，從取得服務開始」！臺東縣衛生局x東大舉辦「步數×種花」 健康閃聚愛滋與性病匿名篩檢  Ya",
-          "publisher": "台灣好新聞",
-          "pub_date": "2026-12-01T07:19:27+00:00"
-        },
-        {
-          "title": "疲倦、頭暈別只當過勞！骨髓纖維化恐致貧血醫談治療選擇",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yNDVyalRKLS05UjhRMVp6QjJuTFVqaEpaZllOb0wtVW40b2RTLVVZWTZFaXNpTzY2RGN5Z0JFcDB0NDh0Zk9hUGllSXlqZXY3dUxwaGdlSFV5RVBDMkxQQllTajVidzg?oc=5",
-          "description": "疲倦、頭暈別只當過勞！骨髓纖維化恐致貧血醫談治療選擇  Mobile01",
-          "publisher": "Mobile01",
-          "pub_date": "2026-12-01T14:54:53+00:00"
-        },
-        {
-          "title": "40 項研究統合分析：第二型糖尿病患者罹患阿茲海默症的相對風險高 53%",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTRXczBlZE40ZHNrdkFHSE5VcHJsOXRDVlV3ZElUemwyZTd6NW15WkhpRTdzbFdCM25IbE9zaUtGSzBYQnR2WXFmRFJuVzAxZjBKLXFVTzJzRXYtUkMzbGlVcjlZTTdubXhYTWFrZG05bU9fSWh5aVFLVGdtT2piLUxwbjdLZ3VudDVvTTdYZGNHOEdIWlhRZWktNjMxZHVwY0gyX20wSGhGNVE?oc=5",
-          "description": "40 項研究統合分析：第二型糖尿病患者罹患阿茲海默症的相對風險高 53%  TechNews 科技新報",
-          "publisher": "TechNews 科技新報",
-          "pub_date": "2026-12-01T01:17:44+00:00"
-        },
-        {
-          "title": "孩子半年暴瘦10公斤！竟確診第1型糖尿病？醫提醒家長留意4大警訊",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SLU0zdElDNktNN09PRHU2ZlhSWlJLWXJMemZBUG9UUmZpRGZPSV9aYzEzNTNDS2dNLWRMdE82d29nM3ctd0FWQzVUZFEzVFBFb2FfcGxn?oc=5",
-          "description": "孩子半年暴瘦10公斤！竟確診第1型糖尿病？醫提醒家長留意4大警訊  Mombaby 媽媽寶寶懷孕生活網",
-          "publisher": "Mombaby 媽媽寶寶懷孕生活網",
-          "pub_date": "2026-12-01T01:30:38+00:00"
-        },
-        {
-          "title": "阿茲海默症現新曙光？噴鼻式mRNA療法成功改善小鼠認知功能",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WSkhfY2VQNUlUREtlVVJNT3RfVTNQWURLbmlZOFFGbWJEb2gyR1EzZ0RZVEJxX3A0dkp5VGctRTFPaHFVUjlhQTRXZmlYak9QV1E?oc=5",
-          "description": "阿茲海默症現新曙光？噴鼻式mRNA療法成功改善小鼠認知功能  蕃新聞研究：移除特殊蛋白質 或減輕阿茲海默症神經損傷  自由健康網阿茲海默症試驗趁病徵未現用藥 兩藥廠初步結果料 2027 年起出爐  unwire與時間競賽的腦部防衛戰 新藥為阿茲海默症患者重燃曙光  明報健康網ANALYTICAL ENGLISH 解析英語(常春藤)  Taipei Times",
-          "publisher": "蕃新聞",
-          "pub_date": "2026-12-01T11:44:06+00:00"
-        },
-        {
-          "title": "中風人數恐在2050年翻倍！1族群風險增 高血壓.肥胖.糖尿病別輕忽",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YZjRTRVNDWUFGYWNhWUtxOHQ2UjF6Uy1Qcy1RTmpkVng1Zy1ka0FqZ19DcnM0NVFvX2xzbnE2emdNU0lsS3RxQWIxcEZXSXFleGpDVW5SRQ?oc=5",
-          "description": "中風人數恐在2050年翻倍！1族群風險增 高血壓.肥胖.糖尿病別輕忽  台視新聞網中風8大危險因子 別等發病才後悔  UDN中風人數恐在2050年翻倍！1族群風險增加，醫師提醒：高血壓、肥胖、糖尿病別輕忽  Yahoo新聞腦中風｜30歲男右手無力以為唔夠瞓 年輕中風率急升83% 醫生揭3症狀不要當成「太攰」  am730蹲下站起來突然黑了一下，竟是中風警訊？病人們事後回想「發病前6個真實前兆」：身",
-          "publisher": "台視新聞網",
-          "pub_date": "2026-12-01T07:00:02+00:00"
-        },
-        {
-          "title": "沒症狀不代表沒風險！HPV可能潛伏多年 醫提醒中壯年男女別忽略健康盲區",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tWFIzSzBpSUZPeDVXWC1EYTd0ZUcwT3RLeVpFSmpEbm9CSjFmQ2pVS2ZqMGFwMlY3VjhJNVJfZm9nTjdYNkg3cXJlNUQzNEFXdWZZYU8wQlhlWVZzcmZYdlZLQVFpMmUz?oc=5",
-          "description": "沒症狀不代表沒風險！HPV可能潛伏多年 醫提醒中壯年男女別忽略健康盲區  住展雜誌前往 Google 新聞瀏覽更多頭條新聞和觀點",
-          "publisher": "住展雜誌",
-          "pub_date": "2026-11-30T19:22:48+00:00"
-        },
-        {
-          "title": "感覺沒生病不等於健康 最新大型調查揭近九成隱藏血脂異常",
-          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOdmN0bEJIcnVqY0JqN29pMXdjTDZlbkJyRmU5NWZuYmJoQ1FhYVEyZVMxa3BrX294bHRWbFAxQ3c3aGNiYWpuay1uTWhHWGlfOHR0THBFZGV2YmVGa1U4Xzc1YnR5SlkxRWdPc2gtenI1TW5DS1loTzlNdHJ5SXBPcGdJaHF5WFdkY0IxRHBLeXRJTUhmekVDVXdiR0pUdDJkWDJVaTgtejlwd2dUNElaWFk4bWdmWHhtTE1UbEdUX0QwUTc0cEo2d2QyTEJYUk1SdFU5OWhndk9GLWt4OHRodFVsNDQxYjljWWt3enNwYTBsZlRVUENSZ0pfbEsyVV9xekRoR0Nfa2JOaEJOVFFpSUtmNEgzbm11TVB6VzgxSTNjV2NjQU9jc1RzekNaVkNkYWhoTEZ5Sm5CZWduNlE?oc=5",
-          "description": "感覺沒生病不等於健康 最新大型調查揭近九成隱藏血脂異常  商傳媒",
-          "publisher": "商傳媒",
-          "pub_date": "2026-11-30T04:33:18+00:00"
-        },
-        {
-          "title": "別只叫孩子戒零食！11萬人研究揭多吃「這2類」 1腸道發炎風險低64％",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrNFB0dUwtcHZyQjMtX1VTWDRQSHFXcHZRdDktbmc4bU4tcEpjNWlBQnlvRVl0N1Ytek5jcEUwTDJUVnp1RzQyMGR3NmVLSDN5OVl0djVlWWhYN1RaVEZtcmtnUjI?oc=5",
-          "description": "別只叫孩子戒零食！11萬人研究揭多吃「這2類」 1腸道發炎風險低64％  自由健康網",
-          "publisher": "自由健康網",
-          "pub_date": "2026-11-30T04:31:00+00:00"
-        },
-        {
-          "title": "維生素C治感冒？吃過量傷腸胃",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1od0tnZ3V4blgteVJFeEZIT2hpZEE3dDRxcHk4WmFEU1E5cXFsd0RBQjRWRFYtZzRPTTNPM3UyMGVHdlF5Uzg4THBTcmJTVWNaYnFYZFRIV3ZOYXpCUjFQQU1n0gFnQVVfeXFMUEhIS2hIRGI2YS1KN05xNEZ5dnhVTjMzcndManNKb3Y4Tkh5b0dGVENRS3lrcHN3ZzFiSktQeHBQUl8tY1pLOXlWZmItblVLTlBIN3VwQUw5LXRQZ3RhNVJEdVFHcFdqdw?oc=5",
-          "description": "維生素C治感冒？吃過量傷腸胃  世界新聞網維他命C一天吃多少最好？營養師解析高C蔬果與最佳吃法  PeoPo 公民新聞",
-          "publisher": "世界新聞網",
-          "pub_date": "2026-11-27T06:00:00+00:00"
-        },
-        {
-          "title": "流感高峰期4大慢性病速接種- 國際",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5neWFMaE5HOTlIWl9MN3BkNWx3V0Y2eE1QN3djNXVMOUN0NENqOEtGdUR0M0lDaWhtX3pLaGd6WkRyMklPemt3WlE1enJfbTh1aFNpNDlXT0R2cGpBdlNjaW5LeEE4QVJQN3c?oc=5",
-          "description": "流感高峰期4大慢性病速接種- 國際  旺得富理財網流感疫苗為何並非「即時生效」？  東周刊腎友今年的流感疫苗打了嗎？醫師籲及早接種，掌握公費與加強型選項  Hello 醫師打疫苗怎麼還得流感？ 醫師列5重點：不能只問有沒有感染  鏡週刊Mirror Media打過流感疫苗還是中鏢！醫揭「突破性感染」關鍵 沒發高燒也可能確診  壹蘋新聞網",
-          "publisher": "旺得富理財網",
-          "pub_date": "2026-11-30T20:29:29+00:00"
-        },
-        {
-          "title": "男確診攝護腺癌！術前檢查「沒轉移」 開刀後竟發現多顆淋巴結遭侵犯",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzQmtxbzJoWFNvOTVpTkFneDZWQnZ3SzZSS0xndVZFMFdSdVR4bUNWNXFPLUZBWlY4d1h1RnFIRFNQODVXd2dxR0FaX0lkNzN2RV9QbkdBOXVxc2xnYXVydw?oc=5",
-          "description": "男確診攝護腺癌！術前檢查「沒轉移」 開刀後竟發現多顆淋巴結遭侵犯  民視新聞網",
-          "publisher": "民視新聞網",
-          "pub_date": "2026-11-30T05:30:00+00:00"
-        },
-        {
-          "title": "代謝副產物變救命能源，研究：乳酸成受損心臟關鍵供能來源",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jZ2VYSG85d0RyVDlPSVdYcUhsMjBqeVk3ZS1HNnM1cTlETUlMSnhGcElFVkN3QldZUnZENmdSdmxnTEJ2TnpLRHlXZ2syZVM0b0ZWajZPSmZHVW0xZ2FMUHNuUVJMZXFIV0ZPakpDcFNTQTlYN0hF?oc=5",
-          "description": "代謝副產物變救命能源，研究：乳酸成受損心臟關鍵供能來源  TechNews 科技新報",
-          "publisher": "TechNews 科技新報",
-          "pub_date": "2026-11-29T08:00:58+00:00"
-        },
-        {
-          "title": "運動了卻沒變瘦，代表沒效果？研究發現：跑步8周，從肌肉到肝臟都在改變 | 數位時代",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DWXZMTEZIVWkxQV9MM0Y5ckJ5c0pqaVFBM1FkNXdhc1MzX0Q5RmFsRjJma1RIUW5EMjBpanlPNTZpcXNDdmlsSTBWeXBjYmdyWXFIWHZ3?oc=5",
-          "description": "運動了卻沒變瘦，代表沒效果？研究發現：跑步8周，從肌肉到肝臟都在改變 | 數位時代  LINE TODAY",
-          "publisher": "LINE TODAY",
-          "pub_date": "2026-11-26T07:45:15+00:00"
-        },
-        {
-          "title": "生酮飲食是否助長發炎？小鼠研究：關鍵在吃哪種脂肪",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORzQ4Q0dyU1JKa2t6VmQ5WTdwRmtMSFZTWG96VlRZVDVVQ21pVkVick5YaVFKS2hmWGM4RHA3X2pFWklrRkRfOTdFRFZNSHQzU2VuZVdkMHJ5T3E0dEpTYjlTS3ZweDktNVVWQzNrcF9rMFRycFNmSGVSVExRa0FscUljSEZ4NHZqN2VYZXJza3ZXVjJIVTBJM1dzSmhVZkFhUzR5MzhDMmpSNjVSQ1Rz?oc=5",
-          "description": "生酮飲食是否助長發炎？小鼠研究：關鍵在吃哪種脂肪  TechNews 科技新報",
-          "publisher": "TechNews 科技新報",
-          "pub_date": "2026-11-29T05:21:28+00:00"
-        }
-      ]
+      "sports": [],
+      "health": []
     },
     "custom": {
       "cna": {
@@ -1368,6 +1156,12 @@
         "type": "articles",
         "items": [
           {
+            "title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
+            "link": "https://ec.ltn.com.tw/article/breakingnews/5660090",
+            "description": "輝達執行長黃仁勳今天赴國會接受約談，財務長克瑞斯則在一場科技與AI大會上表示，在美國商務部出口管制新規下，預估明年75%的營收成長在需求面並無疑慮，並指出沒有任何數據顯示AI資本支出可能在未...…",
+            "pub_date": "2026-12-01T20:12:03+00:00"
+          },
+          {
             "title": "黃仁勳聲明稱不認為黃樂是中國間諜　川普：聽起來很真實",
             "link": "https://news.ltn.com.tw/news/world/breakingnews/5660088",
             "description": "輝達執行長黃仁勳因婚外情風波引發國安疑慮，今天赴美國會閉門約談，他在事前準備的聲明稱未向黃樂提供輝達敏感資訊，也不認為她是中國間諜。美國總統川普說，聽起來是很真實的聲明，若一切沒問題就必須讓...…",
@@ -1450,12 +1244,6 @@
             "link": "https://news.ltn.com.tw/news/world/breakingnews/5660074",
             "description": "資深美國聯邦參議員舒默（Chuck Schumer）今天成功連任民主黨參議院領袖，擊敗左派的范霍倫（Chris Van Hollen）挑戰。民主黨正思考如何運用新取得的權力對抗總統川普。\n\n...…",
             "pub_date": "2026-12-01T17:36:04+00:00"
-          },
-          {
-            "title": "歐元區通膨放緩、製造業數據亮眼　歐股收盤揚升",
-            "link": "https://ec.ltn.com.tw/article/breakingnews/5660073",
-            "description": "歐元區11月通膨放緩幅度超出預期，加上製造業數據表現強勁，使歐洲股市3大指數今天收盤走高。\n\n倫敦FTSE 100指數上漲90.23點或0.84%，收10785.39點。\n\n法蘭克福DAX指...…",
-            "pub_date": "2026-12-01T17:30:04+00:00"
           }
         ]
       }
