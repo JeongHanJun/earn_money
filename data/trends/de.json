@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T03:01:33.324631+00:00",
+  "fetched_at": "2026-12-04T04:01:20.673940+00:00",
   "data": {
     "country_code": "de",
     "country_name": "독일",
@@ -7,8 +7,54 @@
     "google_trends": [
       {
         "rank": 1,
+        "keyword": "nhl",
+        "traffic": "100+",
+        "pub_date": "2026-12-04T03:40:00+00:00",
+        "articles": [
+          {
+            "title": "Bobrovsky to face Panthers for first time since joining Maple Leafs",
+            "url": "https://www.nhl.com/news/sergei-bobrovsky-to-face-florida-panthers-for-first-time-since-joining-toronto-maple-leafs",
+            "source": "NHL.com"
+          },
+          {
+            "title": "Panthers 2-1 Maple Leafs (Dec 3, 2026) Game Recap",
+            "url": "https://www.espn.com/nhl/recap?gameId=401892843",
+            "source": "ESPN"
+          },
+          {
+            "title": "Brad Marchand News: Prettiest goal scored in Toronto this season",
+            "url": "https://www.rotowire.com/hockey/headlines/brad-marchand-news-prettiest-goal-scored-in-toronto-this-season-602142",
+            "source": "RotoWire"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "keyword": "wetter kältewelle",
+        "traffic": "10000+",
+        "pub_date": "2026-12-04T03:30:00+00:00",
+        "articles": [
+          {
+            "title": "Bis minus 15 Grad: Massive Kältewelle könnte Deutschland treffen",
+            "url": "https://www.bild.de/news/wetter/bis-minus-15-grad-massive-kaeltewelle-koennte-deutschland-treffen-6b0ffbbe39eb86163fa36b9a",
+            "source": "BILD"
+          },
+          {
+            "title": "Eisluft vor der Grenze, Glatteis bei uns: Jetzt fehlt der Sibirien-Kälte nur noch ein Hoch",
+            "url": "https://www.berliner-zeitung.de/article/eisluft-vor-der-grenze-glatteis-bei-uns-jetzt-fehlt-der-sibirien-kaelte-nur-noch-ein-hoch-10663995",
+            "source": "Berliner Zeitung"
+          },
+          {
+            "title": "Video. Sibirische Kältewelle trifft Balkan: Temperaturen fallen auf -20 Grad",
+            "url": "https://de.euronews.com/video/2026/12/02/sibirische-kaltewelle-trifft-balkan-temperaturen-fallen-auf-20-grad",
+            "source": "Euronews.com"
+          }
+        ]
+      },
+      {
+        "rank": 3,
         "keyword": "oilers – capitals",
-        "traffic": "200+",
+        "traffic": "500+",
         "pub_date": "2026-12-04T02:10:00+00:00",
         "articles": [
           {
@@ -29,38 +75,38 @@
         ]
       },
       {
-        "rank": 2,
+        "rank": 4,
         "keyword": "nebelwarnung",
-        "traffic": "1000+",
+        "traffic": "500+",
         "pub_date": "2026-12-04T02:10:00+00:00",
         "articles": [
           {
-            "title": "So wird das Wetter in Schleswig-Holstein",
-            "url": "https://www.ardmediathek.de/video/schleswig-holstein-18-00/so-wird-das-wetter-in-schleswig-holstein/ndr/Y3JpZDovL25kci5kZS9hZDA3ZTJkOS04ODEwLTQxMDEtYjlkYS0xZTY2Y2YwMjRjOTA",
-            "source": "ARD Mediathek"
+            "title": "Warnung vor Nebel für die Kreise Berchtesgadener Land und Traunstein",
+            "url": "https://www.tixio.de/1381891-warnung-vor-nebel-fuer-die-kreise-berchtesgadener-land-und-traunstein.html",
+            "source": "tixio - Nachrichten"
           },
           {
-            "title": "Wetter - Kaum Sonne, dafür Frost: der Norden versinkt im Grau - Panorama - SZ.de",
-            "url": "https://www.sueddeutsche.de/panorama/wetter-kaum-sonne-dafuer-frost-der-norden-versinkt-im-grau-dpa.urn-newsml-dpa-com-20090101-261203-930-88878",
-            "source": "SZ.de"
+            "title": "DWD warnt am 3. Dezember vor dichtem Nebel in Bayern und Baden-Württemberg",
+            "url": "https://suaragarut.id/de/dwd-nebelwarnung-bayern-baden-wuerttemberg",
+            "source": "SuaraGarut.ID"
           },
           {
-            "title": "Milder, aber wechselhaft - Regen zieht im Norden auf",
-            "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b0fabd639eb86163fa32c4f/milder-aber-wechselhaft-regen-zieht-im-norden-auf.html",
-            "source": "WELT"
+            "title": "Dichter Nebel im Emsland und in der Grafschaft Bentheim möglich: Autofahrer sollten vorsichtig sein",
+            "url": "https://nordnews.de/dichter-nebel-im-emsland-und-in-der-grafschaft-bentheim-moeglich-autofahrer-sollten-vorsichtig-sein/",
+            "source": "NordNews.de"
           }
         ]
       },
       {
-        "rank": 3,
+        "rank": 5,
         "keyword": "ukraine krieg nato",
         "traffic": "2000+",
         "pub_date": "2026-12-04T02:00:00+00:00",
         "articles": [
           {
-            "title": "Brüssel - NATO-Außenminister äußern Besorgnis wegen Entwicklung des Ukraine-Krieges",
-            "url": "https://www.deutschlandfunk.de/nato-aussenminister-aeussern-besorgnis-wegen-entwicklung-des-ukraine-krieges-102.html",
-            "source": "Deutschlandfunk"
+            "title": "Abschuss russischer Raketen entzweit NATO-Staaten",
+            "url": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
+            "source": "tagesschau.de"
           },
           {
             "title": "Rubio widerspricht Trump zu Putin: Bereitet der Außenminister seinen Abgang vor?",
@@ -75,32 +121,32 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 6,
         "keyword": "rams – chiefs",
-        "traffic": "500+",
+        "traffic": "1000+",
         "pub_date": "2026-12-04T01:00:00+00:00",
         "articles": [
           {
-            "title": "Chiefs vs. Rams: Three must-know storylines for Thursday's Week 13 prime-time game",
-            "url": "https://www.nfl.com/news/chiefs-vs-rams-three-must-know-storylines-for-thursday-s-week-13-prime-time-game",
-            "source": "NFL.com"
+            "title": "Thursday Night Football: DT Peter Woods, OT Josh Ezeudu inactive for Chiefs vs. Rams",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-dt-peter-woods-ot-josh-ezeudu-inactive-for-chiefs-vs-rams",
+            "source": "NBC Sports"
           },
           {
-            "title": "NFL Week 13: the records to watch from Mahomes to Gibbs",
-            "url": "https://www.dazn.com/en-GB/news/american-football/nfl-week-13-records-mahomes-gibbs-bijan-robinson-jefferson-2026/3ipcz0av6gxz1c56gqg7uxtcf",
-            "source": "DAZN"
+            "title": "Coleman Shelton and Larrell Murchison among Rams' inactives for Thursday Night Football vs. Chiefs in Week 13",
+            "url": "https://www.therams.com/news/coleman-shelton-and-larrell-murchison-among-rams-inactives-for-thursday-night-football-vs-chiefs-in-week-13-2026",
+            "source": "Rams"
           },
           {
-            "title": "The Primer: Week 13 Edition (2026 Fantasy Football)",
-            "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/1/",
-            "source": "FantasyPros"
+            "title": "NFL Inactive Report",
+            "url": "https://www.ktvb.com/article/syndication/associatedpress/nfl-inactive-report/616-7d1acd03-f574-4bcd-ba0b-bb4b06127d42",
+            "source": "KTVB"
           }
         ]
       },
       {
-        "rank": 5,
+        "rank": 7,
         "keyword": "rosamund pike",
-        "traffic": "200+",
+        "traffic": "500+",
         "pub_date": "2026-12-03T23:30:00+00:00",
         "articles": [
           {
@@ -121,9 +167,9 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 8,
         "keyword": "fc bayern münchen lewandowski",
-        "traffic": "1000+",
+        "traffic": "2000+",
         "pub_date": "2026-12-03T23:20:00+00:00",
         "articles": [
           {
@@ -132,9 +178,9 @@
             "source": "Joyn"
           },
           {
-            "title": "Ex-Bayern-Star Herzog: ER ist der perfekte Kane-Ersatz",
-            "url": "https://sportbild.bild.de/fussball/fc-bayern-muenchen/ex-bayern-star-herzog-er-ist-der-perfekte-kane-ersatz-6b10522be6ba4d813bba3017",
-            "source": "Sport Bild"
+            "title": "Robert Lewandowski kann sich Rückkehr zum FC Bayern vorstellen",
+            "url": "https://www.bild.de/sport/fussball/robert-lewandowski-kann-sich-rueckkehr-zum-fc-bayern-vorstellen-6b11829e5dd56e60f2c8bda8",
+            "source": "BILD"
           },
           {
             "title": "Robert Lewandowskis MLS-Saison nimmt ein bitteres Ende",
@@ -144,7 +190,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 9,
         "keyword": "bargeld",
         "traffic": "1000+",
         "pub_date": "2026-12-03T23:20:00+00:00",
@@ -167,7 +213,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 10,
         "keyword": "game awards 2026",
         "traffic": "100+",
         "pub_date": "2026-12-03T23:20:00+00:00",
@@ -188,52 +234,6 @@
             "source": "SuaraGarut.ID"
           }
         ]
-      },
-      {
-        "rank": 9,
-        "keyword": "andy burnham",
-        "traffic": "200+",
-        "pub_date": "2026-12-03T23:10:00+00:00",
-        "articles": [
-          {
-            "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
-            "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
-            "source": "The Guardian"
-          },
-          {
-            "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-            "url": "https://www.bbc.com/news/articles/c6kgvyl8405jo",
-            "source": "BBC"
-          },
-          {
-            "title": "Moscow Threatens the West Over a Call the U.K. and France Say Didn’t Happen",
-            "url": "https://www.wsj.com/world/russia/moscow-threatens-the-west-over-a-call-the-u-k-and-france-say-didnt-happen-2fdfb24c",
-            "source": "WSJ"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "keyword": "emmanuel macron",
-        "traffic": "200+",
-        "pub_date": "2026-12-03T23:10:00+00:00",
-        "articles": [
-          {
-            "title": "Emmanuel Macron va annoncer \"dans quelques jours\" la construction de huit nouveaux réacteurs nucléaires en France",
-            "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-va-annoncer-dans-quelques-jours-la-construction-de-huit-nouveaux-reacteurs-nucleaires-en-france_8310525.html",
-            "source": "franceinfo"
-          },
-          {
-            "title": "France 2030 : Macron annonce le lancement de trois projets de petits réacteurs nucléaires modulaires",
-            "url": "https://www.lefigaro.fr/conjoncture/macron-annonce-le-lancement-de-trois-projets-de-petits-reacteurs-nucleaires-modulaires-20261203",
-            "source": "Le Figaro"
-          },
-          {
-            "title": "Le nucléaire français vu par Alexander Budzier, chercheur à Oxford : \"Il ne faut pas s’attendre à une amélioration miraculeuse\"",
-            "url": "https://www.lexpress.fr/environnement/seduisants-sur-le-papier-bien-plus-couteux-a-larrivee-les-projets-nucleaires-disseques-par-le-I7R4TJWXXJDZZNDCOPAOOPM2CE/",
-            "source": "L'Express"
-          }
-        ]
       }
     ],
     "youtube_popular": [
@@ -244,8 +244,8 @@
         "channel": "Sơn Tùng M-TP Official",
         "thumbnail": "https://i.ytimg.com/vi/KIvToUOc2Tc/mqdefault.jpg",
         "published_at": "2026-12-03T13:00:06Z",
-        "view_count": 2747392,
-        "like_count": 221616
+        "view_count": 2822371,
+        "like_count": 225237
       },
       {
         "rank": 2,
@@ -254,8 +254,8 @@
         "channel": "Marvel Entertainment",
         "thumbnail": "https://i.ytimg.com/vi/qb2ngsLuFd8/mqdefault.jpg",
         "published_at": "2026-12-03T16:00:13Z",
-        "view_count": 9723720,
-        "like_count": 367851
+        "view_count": 10304571,
+        "like_count": 377946
       },
       {
         "rank": 3,
@@ -264,8 +264,8 @@
         "channel": "BastiGHG",
         "thumbnail": "https://i.ytimg.com/vi/3u8jUb_mzos/mqdefault.jpg",
         "published_at": "2026-12-03T18:02:30Z",
-        "view_count": 214295,
-        "like_count": 9521
+        "view_count": 241118,
+        "like_count": 9608
       },
       {
         "rank": 4,
@@ -274,8 +274,8 @@
         "channel": "Peter Fox",
         "thumbnail": "https://i.ytimg.com/vi/iTGAjlPaT04/mqdefault.jpg",
         "published_at": "2026-12-03T21:00:08Z",
-        "view_count": 15875,
-        "like_count": 3060
+        "view_count": 22915,
+        "like_count": 3122
       },
       {
         "rank": 5,
@@ -284,8 +284,8 @@
         "channel": "War Thunder. Official channel.",
         "thumbnail": "https://i.ytimg.com/vi/HQPsvi4cnXY/mqdefault.jpg",
         "published_at": "2026-12-03T21:26:19Z",
-        "view_count": 141394,
-        "like_count": 21387
+        "view_count": 229817,
+        "like_count": 22398
       },
       {
         "rank": 6,
@@ -294,8 +294,8 @@
         "channel": "LUCREW",
         "thumbnail": "https://i.ytimg.com/vi/8zhVgJ57yF8/mqdefault.jpg",
         "published_at": "2026-12-03T15:00:29Z",
-        "view_count": 193777,
-        "like_count": 9077
+        "view_count": 199740,
+        "like_count": 9101
       },
       {
         "rank": 7,
@@ -304,8 +304,8 @@
         "channel": "CODE KUNST - Topic",
         "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
         "published_at": "2026-12-03T09:02:33Z",
-        "view_count": 2384227,
-        "like_count": 289934
+        "view_count": 2484375,
+        "like_count": 294353
       },
       {
         "rank": 8,
@@ -314,8 +314,8 @@
         "channel": "GameStar",
         "thumbnail": "https://i.ytimg.com/vi/8WI8rEJfvdo/mqdefault.jpg",
         "published_at": "2026-12-03T16:00:17Z",
-        "view_count": 70742,
-        "like_count": 1656
+        "view_count": 74043,
+        "like_count": 1671
       },
       {
         "rank": 9,
@@ -324,18 +324,18 @@
         "channel": "Schmobin",
         "thumbnail": "https://i.ytimg.com/vi/hX5BKwgryFQ/mqdefault.jpg",
         "published_at": "2026-12-03T15:02:26Z",
-        "view_count": 82673,
-        "like_count": 2309
+        "view_count": 90706,
+        "like_count": 2327
       },
       {
         "rank": 10,
-        "video_id": "5zt1IuhmIXU",
-        "title": "MUCCO - Toxische Frauen (Official Video)",
-        "channel": "muccosyoutube",
-        "thumbnail": "https://i.ytimg.com/vi/5zt1IuhmIXU/mqdefault.jpg",
-        "published_at": "2026-12-03T23:00:06Z",
-        "view_count": 5262,
-        "like_count": 1629
+        "video_id": "sWMy-XUNN0g",
+        "title": "BANTU NATION X GZUZ X MUCCO - International (Official Video)",
+        "channel": "Bantu Nation ",
+        "thumbnail": "https://i.ytimg.com/vi/sWMy-XUNN0g/mqdefault.jpg",
+        "published_at": "2026-12-03T22:59:10Z",
+        "view_count": 4865,
+        "like_count": 1171
       },
       {
         "rank": 11,
@@ -344,8 +344,8 @@
         "channel": "PlayOverwatch",
         "thumbnail": "https://i.ytimg.com/vi/hFZrXAc_dJA/mqdefault.jpg",
         "published_at": "2026-12-03T17:00:10Z",
-        "view_count": 869507,
-        "like_count": 45952
+        "view_count": 937353,
+        "like_count": 46777
       },
       {
         "rank": 12,
@@ -354,18 +354,18 @@
         "channel": "Tisi Schubech",
         "thumbnail": "https://i.ytimg.com/vi/BKOiL2sj200/mqdefault.jpg",
         "published_at": "2026-12-03T12:30:39Z",
-        "view_count": 53395,
-        "like_count": 3135
+        "view_count": 55719,
+        "like_count": 3142
       },
       {
         "rank": 13,
-        "video_id": "sWMy-XUNN0g",
-        "title": "BANTU NATION X GZUZ X MUCCO - International (Official Video)",
-        "channel": "Bantu Nation ",
-        "thumbnail": "https://i.ytimg.com/vi/sWMy-XUNN0g/mqdefault.jpg",
-        "published_at": "2026-12-03T22:59:10Z",
-        "view_count": 4132,
-        "like_count": 1092
+        "video_id": "5zt1IuhmIXU",
+        "title": "MUCCO - Toxische Frauen (Official Video)",
+        "channel": "muccosyoutube",
+        "thumbnail": "https://i.ytimg.com/vi/5zt1IuhmIXU/mqdefault.jpg",
+        "published_at": "2026-12-03T23:00:06Z",
+        "view_count": 7825,
+        "like_count": 1713
       },
       {
         "rank": 14,
@@ -374,8 +374,8 @@
         "channel": "KinoCheck",
         "thumbnail": "https://i.ytimg.com/vi/1BRsxugWE7g/mqdefault.jpg",
         "published_at": "2026-12-02T15:11:34Z",
-        "view_count": 205766,
-        "like_count": 3599
+        "view_count": 209776,
+        "like_count": 3606
       },
       {
         "rank": 15,
@@ -384,8 +384,8 @@
         "channel": "PietSmiet",
         "thumbnail": "https://i.ytimg.com/vi/XgBdrr5vUVo/mqdefault.jpg",
         "published_at": "2026-12-03T15:05:16Z",
-        "view_count": 95756,
-        "like_count": 3604
+        "view_count": 101941,
+        "like_count": 3627
       },
       {
         "rank": 16,
@@ -394,8 +394,8 @@
         "channel": "2TONoffical",
         "thumbnail": "https://i.ytimg.com/vi/W_m5m6ABRY4/mqdefault.jpg",
         "published_at": "2026-12-03T16:00:09Z",
-        "view_count": 101852,
-        "like_count": 3058
+        "view_count": 109843,
+        "like_count": 3077
       },
       {
         "rank": 17,
@@ -404,8 +404,8 @@
         "channel": "WannaBe",
         "thumbnail": "https://i.ytimg.com/vi/vAQQIKlNm0c/mqdefault.jpg",
         "published_at": "2026-12-03T12:40:08Z",
-        "view_count": 38985,
-        "like_count": 584
+        "view_count": 39648,
+        "like_count": 587
       },
       {
         "rank": 18,
@@ -414,8 +414,8 @@
         "channel": "AviveHD",
         "thumbnail": "https://i.ytimg.com/vi/Ka6AsXFUfVY/mqdefault.jpg",
         "published_at": "2026-12-03T13:00:22Z",
-        "view_count": 122467,
-        "like_count": 3608
+        "view_count": 123500,
+        "like_count": 3617
       },
       {
         "rank": 19,
@@ -424,8 +424,8 @@
         "channel": "Severina",
         "thumbnail": "https://i.ytimg.com/vi/s2XCs4ciK8w/mqdefault.jpg",
         "published_at": "2026-12-03T10:59:33Z",
-        "view_count": 247574,
-        "like_count": 8133
+        "view_count": 255773,
+        "like_count": 8183
       },
       {
         "rank": 20,
@@ -434,8 +434,8 @@
         "channel": "IGN",
         "thumbnail": "https://i.ytimg.com/vi/sUSTvtIm3Tk/mqdefault.jpg",
         "published_at": "2026-12-02T17:18:53Z",
-        "view_count": 2278078,
-        "like_count": 32610
+        "view_count": 2279912,
+        "like_count": 32635
       },
       {
         "rank": 21,
@@ -444,8 +444,8 @@
         "channel": "LumeXx",
         "thumbnail": "https://i.ytimg.com/vi/zMdKAmUtTzI/mqdefault.jpg",
         "published_at": "2026-12-03T15:00:26Z",
-        "view_count": 80731,
-        "like_count": 715
+        "view_count": 80979,
+        "like_count": 716
       },
       {
         "rank": 22,
@@ -454,8 +454,8 @@
         "channel": "GReeeN",
         "thumbnail": "https://i.ytimg.com/vi/GxwxrhHmsDg/mqdefault.jpg",
         "published_at": "2026-12-03T17:00:08Z",
-        "view_count": 38526,
-        "like_count": 2855
+        "view_count": 40605,
+        "like_count": 2874
       },
       {
         "rank": 23,
@@ -464,8 +464,8 @@
         "channel": "Netflix Deutschland, Österreich und Schweiz",
         "thumbnail": "https://i.ytimg.com/vi/cJK-dvW1K48/mqdefault.jpg",
         "published_at": "2026-12-02T15:00:05Z",
-        "view_count": 155787,
-        "like_count": 3918
+        "view_count": 158113,
+        "like_count": 3929
       },
       {
         "rank": 24,
@@ -474,29 +474,63 @@
         "channel": "EliasN97",
         "thumbnail": "https://i.ytimg.com/vi/PLS6qt1LaRM/mqdefault.jpg",
         "published_at": "2026-12-03T11:30:35Z",
-        "view_count": 94028,
-        "like_count": 1870
+        "view_count": 97019,
+        "like_count": 1878
       },
       {
         "rank": 25,
-        "video_id": "Fb26yLZUjlE",
-        "title": "Jennifer Rostock - Alles muss man selber lieben (Official Music Video)",
-        "channel": "Jennifer Rostock",
-        "thumbnail": "https://i.ytimg.com/vi/Fb26yLZUjlE/mqdefault.jpg",
-        "published_at": "2026-12-03T19:00:06Z",
-        "view_count": 10479,
-        "like_count": 1066
+        "video_id": "UPEJNcxSXu0",
+        "title": "LUCIANO X LA MANO 1.9 - ARRIVE [Official Video]",
+        "channel": "Luciano | Locosquad",
+        "thumbnail": "https://i.ytimg.com/vi/UPEJNcxSXu0/mqdefault.jpg",
+        "published_at": "2026-12-03T23:00:06Z",
+        "view_count": 7588,
+        "like_count": 1529
       }
     ],
     "google_news": {
-      "top": [],
-      "nation": [
+      "top": [
         {
           "title": "SPD schickt Grimm-Benne ins Rennen Mehrere CDU-Abgeordnete lehnen neue Siegmund-Gegenkandidatin in Sachsen-Anhalt ab",
           "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRUh2OWRYQW5BbFFvMTA2eWxWVkpPRUczbUhTOERpUHpZY3ZaNlRrNmZUWU81X1o0MWk2NktxVktmd01CTkdyWGxNYjcwY3pZNGlJenRSS0UzRWM0UG9ISUl4dFFhSEFGblNkWXFlNTZ0RGVXbS1YbENpZ1lHMjI2QU1PWVdFOFgtdHlqSW5rOWJGZ0dyOEZoMDVZSjhXd2pSMHA5RHRXMTR5eVBqQ0EyOWJrd2g5b2hubnlWbDNBUlFoM2t5czVGYWJfc284ekNxLVJTQVNoTWpUVXJtbWxzQmQ5MVNnZXpDZzBHMVhOWVFMSGpNcnNuUg?oc=5",
           "description": "SPD schickt Grimm-Benne ins Rennen Mehrere CDU-Abgeordnete lehnen neue Siegmund-Gegenkandidatin in Sachsen-Anhalt ab  TagesspiegelSachsen-Anhalt: SPD und Grüne stellen Petra Grimm-Benne (SPD) als Gege",
           "publisher": "Tagesspiegel",
           "pub_date": "2026-12-03T21:14:00+00:00"
+        },
+        {
+          "title": "Ukraine: Boris Pistorius richtet scharfe Worte an Putin – auf Russisch",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3c1UFBuaE1wTjRFeGg5ZzREQzRoNnprVlBLQmdHZGRBQTA2VjByMnhDa3M1V3RQVVM0Y0RQZEwtUV9ZV0pxZlRubW5kZnNoODRORUxINm1CUzVfeUgwN2FWZFo0cjhaQnZaRTI4dlZtb1QwYS1jb3lGcUN2UkJSOFItWFA5eW5nSzhrRDVZWFhFTm8xRHJFUjJySGE1aEprTUJCVlE2dmlGcDR4N0FNUUVONERzbm9FNEdwWC1n?oc=5",
+          "description": "Ukraine: Boris Pistorius richtet scharfe Worte an Putin – auf Russisch  STERN.deWadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen  tagesschau.deDeutschland verstärkt nach Droh",
+          "publisher": "STERN.de",
+          "pub_date": "2026-12-03T12:08:00+00:00"
+        },
+        {
+          "title": "Vorgehen gegen russische Schattenflotte: Ahmetović will Bundestagsmandat prüfen",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RS2hZUHYyUHpHcDFMdUdCNzlXaDN6TTB6b2wyR2JBcFZNRG1sRmpyeFRXemRSTk9ONy16TW53UjRLMC1oZGNaNnhmSk9CRGhOVFJQeFR3MnIzTURDOG5rWkdPd3pGQl9MUWh6NlJpU0xPQQ?oc=5",
+          "description": "Vorgehen gegen russische Schattenflotte: Ahmetović will Bundestagsmandat prüfen  taz.deMeinung: News des Tages: Bundespolizeichef in Russland, Nachweis von Masernschutz für Schulkinder, Superreiche  S",
+          "publisher": "taz.de",
+          "pub_date": "2026-12-03T16:46:48+00:00"
+        },
+        {
+          "title": "Uneinigkeit in US-Regierung?: Rubio informiert wohl Nato: Russland nimmt Friedensverhandlungen nicht ernst - n-tv.de",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMHFoMy1zaEphWE9HbWtSYklvc2I0YUNsSldwalowS2FIWUlSdTlzWVk3THFvMHhpemZ4c1RQQkNXZGtuTFZTNHcySnp4Y2dyUU82YVdyNFEwRmJSNjdXVjR2dDBfZWpSNFdGU1Z3aXpOc3FldkU3YTRxSmxVcHV2X0xjaklkVWk4bWd5clFReXRIYnh0dkNwNTJIeVpnXzlqWWVZbmczRVBSRzBIbzExSTNDNU12dkFLZWNz?oc=5",
+          "description": "Uneinigkeit in US-Regierung?: Rubio informiert wohl Nato: Russland nimmt Friedensverhandlungen nicht ernst  n-tv.deAbschuss russischer Raketen entzweit NATO-Staaten  tagesschau.deRubio widerspricht Tr",
+          "publisher": "",
+          "pub_date": "2026-12-03T19:06:33+00:00"
+        },
+        {
+          "title": "Alle sechs Abgeordneten wenden sich von abtrünnigem Bennett ab",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbE5weUpwMy0xQUdQeWRpNVJPWXA4Z3NVQTYwRjFOVllMR1JadmF5c2RaN19iNW5ZSFY5NWZhQ2dwQzQxblMycGQ5YnI2ZzBLNGZxc1hKZ1RYVEdDdnJUZjh1ZnVNWE0xbjRocXlyclplZ29aVWNGWmJkUVo2dVp5QS1CVThIV0pTRlJLTUFXR1djNVJTSi1rVXg5a21qYWNCY3FpeV9hTC1qY00?oc=5",
+          "description": "Alle sechs Abgeordneten wenden sich von abtrünnigem Bennett ab  Jüdische AllgemeineDie Zeit in Israel drängt: Bennett könnte Eisenkot-Regierung torpedieren - seine Anhänger scheren aber aus  n-tv.deEi",
+          "publisher": "Jüdische Allgemeine",
+          "pub_date": "2026-12-03T09:37:00+00:00"
+        },
+        {
+          "title": "Deutsche Umwelthilfe gewinnt bei Klimaklage gegen Baden-Württemberg - was das Urteil ändert",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUkRMWW5nUWZXZXZjeGpGRkFDMldLY1ZfMWxjNVJJY292SnVaSFFpRjI4dzVMWi1PMTdza0VrbXBKWjZzUEd4Y1pBNDJpY0NNRGVDRFBFSnc4VDBmb082NTEzRm5KNEdMdUZqXzBtQXM4MUppUGl4TDhIU2JUX0duRGJoNEcyY3NQaWpyRXh0eDVtbEJMVDRSWTJzekhQdFZBOTZhSEVxUGw2cjN4RVZJb3l5MmE1bDBFeXczRlk1QUlHSXZn?oc=5",
+          "description": "Deutsche Umwelthilfe gewinnt bei Klimaklage gegen Baden-Württemberg - was das Urteil ändert  SWRKlimaziele verfehlt: Gericht verurteilt Baden-Württemberg zu mehr Klimaschutz  tagesschau.deGrüne Jugend",
+          "publisher": "SWR",
+          "pub_date": "2026-12-03T19:05:00+00:00"
         },
         {
           "title": "ARD-DeutschlandTrend: Klare Meinung zur Rente nach 45 Jahren",
@@ -506,9 +540,88 @@
           "pub_date": "2026-12-03T17:01:29+00:00"
         },
         {
+          "title": "Berlins SPD-Chefin reagiert auf Umfrage „Die meisten Mitglieder wissen, dass Berlin eine stabile Regierung braucht“",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLTRCWXowanBoaHRFeXFpSHo5SkJTYkRPYjhITlVIMHAwQkk4amVieVlXVU5NeThOeG1QX20xcmJXQzVGdVJoREktZWJ2UXcteFNWdl94eFlrYWlhOURyRWxGZUkzUndaOE92S2V3OFlMdGwyY25BTlVBbi03QlhZTWhTdm9LUnZaTjNWdTVoQzNLazA0TkU1OFhpZktyVGsxSDJ4aDN2ZnBBRXJad3RwaTVBcWhEcWlUQlZhaWwzdjJYdUlVTDJmTGVBOWpYSE41V3FUcnhkNVIwZGdQSERtbDFMMDJac1dMcGZ5b2FkaHdoYlk?oc=5",
+          "description": "Berlins SPD-Chefin reagiert auf Umfrage „Die meisten Mitglieder wissen, dass Berlin eine stabile Regierung braucht“  TagesspiegelSPD in Berlin: Macht es die Berliner SPD mit den Linken?  DIE ZEITUmfra",
+          "publisher": "Tagesspiegel",
+          "pub_date": "2026-12-03T18:16:00+00:00"
+        },
+        {
+          "title": "Regierung plant \"Sieben-Tage-Garantie\" für Facharzttermine",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd3lUU0Z1SjRkU292b1FGOFNreXdtRjdfbVB6c0tlTlBJaHNVb1NTQ0x1TUQtRVJWa0M0QW1EQ0hsb0RjaDYzMHB6RHpjaVZyNGV0NENqejR0MjA0VVY2eDd0cXI0b0xXekppZlNIUzVjRnVhNHRQT3JoUk5aZVZrbDc4bno1SlVTZ0V3YXZYdjc2Mzg?oc=5",
+          "description": "Regierung plant \"Sieben-Tage-Garantie\" für Facharzttermine  tagesschau.deKrankenkassen mahnen: Nur drei von 57 Igel-Leistungen sind „positiv“ – und zwar diese  RP OnlineGesundheitsreform: In sieben Ta",
+          "publisher": "tagesschau.de",
+          "pub_date": "2026-12-03T15:23:00+00:00"
+        },
+        {
+          "title": "Masern-Impfpflicht: Schulkinder müssen sich nach Gerichtsurteil gegen Masern impfen lassen",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV2E0TU4ybHNlNE1mYkVrc08wRjNvR3JtajQwZE9jUzQ2Z09SLUhNRGRLdElPNi1jbE9VRjhhcHZOSGRmLV9oTV93ZjBKV1NMS05kSkh2R2U5eENOc2xlZi1VbExqNVczX1RNaTZIcEtNbzBjc2FrdHlrd1BVUE1kN3hzZnZjU0xCcnBHZktla3VuZlk0VlFTX3RRQU1PY0N5WWFQdjB3SlBZRi1y?oc=5",
+          "description": "Masern-Impfpflicht: Schulkinder müssen sich nach Gerichtsurteil gegen Masern impfen lassen  DIE ZEITBundesgericht: Nachweis über Masernimpfung für Schulkinder verpflichtend  tagesschau.deMasernimpfung",
+          "publisher": "DIE ZEIT",
+          "pub_date": "2026-12-03T16:07:49+00:00"
+        },
+        {
+          "title": "Regierungsbildung in Spanien: Gespräche über konservativ-rechte Regierung in Spanien beginnen",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWDdZcm80a0pfLUlEVWFRaEwzSjV1d2VuSHZaTVh3a3QtSVVmTmMwY3RINi15UG4zWi0yQXFwZmt4YWRSbkd2WlBHTFFWOGp2V0RCZ1hWSGpqVmU4WnpnNkcxN19XV243b00wcW9mRi1mMWtJUHZWUjNBSUNIZ3JtNV9SZXJjNFJObHBvS2JQMzVZLWdpMGJnb3YycTVKMi11MlhVZWQ3WjRyMTl0NjA5eWRUV2w?oc=5",
+          "description": "Regierungsbildung in Spanien: Gespräche über konservativ-rechte Regierung in Spanien beginnen  DIE ZEITKonservative Welle: Der Niedergang der europäischen Sozialdemokratie  WELTGeoeconomics: Rechtsruc",
+          "publisher": "DIE ZEIT",
+          "pub_date": "2026-12-03T11:54:31+00:00"
+        },
+        {
+          "title": "Martin Herem: Menschen über Grenzschließung zu Russland „nicht sehr glücklich“, gibt Estlands Minister zu",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQThZOHJsaFk5N0p6bnFoUzZKaE50Q2xHa2NlSnM2QkNETmVFQWRQc1MwelUwRndjT1g4NmozMGp2YVhJb1ZzUFp2SmJTMnFKLTJ3dzltdURyRU9QclFEdWFWSm4yR1M1aHNmcDVpS3EtR09VNk81QXFsR0RESWNHaTFiczYtbDdTSUZUU3BHSUVGWjlKRy0xWWxXcVZSQi1rNDMwa21jR0FMenoyZlR5WEV6NlRreFF0a1dPSlZkWVc2WkpzQjl6aWhIZXd4NTZwMUprWk56Nmw4QXJ5RTBOU3RSMTBicVVLOWFKQVlXZlRUenRUMlowN1FMTjhqSm1yZXRJb0xIbTY?oc=5",
+          "description": "Martin Herem: Menschen über Grenzschließung zu Russland „nicht sehr glücklich“, gibt Estlands Minister zu  WELTEstland will Ostsee bei russischem Angriff abriegeln  Spiegel„Beginnt Russland einen offe",
+          "publisher": "WELT",
+          "pub_date": "2026-12-03T18:33:32+00:00"
+        },
+        {
+          "title": "Gericht in den USA erlaubt Hinrichtung von Fort-Hood-Attentäter",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWnJrN0RGMC0xVjBtVl81c2hNbHFoU3lJZHp0MnpXazZfVVpXVWdaeGNYMGNZWWJrQUE1amdIYkNOd01kOENZX2x3UC1ucmxuaGxObm1OcWZCSTNyeVhwY1BSU1hwb2wxeVQ1eV9fVTI5a3RkMnlWa0J0UmFSbi1HNTVPdDA1NW5HTG5Gc1hxa2tpSEVWWlRnc2E0NU5SczBDZGk1TFd0aDlMczFmd01uY1R5Mk1Da3VUcXplUkFGc3o?oc=5",
+          "description": "Gericht in den USA erlaubt Hinrichtung von Fort-Hood-Attentäter  WEB.DEFort-Hood-Attentäter Nidal Hasan: Experte über Erschießungskommando-Einsatz auf Befehl von Pete Hegseth  SpiegelFort-Hood-Attenta",
+          "publisher": "WEB.DE",
+          "pub_date": "2026-12-03T10:44:54+00:00"
+        },
+        {
+          "title": "Funktioniert „mit Russland reden“? Trumps Verhandler verteidigen ihre Taktik – aber Putin bleibt hart",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSzBRbGdsMk9yeXNwZkNwR3E0dUNhS0d1aFpwUEhUbkZxcGlMRTRjOUhyWlF1Vm5ia0YzTXFlTHdiZElQRkZCaGd4WUltX0oyT1Nva3FMZy1OVVF2UllQY29uY0JFaVhEejJpbUxncTJ4UllXRUh3MlJHdnpFa3BNM01na2FNX2dXRHpwV3NISGxlMFRHNFRoQjlkWmF3TmMtRjVlMzdDNFVyZFBTWVJBQ3VjWjZXczRqTzNDQm14aDJiQmRnVEgzU3dkUTB0MklGNHJCLUJ3eFM3VjNacXp4ZFJYRmdzTVRlWFlR?oc=5",
+          "description": "Funktioniert „mit Russland reden“? Trumps Verhandler verteidigen ihre Taktik – aber Putin bleibt hart  TagesspiegelUkraine-Krieg im Liveticker: +++ 19:13 Rubio informiert Nato: Russland ist es mit Fri",
+          "publisher": "Tagesspiegel",
+          "pub_date": "2026-12-04T02:17:00+00:00"
+        },
+        {
+          "title": "Geld, Macht und eine Affäre mit einer Spionin: Nvidia-Chef Huang räumt ein, dass Chips illegal nach China gelangten",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSk9RSlZzTEFKU2FRWjN2cEdkNEZVMk1DX2FPdGE0dXEwRmVMbUhHbzNwWDNoOFd6TmdkaHc4OV85R2tFaDNKQ3p1UzA2bHU5cWdwanRfX2ZmLW5DcElQSi13VjdqbmVnVDdDVWtkNnlGeFRfeG5OdlhlRFVUaTRMb3RkVXkxMEZodEt6U21TRXlLQQ?oc=5",
+          "description": "Geld, Macht und eine Affäre mit einer Spionin: Nvidia-Chef Huang räumt ein, dass Chips illegal nach China gelangten  tagesschau.deUS-Senatoren treiben Jensen Huang in die Ecke – Trump geht auf Distanz",
+          "publisher": "tagesschau.de",
+          "pub_date": "2026-12-03T20:10:00+00:00"
+        }
+      ],
+      "nation": [
+        {
+          "title": "ARD-DeutschlandTrend: Klare Meinung zur Rente nach 45 Jahren",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXljakNSZXJNcG1IbU5NWGNSSWdqZXo2a0VQbnNwX01lM2VpZUtRdlk4OEZ6eVA4bTlVbDc3VGpvOU1DZFBQQnUzQldZckxSYVlTbEdBckRycEtlNE9tZ1VZc0twTE1PVjcwYktlb0lfd0tZMVJDMk4xUVRicUU4MnRyX3RUVkt1MmphZUpfYmV0Mk5LU21EcTZQcE9wdVJ3UEN3Wl9lT0lKN19ielFDaHJfY2Y?oc=5",
+          "description": "ARD-DeutschlandTrend: Klare Meinung zur Rente nach 45 Jahren  BRRentenreform: Wie sich der Rentenkompromiss auswirken würde  DIE ZEITMeinung: Nehmt den Politikern die Rente weg – Meinung  SpiegelRente",
+          "publisher": "BR",
+          "pub_date": "2026-12-03T17:01:29+00:00"
+        },
+        {
+          "title": "Berlins SPD-Chefin reagiert auf Umfrage „Die meisten Mitglieder wissen, dass Berlin eine stabile Regierung braucht“",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLTRCWXowanBoaHRFeXFpSHo5SkJTYkRPYjhITlVIMHAwQkk4amVieVlXVU5NeThOeG1QX20xcmJXQzVGdVJoREktZWJ2UXcteFNWdl94eFlrYWlhOURyRWxGZUkzUndaOE92S2V3OFlMdGwyY25BTlVBbi03QlhZTWhTdm9LUnZaTjNWdTVoQzNLazA0TkU1OFhpZktyVGsxSDJ4aDN2ZnBBRXJad3RwaTVBcWhEcWlUQlZhaWwzdjJYdUlVTDJmTGVBOWpYSE41V3FUcnhkNVIwZGdQSERtbDFMMDJac1dMcGZ5b2FkaHdoYlk?oc=5",
+          "description": "Berlins SPD-Chefin reagiert auf Umfrage „Die meisten Mitglieder wissen, dass Berlin eine stabile Regierung braucht“  TagesspiegelSPD in Berlin: Macht es die Berliner SPD mit den Linken?  DIE ZEITUmfra",
+          "publisher": "Tagesspiegel",
+          "pub_date": "2026-12-03T18:16:00+00:00"
+        },
+        {
+          "title": "SPD bringt vor Ministerpräsidentenwahl überraschend Petra Grimm-Benne als Kandidatin ins Spiel",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV19JbnNFWjdta1dvLWRDYTNKNmhyZFpsMzIyeDl6QlkxMkI4ZFpCU2tJYUhXY1VrTXRoXzROQVR4cDJEazlFSmxHMHR5cGpNMEFkMUppd2ZTUURLcm1DZ3FfUkhtY3N0VnRleFNDYkVaOTNmQ1lIOVROTEhuam9ySHZNbG51XzMtVG1IR1Vfc1V0SUwyTjNXSGFCNFBxMzdscC12UExMY01Wc1hrVkJfOVdPeEV1Uk5EcHlieWQzWG1feFRjVkZPc1NfREFzRTVYejc5Q1lRYzgwNEVIMUdXaXpnR3FUUQ?oc=5",
+          "description": "SPD bringt vor Ministerpräsidentenwahl überraschend Petra Grimm-Benne als Kandidatin ins Spiel  MDR.deSachsen-Anhalt: SPD und Grüne stellen Petra Grimm-Benne (SPD) als Gegenkandidatin zu Ulrich Siegmu",
+          "publisher": "MDR.de",
+          "pub_date": "2026-12-03T20:54:00+00:00"
+        },
+        {
           "title": "Deutsche Umwelthilfe gewinnt bei Klimaklage gegen Baden-Württemberg - was das Urteil ändert",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUkRMWW5nUWZXZXZjeGpGRkFDMldLY1ZfMWxjNVJJY292SnVaSFFpRjI4dzVMWi1PMTdza0VrbXBKWjZzUEd4Y1pBNDJpY0NNRGVDRFBFSnc4VDBmb082NTEzRm5KNEdMdUZqXzBtQXM4MUppUGl4TDhIU2JUX0duRGJoNEcyY3NQaWpyRXh0eDVtbEJMVDRSWTJzekhQdFZBOTZhSEVxUGw2cjN4RVZJb3l5MmE1bDBFeXczRlk1QUlHSXZn?oc=5",
-          "description": "Deutsche Umwelthilfe gewinnt bei Klimaklage gegen Baden-Württemberg - was das Urteil ändert  SWRKlimaziele verfehlt: Gericht verurteilt Baden-Württemberg zu mehr Klimaschutz  tagesschau.deLandesregier",
+          "description": "Deutsche Umwelthilfe gewinnt bei Klimaklage gegen Baden-Württemberg - was das Urteil ändert  SWRKlimaziele verfehlt: Gericht verurteilt Baden-Württemberg zu mehr Klimaschutz  tagesschau.deGrüne Jugend",
           "publisher": "SWR",
           "pub_date": "2026-12-03T19:05:00+00:00"
         },
@@ -527,25 +640,18 @@
           "pub_date": "2026-12-03T16:07:49+00:00"
         },
         {
+          "title": "Die Bundesländer planen Massnahmen gegen eine AfD-Regierung in Sachsen-Anhalt",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcDBFS2pndzRNR2ExSXVHdG03NHEyb3JtRWRTdlZPQ2ZKVG8tUkJJWkNDajhwbWo2ZDNrTzNpdncxc3gtVXRaVS1oakkyZENMa2VBZ2QxS2k4aTROXzdNa0lWZEZ0RGRvWXQ1TXdTMUtaYXBvbGVaN1ZsWTFsSmwtZ042T3NzSks2UTBXRktBMUJMV1JvMlkxSmNrZFBHdXByMC1zNVoxeWVOZzlmekh0blhnVS00SEFIOVRNRXoyV0N5cnZTdlpBRkRxMUM5Y2RDcTZzWlE3UE05V1doUTFPbkRCRWY2c1NNNzdBTkVGeVJqUQ?oc=5",
+          "description": "Die Bundesländer planen Massnahmen gegen eine AfD-Regierung in Sachsen-Anhalt  NZZInnenminister sind uneins über den Umgang mit der AfD  FAZFür vieles fehlt das Geld: Das plant Ulrich Siegmund in Sach",
+          "publisher": "NZZ",
+          "pub_date": "2026-12-03T16:13:47+00:00"
+        },
+        {
           "title": "Unfall auf B402 bei Fürstenau: Ehepaar aus dem Emsland gestorben",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaU9qVVdMVjY5YkJXZm1fWm5DMk5JWXZVcTU1RXhyMmJGS25CajFtemVRT0Fad3N5NW9oRXZTNjNhTkpVWk5kd0JqYWdSdExnQm9USjl1VkpjaXdkc2M3Wl92elRQd3ZYN2h3NXBTMUF6TGhDZFc2SWVNMFR0U3czV09UeG9hS0VsM1pLSzhZVC02UDdMNDdwLURhS0FFWWF1aXpoaU5DWllFNG9WSFhTYkdTRU5KSUxqVWh1TGlES1BLNnV6RWhyLVdR?oc=5",
-          "description": "Unfall auf B402 bei Fürstenau: Ehepaar aus dem Emsland gestorben  noz.deUnfall in Niedersachsen: Ehepaar stirbt bei Frontal-Crash  BILDSchwerer Unfall in Niedersachsen: Ehepaar tot  T-OnlineSchwerer U",
+          "description": "Unfall auf B402 bei Fürstenau: Ehepaar aus dem Emsland gestorben  noz.deFrontalcrash auf der B402: Ehepaar stirbt trotz Reanimation am Unfallort  NDR.deUnfall in Niedersachsen: Ehepaar stirbt bei Fron",
           "publisher": "noz.de",
           "pub_date": "2026-12-03T16:10:00+00:00"
-        },
-        {
-          "title": "Medizinischer Dienst kritisiert fragwürdiges Geschäft mit IGeL-Leistungen",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeUpUdEJwT3V6T1NzY0gtLUpLT3R2eTFOemtJel9iTHNOQnUtUjlUR0wydmh0NmhRUlIyclZlYmprcVFfb1VtemgwdDFXaHdmUTNRc3BIRlowSFVLOUYtNENQUFluMFNoSHMyTTJWZl9FX0ZPU3Q2c2poTXRvenVhd3VEMVk3MW92QVZobnBMMXJudEp3WVJfSlZrc2I?oc=5",
-          "description": "Medizinischer Dienst kritisiert fragwürdiges Geschäft mit IGeL-Leistungen  tagesschau.deIndividuelle Gesundheitsleistungen: Medizinischer Dienst hält Selbstzahlerleistungen oftmals für nutzlos  DIE ZE",
-          "publisher": "tagesschau.de",
-          "pub_date": "2026-12-03T15:20:30+00:00"
-        },
-        {
-          "title": "Umfrage: CDU in Schleswig-Holstein bei 33 Prozent, Grüne zweitstärkste Kraft – AfD gewinnt hinzu",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQanZMaUlPYWpEX1M3aEh4X3hoQUlIUFAwWUhmU3pDUF90eTctcUV3emxFajZ6dGQ4UGluM2NmNEFuUFRZaXV4Y1RxcTBoWkVZYTJTRk1UenhMMU10bDZsQ005UDctdmNPUGRocndCeEluNXgtV05OVV9jc2J6dEVtZzBXU0V0eTM5Y3lkUHpYVnVsZDZPRTl0ekZGZnpuUXB1STljNnJ4YXZpM1JZU2hIc2N3Q3pqeENfUExjZTYtWGtkc1Nfb0JYLWdueTJoYlMyOEFCTGdzdndXVi1Hd1p6dU9nLTdpRkZvR0RWSHZPUWJWUC0ydVpCWGFPeXFYWXFI?oc=5",
-          "description": "Umfrage: CDU in Schleswig-Holstein bei 33 Prozent, Grüne zweitstärkste Kraft – AfD gewinnt hinzu  WELTWahl im April 2027: Umfrage: CDU auf 33 Prozent – Grüne zweitstärkste Kraft  DIE ZEITWahlumfrage f",
-          "publisher": "WELT",
-          "pub_date": "2026-12-03T09:17:29+00:00"
         },
         {
           "title": "Spritpreisdeckel verschärft: Autobahntankstellen neu dabei, Tankstellenverband warnt vor Risiken",
@@ -555,18 +661,18 @@
           "pub_date": "2026-12-02T11:42:00+00:00"
         },
         {
-          "title": "„Gen-Z-Mafia“ in Deutschland: Jung, brutal und skrupellos",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZkVxUzktQ0k1MlVqZmh3enJNX0ozZE5RSHJuUTJqRmdRWHE3cHRIQkdwRExjdURieFl5YkxHSDA3aTFsS3ZOS0dDNWNBU0NfbDlwUW55aXh2aDdZakRsZFFFU0ZRcjYwejdEMlFqOG1qcG9zc2JnWFJHdDVVeEVyQ2lmc3dsMnZMUnNMRGZncVduX3loUS15SFdqbnlEM00xdzR0Z1FVcWxCYmRQbnl1cGctdHNSX2htaVZQdG03R3J3azVQdmRleW13aE5DNjNnN3FGRWRzbDFYVTdhRHo2QnlqQ28?oc=5",
-          "description": "„Gen-Z-Mafia“ in Deutschland: Jung, brutal und skrupellos  SZ.deBKA warnt vor türkischer Mafia in Deutschland  tagesschau.deInterner Lagebericht: BKA warnt vor gewaltbereiten türkischen Banden  Spiege",
-          "publisher": "SZ.de",
-          "pub_date": "2026-12-03T07:23:50+00:00"
+          "title": "Medizinischer Dienst kritisiert fragwürdiges Geschäft mit IGeL-Leistungen",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeUpUdEJwT3V6T1NzY0gtLUpLT3R2eTFOemtJel9iTHNOQnUtUjlUR0wydmh0NmhRUlIyclZlYmprcVFfb1VtemgwdDFXaHdmUTNRc3BIRlowSFVLOUYtNENQUFluMFNoSHMyTTJWZl9FX0ZPU3Q2c2poTXRvenVhd3VEMVk3MW92QVZobnBMMXJudEp3WVJfSlZrc2I?oc=5",
+          "description": "Medizinischer Dienst kritisiert fragwürdiges Geschäft mit IGeL-Leistungen  tagesschau.deIndividuelle Gesundheitsleistungen: Medizinischer Dienst hält Selbstzahlerleistungen oftmals für nutzlos  DIE ZE",
+          "publisher": "tagesschau.de",
+          "pub_date": "2026-12-03T15:20:30+00:00"
         },
         {
-          "title": "\"Zuschuss willkürlich gekürzt\": Rentenversicherung wirft Regierung Wortbruch vor - Warnung vor höheren Beiträgen - n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQnFDTEM0UjQxWGh5S1J5eTduNGl2ZEppSTRUUWY5UmNvLU9IUWFuWkdXc1o2SXRNSzEwdXZ1OVoxMEsyYmNkNGF2ZDQ0Zkx4bjlmcnl1OUs2cWpLUXhVSk9pR2l6d3RSaW91bGJBb1B5YU95V2pPaDVUaV83VDBDTFFYTlBnYkxUSHZfbmVGZ190YXJaS215bkdya1YxN2t4bFlBSUV6OGNLR2FYX0szdFJEdXQwejR4RnNCbzN3ZXNxdw?oc=5",
-          "description": "\"Zuschuss willkürlich gekürzt\": Rentenversicherung wirft Regierung Wortbruch vor - Warnung vor höheren Beiträgen  n-tv.deBundeszuschuss zur Rente: Rentenversicherung erwartet steigende Beiträge wegen ",
-          "publisher": "",
-          "pub_date": "2026-12-03T14:18:09+00:00"
+          "title": "BKA warnt vor Ausbreitung türkischer Mafia-Gruppen – und jugendlichen Tätern",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNalNYTEJuMFc2cmRvLVVFcm00RTRwaXpNbWNCeVpqMUlBdnUzZms4U3UyYzYzM0J6b2NQWE1vRDFnaUZRcmNzMUxWVE9WU3REUjBBbEhCbkprRUFfUHB5cHF5cm5YWGlIV25hdFFybk5ZUm8tMkhFSWgxREhnWWFKWF9mT2NoZzgtMjY3eEV2RjRNR2ExeGFsMnA4cHJVUTBadkxnZ3piUVRsTXE0LTk0dVBwRlo4bXEwcm13U3F1YmNFNWhPZlNja1lKRTQ1XzE4cDFYTjVWRTJETVloTElaMS1zU1p5QzNO?oc=5",
+          "description": "BKA warnt vor Ausbreitung türkischer Mafia-Gruppen – und jugendlichen Tätern  WELTBKA warnt vor türkischer Mafia in Deutschland  tagesschau.deInterner Lagebericht: BKA warnt vor gewaltbereiten türkisc",
+          "publisher": "WELT",
+          "pub_date": "2026-12-03T06:41:43+00:00"
         },
         {
           "title": "Krieg im All: Bundesregierung plant laut Medienbericht Milliardenpaket für Weltraumwaffen",
@@ -576,11 +682,11 @@
           "pub_date": "2026-12-02T19:38:00+00:00"
         },
         {
-          "title": "Knall im Deutschlandradio: Intendantenwahl verschoben",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQemNDZWc5emdsdTlyUTRDaWtZdE9PbUlzTU1rZmhfSC1JRjFvMHhUc2xwSlRXakloM1lUZjBaRmg2Y3pvcEtnNi1qaVJFNDRheEdVRzRIX2Y3MzVkdFJzaS1JZjRleTJFbGZSQTZ6S2c5T3FmT0pIaDA3QmFXcnNMaDNudGJ5YmVzWkwxYy1naENQb1RwMnZtdDVKVzQ1ajQ2VnRCRjVRdnhyUVpvUGxXMGswTDU1aGRQYVN6TldTVUxrQUhPa1VuV3N0ZkRaUHBfV0NOOEdNQ0s?oc=5",
-          "description": "Knall im Deutschlandradio: Intendantenwahl verschoben  FAZNeue Intendantin beim Deutschlandfunk?: Nadja Scholz soll's richten  taz.deDeutschlandradio verschiebt Wahl von Intendantin Nadja Scholz  Spie",
-          "publisher": "FAZ",
-          "pub_date": "2026-12-03T11:03:54+00:00"
+          "title": "\"Zuschuss willkürlich gekürzt\": Rentenversicherung wirft Regierung Wortbruch vor - Warnung vor höheren Beiträgen - n-tv.de",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQnFDTEM0UjQxWGh5S1J5eTduNGl2ZEppSTRUUWY5UmNvLU9IUWFuWkdXc1o2SXRNSzEwdXZ1OVoxMEsyYmNkNGF2ZDQ0Zkx4bjlmcnl1OUs2cWpLUXhVSk9pR2l6d3RSaW91bGJBb1B5YU95V2pPaDVUaV83VDBDTFFYTlBnYkxUSHZfbmVGZ190YXJaS215bkdya1YxN2t4bFlBSUV6OGNLR2FYX0szdFJEdXQwejR4RnNCbzN3ZXNxdw?oc=5",
+          "description": "\"Zuschuss willkürlich gekürzt\": Rentenversicherung wirft Regierung Wortbruch vor - Warnung vor höheren Beiträgen  n-tv.deDeutsche Rentenversicherung warnt Bürger vor steigenden Beiträgen  SpiegelBunde",
+          "publisher": "",
+          "pub_date": "2026-12-03T14:18:09+00:00"
         },
         {
           "title": "\"Böller-Tourismus\": Dobrindt warnt vor Silvester-Chaos, doch bundesweites Verbot kommt wohl nicht",
@@ -590,227 +696,15 @@
           "pub_date": "2026-12-02T05:48:48+00:00"
         },
         {
-          "title": "EU: Digitale Fahrzeugscheine sollen künftig EU-weit gelten",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeHRqSlJobGE3dF9TM1dsYjh3aWNFYzBsZTEwckFWVks2QldWOUk0VUpsUHloSXgyczh0TmtjdEhadmZaaVNJRlhJVTkwdjdweGNqM1lQbXpVaDU0U2RKQzBPUW1qZERkS3ZHazJvaHF1cnFCV3dfTzN5ckhqQnVaZmhVYTh4U0JHd3RLaTlON0VMZw?oc=5",
-          "description": "EU: Digitale Fahrzeugscheine sollen künftig EU-weit gelten  DIE ZEITDigitaler Führerschein: Wie funktioniert er und wer kann ihn nutzen?  VerbraucherzentraleFahrzeugschein: Neuerung bei Auslandsreisen",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-02T23:07:36+00:00"
+          "title": "Knall im Deutschlandradio: Intendantenwahl verschoben",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQemNDZWc5emdsdTlyUTRDaWtZdE9PbUlzTU1rZmhfSC1JRjFvMHhUc2xwSlRXakloM1lUZjBaRmg2Y3pvcEtnNi1qaVJFNDRheEdVRzRIX2Y3MzVkdFJzaS1JZjRleTJFbGZSQTZ6S2c5T3FmT0pIaDA3QmFXcnNMaDNudGJ5YmVzWkwxYy1naENQb1RwMnZtdDVKVzQ1ajQ2VnRCRjVRdnhyUVpvUGxXMGswTDU1aGRQYVN6TldTVUxrQUhPa1VuV3N0ZkRaUHBfV0NOOEdNQ0s?oc=5",
+          "description": "Knall im Deutschlandradio: Intendantenwahl verschoben  FAZNeue Intendantin beim Deutschlandfunk?: Nadja Scholz soll's richten  taz.deDeutschlandradio verschiebt Wahl von Intendantin Nadja Scholz  Spie",
+          "publisher": "FAZ",
+          "pub_date": "2026-12-03T11:03:54+00:00"
         }
       ],
-      "world": [
-        {
-          "title": "Ukraine-Krieg: Rubio soll an Putins Absichten zweifeln – Berlin prangert Moskaus „ruchloses Verhalten“ an",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNQ3gtRktrQVdLYVRQZzBqakpJZmhXYWhDX0dXNXd1RFpCUTNyYXAxUnRiRHZTVFUtQ3o3eG5qLTNGSS1IeHlhVm5jUjNXdzZRVjNqSHlxMHRscWlURWRiMkF3dXpDZzdDdTZiVE5oSnM3VmhSV2xZTGZSOHFlQy0xRGRRY1hlTS1ZSTZaZkJOeHhab0NDVnBTbUZsaEtlMTlEQVByM1lKYXZIN1RaTlZCSHVzaUlBSnZEbmJsSndtYlhKdDRvRF9sWC16T2Vvd09DcEEyZnM3V2xwQXMxSW1jVFFnNEZ6enkxeXhtQ195bGlUTF9iVzZJQlNaLWtzYVdzUXhR?oc=5",
-          "description": "Ukraine-Krieg: Rubio soll an Putins Absichten zweifeln – Berlin prangert Moskaus „ruchloses Verhalten“ an  WELTAbschuss russischer Raketen entzweit NATO-Staaten  tagesschau.deRubio widerspricht Trump ",
-          "publisher": "WELT",
-          "pub_date": "2026-12-03T21:26:49+00:00"
-        },
-        {
-          "title": "Ukraine: Boris Pistorius richtet scharfe Worte an Putin – auf Russisch",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3c1UFBuaE1wTjRFeGg5ZzREQzRoNnprVlBLQmdHZGRBQTA2VjByMnhDa3M1V3RQVVM0Y0RQZEwtUV9ZV0pxZlRubW5kZnNoODRORUxINm1CUzVfeUgwN2FWZFo0cjhaQnZaRTI4dlZtb1QwYS1jb3lGcUN2UkJSOFItWFA5eW5nSzhrRDVZWFhFTm8xRHJFUjJySGE1aEprTUJCVlE2dmlGcDR4N0FNUUVONERzbm9FNEdwWC1n?oc=5",
-          "description": "Ukraine: Boris Pistorius richtet scharfe Worte an Putin – auf Russisch  STERN.deNach Vorfall in Kiew: Pistorius warnt Putin auf Russisch  WEB.DEUkraine - Russischer Angriff auf Kiewer Oper: Trauer um ",
-          "publisher": "STERN.de",
-          "pub_date": "2026-12-03T12:08:00+00:00"
-        },
-        {
-          "title": "Überraschende Wende in Israel Eisenkots Koalition wackelt, weil das Mitte-Rechts-Bündnis neue Bedingungen stellt",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPck44MHZWZWRUNFlRbEU3MW5VRE1heUpUbVNEUjNXU2xqekpyeEdhWmMwNnpBVFRTV0I0N0s3QlZMcDNTbTNab2huUU42azh0ekpBV0t5cS02cFdNcEdZODlQZ1FQZ1IwMW93VkVIVkVmMUxoZ3VuUEdRdWxrcjd2T0w5aG1IdmgtZnc1dXpyQkRVNU9QZFhZb1V6ejN4aTBhaGpNaEJISWdneEVlQldoNWZabE9fWEhjY3FaYTM3bzVlekhuTkxDblJOa1p2b2tlQ3JXdWNjV2t3dkFycHc?oc=5",
-          "description": "Überraschende Wende in Israel Eisenkots Koalition wackelt, weil das Mitte-Rechts-Bündnis neue Bedingungen stellt  TagesspiegelBibi weg, alles gut?  IPG JournalEisenkot - Weitere Schritte Richtung Regi",
-          "publisher": "Tagesspiegel",
-          "pub_date": "2026-12-03T02:25:00+00:00"
-        },
-        {
-          "title": "EU-Migrationspolitik: Deutschland will erneut kaum Asylbewerber über EU-Verteilung aufnehmen",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM2Y3Wk9nZkhZOTdhZVZCdG1OTU9pRlEyRWVXa25SLS1xSEJRUHdfTlBXQTU3dGxPLTRkM0g0UGFPWUZTVXdhTFNnUjRSSkk2TU4tTzFYV0staWlYbl9ZMzhHNDgyNEVTTzBZaXpQbEpGeEktQnBQaUtucWd3SWRvRkpmYkV3M0o3bUVQcnNpYw?oc=5",
-          "description": "EU-Migrationspolitik: Deutschland will erneut kaum Asylbewerber über EU-Verteilung aufnehmen  DIE ZEITMigration: EU einig über Asylverteilung – Deutschland nicht bereit, zusätzliche Asylbewerber aufzu",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-03T18:00:44+00:00"
-        },
-        {
-          "title": "Gericht in den USA erlaubt Hinrichtung von Fort-Hood-Attentäter",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWnJrN0RGMC0xVjBtVl81c2hNbHFoU3lJZHp0MnpXazZfVVpXVWdaeGNYMGNZWWJrQUE1amdIYkNOd01kOENZX2x3UC1ucmxuaGxObm1OcWZCSTNyeVhwY1BSU1hwb2wxeVQ1eV9fVTI5a3RkMnlWa0J0UmFSbi1HNTVPdDA1NW5HTG5Gc1hxa2tpSEVWWlRnc2E0NU5SczBDZGk1TFd0aDlMczFmd01uY1R5Mk1Da3VUcXplUkFGc3o?oc=5",
-          "description": "Gericht in den USA erlaubt Hinrichtung von Fort-Hood-Attentäter  WEB.DEFort-Hood-Attentäter Nidal Hasan: Experte über Erschießungskommando-Einsatz auf Befehl von Pete Hegseth  SpiegelFort-Hood-Attenta",
-          "publisher": "WEB.DE",
-          "pub_date": "2026-12-03T10:44:54+00:00"
-        },
-        {
-          "title": "Regierungsbildung in Spanien: Gespräche über konservativ-rechte Regierung in Spanien beginnen",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWDdZcm80a0pfLUlEVWFRaEwzSjV1d2VuSHZaTVh3a3QtSVVmTmMwY3RINi15UG4zWi0yQXFwZmt4YWRSbkd2WlBHTFFWOGp2V0RCZ1hWSGpqVmU4WnpnNkcxN19XV243b00wcW9mRi1mMWtJUHZWUjNBSUNIZ3JtNV9SZXJjNFJObHBvS2JQMzVZLWdpMGJnb3YycTVKMi11MlhVZWQ3WjRyMTl0NjA5eWRUV2w?oc=5",
-          "description": "Regierungsbildung in Spanien: Gespräche über konservativ-rechte Regierung in Spanien beginnen  DIE ZEITKonservative Welle: Der Niedergang der europäischen Sozialdemokratie  WELTGeoeconomics: Rechtsruc",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-03T11:54:31+00:00"
-        },
-        {
-          "title": "US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zd2xSTXJWSjNsTlRBRmF6Z2tpWjFFRkthZjhrQzFqdWJzV0tzREpybTNMMmllbmdoU09DanpiSGNNWnBBem9QVVpKSlNhVWtUT1lfZE1LUWJQTUkxNWVPUkNqeUZ6bzdPZ1VqSDF2MkZnTEJMZzdKeUFJRQ?oc=5",
-          "description": "US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran  tagesschau.deFall Jeffrey Epstein: US-Kongress beschließt neues Gesetz zur Aktenfreigabe  SpiegelEpstein-Akten: US-Abgeordnete wollen Veröffen",
-          "publisher": "tagesschau.de",
-          "pub_date": "2026-12-03T05:21:52+00:00"
-        },
-        {
-          "title": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWHliOHRORTEzZFpsQkFmalZVWjVBaU54eXVXOEtkRWR2b0k3Qmx2VEhTS29CZmxyczNkd25kM19icTRkci1DZno3b2lKY0pIM3pfUTJDN2w3dUJEM1BnenY4WVNUblNaTkFsR2hsMVhuWG10ZndYemljcUZFSTJnU21rOFFNWEpTaXgtTGgtTlZLaFp6NWJvSjJEMA?oc=5",
-          "description": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser  tagesschau.deDer Winter verschärft Gazas Notlage: „Ich habe Angst, dass wir wieder überflutet werden“  TagesspiegelCogat: ",
-          "publisher": "tagesschau.de",
-          "pub_date": "2026-12-02T16:24:00+00:00"
-        },
-        {
-          "title": "Bundeswehr-Brigade „Litauen“: Die Lücke im deutschen Vorposten gegen Russland",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNkhleVo5amNEaWhhb3JuazQ0ZUJaUmFsTVZuVk5ObTdTcUxrNmlNdVlsOXJCNjl2MkxZOERvLWZ3dGszR3lib3RQNnROYXNLUDFZVVE2eWhTZ1FfazVSeUNWTlFTNUxnOEdLVFhOMTNxUm56ejNlQWNtbWE4eTNYdm1hWFBwcnpKU05uTU9BbkYwSkYtNlQ0UlkxZXd5eC1Lc18teXIwQy1xVXpMbzlzdDdwMnAyS3ZUZHVUZ2RWMWFWcW5EaE8xaGdVNWdHa1cxNHREMjRIMFdxaWRGLTdiMjZCaw?oc=5",
-          "description": "Bundeswehr-Brigade „Litauen“: Die Lücke im deutschen Vorposten gegen Russland  WELTLuftabwehr in Litauen: Russland sieht in deutscher Luftabwehr in Litauen eine Provokation  DIE ZEITMoskau spricht von",
-          "publisher": "WELT",
-          "pub_date": "2026-12-03T12:02:55+00:00"
-        },
-        {
-          "title": "Studie: Nato kann Estland im Fall eines russischen Angriffs nicht vollständig halten - T-Online",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb1lLdTZnOVNkV0Y2cmlvbDJOaTNNYnBDUlVCOFpWajlpN3pvSnl5SFRnTnZndldlYl9ITXdSX0dCQjRwc2x0WExjQ1dGQ3cwdmRsV2lHUm5fSU14VkpNVWR0Tll2QkNFdlc2QmI1VWp6MllleXp0aVJWWnd5TlZZN3F1dDVOY3pjUDhORl9RU1RYMXgydkFXSkk4dDdEYU5WcTRtVzBKSEZWMWV1dzQxYTdmUjh3dHdqdGVsZ1hYY25acm50SHlWaGpLY3daaFRSR1pr?oc=5",
-          "description": "Studie: Nato kann Estland im Fall eines russischen Angriffs nicht vollständig halten  T-OnlineEstland will Ostsee bei russischem Angriff abriegeln  SpiegelEstland zur Russland: Dann \"machen wir die Os",
-          "publisher": "",
-          "pub_date": "2026-12-03T11:56:03+00:00"
-        },
-        {
-          "title": "Russland griff in der Nacht erneut Brücken, Eisenbahnlinien und Energieanlagen in sieben Regionen an – Premier",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeFdQTHZBYjNISWQtWFU4aklwdTVuSnByVmxOblBOQlFqeXpiYzJ4dGhfeUJFWkstYlBvcmhpZjl4S3o3NVg5VGhxZkxEQ3ZsX2pkRzBzSnZHOVB1TTJHckFFd1BIM0tQS3psdUc2RU13SGI0YjhMMUFIU1RkWVpiSGFwZDFFR2J6ako1aXBIUHdBUURNUW9VN0hPOVpST05KcW9qVlduZ1ptVzctWUJTaXU1NHZrZVJHaGN3akRuaVBJclYtR3NNV0xvMi1wSjk1QWU2UTEzMW14dEo4bjdCMG1sS2tiVkVJenBycnVNV0pQYW9nTk1j0gH8AUFVX3lxTFBBVlBUeDQxVkhGZVdnSkQxQ1QyZ0QtR0xmZnE2dm1MWGZkN1VqTWtKTTM4SzlTX1F0WHUxVmxsV0ZUWXhwUW9neHRsWWhneU9sZFhBaHBoZ3duWVphcUsyQ3NCVXBmT1BTV1pXVnFhNl9fOFF6dHNST05BY2s5LUJXNGhHM1VNLU56eXF4eGdzdnZrNFBsSFdpdzBpYXB2RG9QcFI5Q01hYnl6LW5najBlVVBsSGlXaUtPX0pBNi12eEtHTC1HcmR0R0R1ZEtEcDB1NFVSdURnZUhOZUdfSXNKcnNEbTZxTjlncHVLMEhBNDVjVndWT2ZsMVk0Wg?oc=5",
-          "description": "Russland griff in der Nacht erneut Brücken, Eisenbahnlinien und Energieanlagen in sieben Regionen an – Premier  Ukrinform NewsRussischer Angriffskrieg fordert Todesopfer auf beiden Seiten  tagesschau.",
-          "publisher": "Ukrinform News",
-          "pub_date": "2026-12-03T12:00:00+00:00"
-        },
-        {
-          "title": "Ukraine-Krieg im Liveticker: +++ 23:50 Witkoff lobt Gespräch mit Europäern als \"produktiv\" +++ - n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOEEyd2tJT1habW0xTWVFTVYxbXltTndRejFZVVJZczVKWm1fYUFlTVlHZ0FNMVFoVTFFQjhPd05iMVlTM1RFVHVzVFdCVF90NE1DaWlnbTN0UFpMVmhHNFhTYWlxQmNOb2NxaTd5YmdxdkVOaVU5SlZMV1pEQTJsU190bUFmNmRUUGY0aVBjb0VWMjRKZHFkSmNaNU45MndxcFZvSExzOS1yMXc4dWNRN1dYS1lyYWM?oc=5",
-          "description": "Ukraine-Krieg im Liveticker: +++ 23:50 Witkoff lobt Gespräch mit Europäern als \"produktiv\" +++  n-tv.deE3-Staaten: Deutschland redet bei Ukraine-Gesprächen in Washington mit  RP OnlineUkraine-Krieg im",
-          "publisher": "",
-          "pub_date": "2026-12-03T10:58:34+00:00"
-        },
-        {
-          "title": "Bericht der »Washington Post«: Trump will an Verteidigungsminister Hegseth festhalten",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWjZhVmg4U2lraHg3bEtfQ3liSUF5eUxmS1dDRmNMRHg5ZDNUUl9KOUNTazl0ZXNqNkNtb2lVS2wxcFVBV29SSFdGNkxPUDBvRVdhT1FMWFRwaXZnX2tTNjN3Y1RXRDN5Q0l0bTNCTWFoUUhxV19qLWNtMmNhY3hkNDVZd1RXeFg2SXJ4UEs5ZlhBTGt1WV9HZTU4RmtIdkN5X1p6ekRheXdTNU9hNTQ5Tw?oc=5",
-          "description": "Bericht der »Washington Post«: Trump will an Verteidigungsminister Hegseth festhalten  DIE ZEITUmstrittener Verteidigungsminister: Trump widerspricht Berichten über geplanten Rauswurf von Hegseth  Spi",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-03T23:32:17+00:00"
-        },
-        {
-          "title": "Westjordanland: Israel meldet Abriss von sechs Siedleraußenposten im Westjordanland",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRU5rc2U5akRtWXBiLU01ZWdKSm5Gem0xODZVbTRjWkRubG8xOFVqODlkaTQ1THQ3eUM1a1cxZElQMVdKNWgzbk53V0RWdzBaVmlKUDBwUnZpX3NGS01iQ1RwZkdNcjZvQ18tSXRJOHladEs0dmxCT19sQWloSUhWZjlEejlEQnVvSExQTjZuUUVXVE1ZVFJLT2VDdHgyazg0OXVyZEM3aw?oc=5",
-          "description": "Westjordanland: Israel meldet Abriss von sechs Siedleraußenposten im Westjordanland  DIE ZEITFriedensimpuls von Abt Nikodemus  domradio.deIsrael: Armee räumt acht illegal Siedler-Außenposten im Westjo",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-02T14:59:55+00:00"
-        },
-        {
-          "title": "Gaza: Internationale Truppe entsendet bis zu 500 Soldaten",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONVd5LXV0Wk0tRmtYanBEdWxSTXFjNWVkcERyeko1SmNTWGZEbmxsbFlkT0M3QnR6OXJ6emRteTFSdEZvRXNCTFliTUNTc0dIaDZFOGZSby0xVTBxbGw1ZEdKUVowN0dNZ1NfLUk4ajNCUFc0YnpxR1FCamRVbjh1VzRkVGd4QmdFYk5ja0lyQ3lja1JJUGZzcVJmTnZ0cG53U0xkelBWVjUwSEU1QVlDMWZpZVg5UWlNZk9rN3lCY056MlQy?oc=5",
-          "description": "Gaza: Internationale Truppe entsendet bis zu 500 Soldaten  SpiegelInternationale Truppe in Gaza kurz vor erstem Einsatz  tagesschau.deNahost - Gazastreifen: Stabilisierungstruppe will binnen 60 Tagen ",
-          "publisher": "Spiegel",
-          "pub_date": "2026-12-03T19:28:00+00:00"
-        }
-      ],
-      "business": [
-        {
-          "title": "Geld, Macht und eine Affäre mit einer Spionin: Nvidia-Chef Huang räumt ein, dass Chips illegal nach China gelangten",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSk9RSlZzTEFKU2FRWjN2cEdkNEZVMk1DX2FPdGE0dXEwRmVMbUhHbzNwWDNoOFd6TmdkaHc4OV85R2tFaDNKQ3p1UzA2bHU5cWdwanRfX2ZmLW5DcElQSi13VjdqbmVnVDdDVWtkNnlGeFRfeG5OdlhlRFVUaTRMb3RkVXkxMEZodEt6U21TRXlLQQ?oc=5",
-          "description": "Geld, Macht und eine Affäre mit einer Spionin: Nvidia-Chef Huang räumt ein, dass Chips illegal nach China gelangten  tagesschau.deNVIDIA-Aktie nach Achterbahnfahrt an der NASDAQ: Zoff zwischen Huang u",
-          "publisher": "tagesschau.de",
-          "pub_date": "2026-12-03T20:10:00+00:00"
-        },
-        {
-          "title": "Deutschland im Dunkelflauten-Modus – so sieht die neue Strompreis-Realität aus",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSzVFbU9XZG9TdVhvdUlwelE1b2RZb3pPdjNReWthc2o2WVVjM2IwVHFzSy1scnNwbENGNm9XYU5UZW43UTNyT1loUW95LWdPUXU2Z19NSmdoYno0U0pBbXg2cDFvc3FiY2hNZG5mVlNUMUFFSTdTbHRQbHZFWEZ4QjJoM0VERG9lbklRQTV5NWI1Rnc1eFZSbzZRQXdZc2dTY3dtZXdmcVd2Ykd5aGF0b1VzbXNWd3loRmFOeGtJRG5LcDFFM05yWi1JZEdIZHpYaUt2NC1zMEs4QQ?oc=5",
-          "description": "Deutschland im Dunkelflauten-Modus – so sieht die neue Strompreis-Realität aus  WELTStrompreise: Fast ein Euro pro Kilowattstunde – Strom so teuer wie fast noch nie  SpiegelStrompreis steigt auf Rekor",
-          "publisher": "WELT",
-          "pub_date": "2026-12-03T18:22:50+00:00"
-        },
-        {
-          "title": "Elektroautos in Deutschland: Jedes zweite neu zugelassene Auto fährt mit Strom",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjV1cVBLZ3BSNVl2Vk9pM1AyUlE3N3h4endyQkYzWVpLc3FwUXB3ZFFXRWJ4bnIzUUp5REljVDFGdmJTWUZ2WjNKQVdyeGZSUHFLcXBBNk5DUERSMDNFalpsc1NXQ05mMGhZV0gwcl9iRzJVdkRaOTRaNm5kTU5Cc0ZQcnNZV1NXU0ZKNmtlektST0FyVUZTM2Y4NjJVTF9PalV6VERMbGd1YVBCNURPRFJYMA?oc=5",
-          "description": "Elektroautos in Deutschland: Jedes zweite neu zugelassene Auto fährt mit Strom  DIE ZEITIm November mehr reine E-Autos als Hybride verkauft  tagesschau.deDeutschland - Erstmals mehr reine E-Autos als ",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-03T18:10:09+00:00"
-        },
-        {
-          "title": "Tesla und SpaceX vor der Mega-Fusion – was der Deal für Aktionäre bedeuten würde",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOXFCTlNacjRhbElUOUxNVngwY0FlRHQzTUlxcktMYTBBVjQ4REJOQ3R2c2Y4b3p2bFVENkVhUWNSMng4a3FjcEdFSjhnbTJyT3ZYQjZLTFFmNnZvYXc3LVA2am53QVVnRHdtcGo3cVVaQmdPNW4tTmJiN2l3RUh3MXViMmhsWU5FcU5MZHUyM1RjRUpmRlZZdGlqaWl1S2JrYmtKZ3REbTV4bklwVy14QXRwNEplbWI3SU9EeWJFbHQ?oc=5",
-          "description": "Tesla und SpaceX vor der Mega-Fusion – was der Deal für Aktionäre bedeuten würde  Business Insider DeutschlandTesla: Tesla-Verwaltungsrat sieht Fortschritte bei Fusionsgesprächen mit SpaceX  Handelsbl",
-          "publisher": "Business Insider Deutschland",
-          "pub_date": "2026-12-03T09:42:00+00:00"
-        },
-        {
-          "title": "DAX stabil -- US-Börsen uneinheitlich --Widerspruch zwischen NVIDIA-CEO und Chefjurist -- Bitcoin stürzt ab -- Anthropic, Strategy, Salesforce, Snowflake, Micron, BYD, Gold, STMicro im Fokus",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXM1cWp2M2F1ek1xYVJjVm5fUlRjWmkyUTZjRmthWHZwR3AzN01MYlhOVTBGcGpib2RTQ0ptM1dOdGcwMk1tT0pvQm5lTHRiczlpc3Z5M0J3bGJveGY3QkNmdjRfZTB0X3BSeUVYSlFadUt1UDBvM0NqLTBhM0UzRGpB?oc=5",
-          "description": "DAX stabil -- US-Börsen uneinheitlich --Widerspruch zwischen NVIDIA-CEO und Chefjurist -- Bitcoin stürzt ab -- Anthropic, Strategy, Salesforce, Snowflake, Micron, BYD, Gold, STMicro im Fokus  Finanzen",
-          "publisher": "Finanzen.net",
-          "pub_date": "2026-12-03T21:11:00+00:00"
-        },
-        {
-          "title": "Post-Quanten-Kryptografie: NSA und BSI drängen zum Umstieg",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHJteG5rcU1hWWxiOTk3ZDR1Y09wYmVPNEFrTk9CamVzYnhWcm9hdGFFeGpueWVJdGhvd2FYQjBhb0k4WFZYNE9yWHlFUjFjQzh1MEl1OTk5V1pMMk9Uc0pqLXpPekY2Z1lDWGZRaVRrU1dnUEFYWGpxcGZ6S2ZhMHF1UkJEOFJkUHRaRWN4a3ZFZDlnZzVvT1FIYWZQU1plTG11WmV3YUFYYTlILTNYd1oxV05zaVQ4?oc=5",
-          "description": "Post-Quanten-Kryptografie: NSA und BSI drängen zum Umstieg  heise onlineInternetsicherheit: NSA warnt vor »erheblicher Bedrohung für Kryptografie-Systeme«  SpiegelTech-Konzerne warnen vor Risiken bei ",
-          "publisher": "heise online",
-          "pub_date": "2026-12-03T09:25:00+00:00"
-        },
-        {
-          "title": "EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pWWhVUDdFTzZPWFBCeGp3eHlqc2JmZjQwdFhPa3hUX3VPQTRkZEdWTFVLTGJMREM0REVhbjJCTmZjN1BaeXZxUWpJTzh3SGdWTllCaFRwbVlrZHlpdFpnNzlkYzZLZC1PenZGYk1qUlBxNXZ3OHhjQlBoZmQ?oc=5",
-          "description": "EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen  tagesschau.deInstagram und Facebook: Meta droht EU-Strafe wegen zu vieler betrügerischer Anzeigen  SpiegelEU-Strafe droht: zu vie",
-          "publisher": "tagesschau.de",
-          "pub_date": "2026-12-03T11:35:11+00:00"
-        },
-        {
-          "title": "Dieses Projekt bei Siemens Healthineers zeigt, wie weit die SAP-KI ist",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOThfQWNuYlcyM2RlenBvbXpfSllCdU9ZRWl3end1RXRjSXlFaHk0aXBJRGpuTmNlOTFwcHlXTnpRbnNWNWNYdDc1eDZ0LXpXOXpobHB0RjFCQTZQV1hTc0FTaTJ4Z3UtRC1DVnloU3BhUmtPVVpmaTRkMTR0SnozUUljeVN0dExNd0FqSWl6VC1mekZlc0hMX3ZmWFV1TVlNWlJMRHlBV1BMcURwR0ZsOA?oc=5",
-          "description": "Dieses Projekt bei Siemens Healthineers zeigt, wie weit die SAP-KI ist  WirtschaftsWocheBeendet KI die SAP-Welt? Wie Deutschlands wertvollstes Unternehmen um die Zukunft ringt  NZZSAP Aktie: KeyBanc s",
-          "publisher": "WirtschaftsWoche",
-          "pub_date": "2026-12-03T12:01:04+00:00"
-        },
-        {
-          "title": "Ford in Köln: Henry Ford und Konrad Adenauer legten den Grundstein für eine Ära",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdDhSbm9vY2RuVE96bmVXbnE2NE5IZzQ2Y2NhV1YyT1pjSk5xRkZHeGJDRWFkZUl0d3J6NHZhQU5yLWkteUp2VGlYRVlrbXhjVlFvQjZMY25DOFFxWHpFM1FjMkFFRmZRSEg2c3dRVTdLV3BaTWpoSEh6ZTU0clY0T3EyQU5iZUx6MDhlaEdKYUZDNXBIU25GMEU1UUd4Q210VDYwRDRqSjhvZ2FWNWFGQjVvd1NhRmhBYllOLXBNNjlheHpqbkxoNXQ3OF9JazlGMjlobVNjSTAySFUxSEl2bHQwZDl4NjFDNEY4UGZpaUc3WjRBeURHWnNuRjljR1NSWGxHVmNteXdYUQ?oc=5",
-          "description": "Ford in Köln: Henry Ford und Konrad Adenauer legten den Grundstein für eine Ära  NZZFord-Aus in Köln: Was das Produktionsende für Ford-Kunden bedeutet  WDRSondersitzung des Parlaments - Landtag debatt",
-          "publisher": "NZZ",
-          "pub_date": "2026-12-02T17:32:21+00:00"
-        },
-        {
-          "title": "Untergangsszenarien: Bitcoin-Kurs bricht nach Krypto-Warnungen ein",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNDl2WU9ZdGYzVGxqZWgyTjloQURtaHVxYVRpNnpsZ2NaZy01aEo0RXh2azJvdkdWY2dEWlB1V3dNZHRIUk5iRlhla2hIYVA3RGZkdm9WblZQV0l5M2VIcWUxY2tSd3NYd2d2bFp0R1hJSTlTR21KbkJyNUtLQmdPUzZHRFJVT3RxcWw1NnUxbDNPYmxoZWFrMnpQYTE4LUt5VnNrZ2ZsM1o3RXNj?oc=5",
-          "description": "Untergangsszenarien: Bitcoin-Kurs bricht nach Krypto-Warnungen ein  Golem.deBitcoin: Bitcoin bricht wegen Sicherheitsbedenken nach KI-Fortschritten ein  DIE ZEITBitcoin: Kurs bricht wegen Sorge um Ver",
-          "publisher": "Golem.de",
-          "pub_date": "2026-12-03T14:44:04+00:00"
-        },
-        {
-          "title": "Elektromobilität: EnBW: Öffentliche Ladepunkte nur zu 13 Prozent ausgelastet",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0tpY25oZnJrd0pLRVdPbzM5bzM2VUV0MXpfdXRDX3VNWWE2Q3A4Slc1UUQybzRkQWtjQ2tYMUk3MHdWWGpMb1oyOHVET1RCSG9xWFZEaTBlbF91RFhJSGZPV3JHalJVMTVOejJxMzR1VTFzX0NIU2RsS3FPcmxFSzd4VnJkaVJEeVpMMHJPZFhvdWVDaXFMUlJn?oc=5",
-          "description": "Elektromobilität: EnBW: Öffentliche Ladepunkte nur zu 13 Prozent ausgelastet  DIE ZEITWeitere Schlagzeilen und Meinungen in Google News",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-03T11:00:09+00:00"
-        },
-        {
-          "title": "Commerzbank-Aktie gibt ab: UniCredit geht gegen kompletten Vorstand vor",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMTVEMkRsdDE2UlhaM0Y3SzlZOXhiYWt2QjBNY1dZRnEtblhMaXdwLXF2VmVIclBOQWFSWWh5M25DQW15dTVxM0JPektEZDJSTFlWQy1xblREZXVlaElRY3otMllGSWkzSV92eTZVU1VIbWVKWjQxM283YVNHWnpOaWlXRVpZbXlaTnU3MFlEMXNzdWszNTFGY25FTTBxclBDVGRuemxOeFpYU3J1M2xyRUh2ZnJZbGhNXzdTYS1Ka0luakJ4T1MxOXUxMFVoMm1CcGc1cDZiTVVUbENUQXptUXhmSm0?oc=5",
-          "description": "Commerzbank-Aktie gibt ab: UniCredit geht gegen kompletten Vorstand vor  Finanzen.netUniCredit will Misstrauensvotum gegen ganzen Commerzbank-Vorstand  tagesschau.de\"Das ist ein Massaker\": Unicredit-Ü",
-          "publisher": "Finanzen.net",
-          "pub_date": "2026-12-03T16:54:00+00:00"
-        },
-        {
-          "title": "Warren Buffett hat als Investor auch für seinen Tod vorgesorgt – was nun mit seinem Milliardenvermögen geschieht",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM0VQSGlTRUpwV2Fmb2c2MVhzRmE2MDJyajVxR1ItQWpvVGJfQnAyRTdGSnIzY2oyVzYtQ25FeXhXcDVIQnBOc1lCbmtWWU0yZ2NYNjNXb25nUHNPNktwRG1YVVRHQ21kU2luT0ZfOUFHbUNoSGFhRWFaSnpidWItRXcxMXprdXlDSzhfdlNHT21TQnMyRnZ2YkJSNmdWUjVuNi1EWDY3NU5TYndfUXdvd1BrMVdyb0c2S2c5XzlTLXVKZGRIMFN2YlcyR3N4ZFI4WVVsVzIzanlxVG9iV2hsME40RTBoNy1jQ2c?oc=5",
-          "description": "Warren Buffett hat als Investor auch für seinen Tod vorgesorgt – was nun mit seinem Milliardenvermögen geschieht  NZZWas Anleger von Warren Buffett lernen können  tagesschau.deAktien für die Ewigkeit ",
-          "publisher": "NZZ",
-          "pub_date": "2026-12-03T04:30:00+00:00"
-        },
-        {
-          "title": "E-Rechnung ab 2027: „PDF per Mail ist keine E-Rechnung“",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbmhvc01DODhRcVZ6OThabHIxZVFFT1VjVmFYSDBuNDdoNnE0bFg4MVRMTS02eHBRVzhmSzV5R3RQelRjVE1fSS0xV21JRDVFQndWYWdaZ0pfLURpVTJVRy1FVjJSbzFJQ2FNZ1hDbGdhZVMydjNueEhvUUtQdFBGUjVYczdGSnBEbXhUMVFOY2s0NnIxMEhvNlZySHFBUWI0SHFCbk1mR3Y?oc=5",
-          "description": "E-Rechnung ab 2027: „PDF per Mail ist keine E-Rechnung“  BILDE-Rechnungspflicht für Vereine ab 2027: Auch euer Verein muss sich vorbereiten!  tennis.deFehlerhafte E-Rechnungen: Wann und wie eine Rechn",
-          "publisher": "BILD",
-          "pub_date": "2026-12-03T17:47:18+00:00"
-        },
-        {
-          "title": "Nvidia-Affäre: Jensen Huang ist wieder da – und kämpft mit den Folgen seiner Affären",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPY0tuZS0tdE05dW96T1R6SFBISm54dTBFZERHT2Noc3lIYWxrR2RzM3k3RjRzOC05U1otM2VxWVVNMTlIZVZhd0txUDZpNmJiSHZMVkk4YUg3N0tCQWxsNnlQYVB6al9mNjRkNHRlWVhIa3lqYVBVMU1qUW1ZMjlmWmNsMXk1b2hvMXdidV9jMjR6VEtscGR2d3EtZUl2QUQyMVVTVjZDSUtpc1BiUTVZSlpNQnRoWlVyNExaOG5idlkwYnduc056TnpZOGo5VmF1M1FrZXE4YlkyODhfbUxSbmtpZkJucFNiTVZrRDVR?oc=5",
-          "description": "Nvidia-Affäre: Jensen Huang ist wieder da – und kämpft mit den Folgen seiner Affären  SpiegelWeitere Schlagzeilen und Meinungen in Google News",
-          "publisher": "Spiegel",
-          "pub_date": "2026-12-02T13:35:00+00:00"
-        }
-      ],
+      "world": [],
+      "business": [],
       "technology": [
         {
           "title": "Geld, Macht und eine Affäre mit einer Spionin: Nvidia-Chef Huang räumt ein, dass Chips illegal nach China gelangten",
@@ -818,13 +712,6 @@
           "description": "Geld, Macht und eine Affäre mit einer Spionin: Nvidia-Chef Huang räumt ein, dass Chips illegal nach China gelangten  tagesschau.de",
           "publisher": "tagesschau.de",
           "pub_date": "2026-12-03T20:10:00+00:00"
-        },
-        {
-          "title": "Coldplay-Kiss-Cam-Frau rechnet mit Nvidia-Chef ab",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNk9iQ05USnJETW5welBrcFV0ckZPUDM5UWF4Sk93aUhRNmRQM2xiV2F5VGVjWUhlT2pDU1lIVGZXeG9maGZEQ1VXVnBJWTk1RW1FYy1CdWJXdzhpTGxkdWEzZWFfSVN6MUxBU3JaTUZuT1pfSmFEQzRMXzlESl9rclNsX1lUcGpvMWpzeHhXYWxKeW85Y1EzcG1PNWZyQmsxbFdfdUpkSFBXRnNDUERXbG5NbTNuRW9uUkRZMHRacXc?oc=5",
-          "description": "Coldplay-Kiss-Cam-Frau rechnet mit Nvidia-Chef ab  BILD",
-          "publisher": "BILD",
-          "pub_date": "2026-12-03T10:55:58+00:00"
         },
         {
           "title": "17:37 Dax kommt nicht vom Fleck - Bitcoin-Crash drückt - n-tv.de",
@@ -848,25 +735,25 @@
           "pub_date": "2026-12-03T14:52:00+00:00"
         },
         {
-          "title": "Drohnen-Terror in Kiew: Hat Putin unsere Botschaft ins Visier genommen?",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTE1EUUxmbkZiaTZFS3BzU09CYW9GaHhyM05kQkZhZW5lZ1lYb0YtWndwRUtLVkFtc3RBT0QtenZaWEZZWUQ1X0d1T0sxZFN0Z051eWFCaHhUQ0JUcFdTaV8tTGxGQjlWZFFORDZiakVpQkpuTlRwczBDVXh4X3lJN1d1U0pVQ2tPNWxNdkVrYVBteTlDVmd2WE1PRzlzZHBzLWtXTGdoMnJETEtlR0cwNWJvSmp2dTZGOUZmVGUza1pSa0tJQVV5X1RCd3JycGg4Q3VmUVVlZWlObnQzNG9sb2NIZEg?oc=5",
-          "description": "Drohnen-Terror in Kiew: Hat Putin unsere Botschaft ins Visier genommen?  BILD",
-          "publisher": "BILD",
-          "pub_date": "2026-12-03T13:52:15+00:00"
-        },
-        {
-          "title": "Bitcoin-Crash: Experten uneinig über Kaufchance und weitere Verluste",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOHJEMzhrTjdiOUNlYVFXWjZzWG5wU2ZuYmxNYWhqeU5Wc3dvTnJvcDVjM2x6c0k0TUttSHlnS0Nqb0hlbUNxT3pnSEJxb0hXaWdMbVhkTExSd2hYUmhBeUQxVmdldEJxWkNlM0pmaTJhS3hyVmNTVmI2YVIzWHJWMy1jVlltbEZnaUdLZFl5Z1RzaWdhcUhLYjFlUFNUWU9ZMG1NbUhfMk5EdWVlR1ZXN09vOHZUSjdFSzFnd2VhYmxMWTl5Wktib1N0akQ4ZFFsYXMyd3YxNFdhWWpvejRaZDlIMA?oc=5",
-          "description": "Bitcoin-Crash: Experten uneinig über Kaufchance und weitere Verluste  BILD",
-          "publisher": "BILD",
-          "pub_date": "2026-12-03T14:29:58+00:00"
-        },
-        {
           "title": "NASDAQ-Aktie Strategy bricht ein: Bitcoin fällt nach Quantenwarnung der NSA - MSCI-Aus belastet zusätzlich",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMDRGY1V6azkxVnBOTm13UkZ1X1pVV2l1eVl3aTdPbUgzQ3MzRy1INzZ4T0JsQTVIV2FlS0VWcVY4cGl5Wi1XZ1J5X1VybFdRX3FIcTVhTzNYY0E2bUNIdERqRmpTNTBrNFZNTlo1Vl9FOFl2VjQ5Z2Y4M1FJNkJfbEZsSUx2RHQtX2tXVVFqYXFaWWVud3ZuWW0xT3FMM2dROHZwbVpZeE8zV2lFQmZEWDRhVE02cFFhMUs1T0VSV2xWdGRiYldhM3A2N1VydmFpZUQwYWFvM1BJakVVQ2JibHFxMGR1NG1j?oc=5",
           "description": "NASDAQ-Aktie Strategy bricht ein: Bitcoin fällt nach Quantenwarnung der NSA - MSCI-Aus belastet zusätzlich  Finanzen.net",
           "publisher": "Finanzen.net",
           "pub_date": "2026-12-03T21:04:00+00:00"
+        },
+        {
+          "title": "Bitcoin: Bitcoin bricht wegen Sicherheitsbedenken nach KI-Fortschritten ein",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1RQYWNCLXpScV9uWjN3aWxwbC1ibThvN3Y3Ny0zLUJBODc1X201RjRQT1JvXzFyYkUxNFBjSEt4R29fUUhad1JudUJMVlgxR0FsXzdBLXc2ZjhTV1FUclp1aTNDNWhzMzh0UUZtdmQxU3ViVkt0MVFuQ0dIdE8wZXF2eHA?oc=5",
+          "description": "Bitcoin: Bitcoin bricht wegen Sicherheitsbedenken nach KI-Fortschritten ein  DIE ZEIT",
+          "publisher": "DIE ZEIT",
+          "pub_date": "2026-12-03T15:02:46+00:00"
+        },
+        {
+          "title": "Drohnen-Terror in Kiew: Hat Putin unsere Botschaft ins Visier genommen?",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTE1EUUxmbkZiaTZFS3BzU09CYW9GaHhyM05kQkZhZW5lZ1lYb0YtWndwRUtLVkFtc3RBT0QtenZaWEZZWUQ1X0d1T0sxZFN0Z051eWFCaHhUQ0JUcFdTaV8tTGxGQjlWZFFORDZiakVpQkpuTlRwczBDVXh4X3lJN1d1U0pVQ2tPNWxNdkVrYVBteTlDVmd2WE1PRzlzZHBzLWtXTGdoMnJETEtlR0cwNWJvSmp2dTZGOUZmVGUza1pSa0tJQVV5X1RCd3JycGg4Q3VmUVVlZWlObnQzNG9sb2NIZEg?oc=5",
+          "description": "Drohnen-Terror in Kiew: Hat Putin unsere Botschaft ins Visier genommen?  BILD",
+          "publisher": "BILD",
+          "pub_date": "2026-12-03T13:52:15+00:00"
         },
         {
           "title": "Taylor Swift: „Ich werde alles tun, um meine Musik vor KI zu schützen“",
@@ -883,11 +770,11 @@
           "pub_date": "2026-12-03T13:08:15+00:00"
         },
         {
-          "title": "2026: Türchen 3",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56Z3JTc1ZyS213VEZoOE1MVkY1S0lneElDYlVfVUQtdjFHUTdXak4zbFp6bWUzOTZ1R243YTZIVndXSjlmbUJKY2d5dlB5RVdCS0trelQ1dmRETEFuYWNpLUowRk5hRWpBQ3NJ?oc=5",
-          "description": "2026: Türchen 3  heise online",
-          "publisher": "heise online",
-          "pub_date": "2026-12-02T14:55:00+00:00"
+          "title": "Insolvenz nicht überstanden: Solar-Unternehmen mit 400 Mitarbeitern macht dicht",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU0l0dUw3bGN4WDBoNWNwVDIxNWF4WVd2amVyUG40dFE5NnpJWTJKMl9vd2RpZlFQbTNjTDdKM2dvbHIwZ1M3OFAzTXVMSzhMTUhrLV9LQlUwRi14TXFzVUIxRUUyazBhZGwyZlAxdm1Oc1Bab09faGhJNEhCT29XVkdZSzQwT2pwTldrS2NVZ1V0RGZILUVuc2pQdzFJNnNtdGtoTEFSWEtSREFZS3VtTnU3NkV2N3B1V05LU2EwTnBOcHdVR2ptOEtZUDFYT2RqaWc?oc=5",
+          "description": "Insolvenz nicht überstanden: Solar-Unternehmen mit 400 Mitarbeitern macht dicht  BILD",
+          "publisher": "BILD",
+          "pub_date": "2026-12-03T18:22:46+00:00"
         },
         {
           "title": "Greenpeace: Verheerendes Umweltzeugnis für KI-Rechenzentren",
@@ -897,13 +784,6 @@
           "pub_date": "2026-12-03T14:26:37+00:00"
         },
         {
-          "title": "Insolvenz nicht überstanden: Solar-Unternehmen mit 400 Mitarbeitern macht dicht",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU0l0dUw3bGN4WDBoNWNwVDIxNWF4WVd2amVyUG40dFE5NnpJWTJKMl9vd2RpZlFQbTNjTDdKM2dvbHIwZ1M3OFAzTXVMSzhMTUhrLV9LQlUwRi14TXFzVUIxRUUyazBhZGwyZlAxdm1Oc1Bab09faGhJNEhCT29XVkdZSzQwT2pwTldrS2NVZ1V0RGZILUVuc2pQdzFJNnNtdGtoTEFSWEtSREFZS3VtTnU3NkV2N3B1V05LU2EwTnBOcHdVR2ptOEtZUDFYT2RqaWc?oc=5",
-          "description": "Insolvenz nicht überstanden: Solar-Unternehmen mit 400 Mitarbeitern macht dicht  BILD",
-          "publisher": "BILD",
-          "pub_date": "2026-12-03T18:22:46+00:00"
-        },
-        {
           "title": "Fritz: KI liefert 5000 Funde in FritzOS",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcml5dU1RU0EzeUZjVElObG9aeFlHS3pwZHotaHF5YXQyRU12M3VnZE83OEVreGszTHBhV3lLWU10bHNpSEVPOUU0WENPWm82LVl4bFYxT3E3allVMWJpb1BIZWpwaTQ2cXVhZkZQTG81UDRxMjZvcVY3dXlhX1VxSG5vYms?oc=5",
           "description": "Fritz: KI liefert 5000 Funde in FritzOS  heise online",
@@ -911,121 +791,135 @@
           "pub_date": "2026-12-03T11:36:00+00:00"
         },
         {
+          "title": "Elizabeth Holmes: Wer ist das gefallene Wunderkind aus »You Can See Everything«?",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdlhEUzNscmFycVk3RUdvaVNmMFI5R1lFS0tscmJKUkxVSFBLVTd6bWVkNFBUTXVVREI0ak9OcnJxamkxeFZDcy1WWmZDc0h3RWljaHczMGFmMXRELVNlOTZneXB6aUZlOTB5cm9NdXZ2N1V2RjVCaWJKNmw2NDRjZE5ZSVhWYkVLdmpqSTZBQjFQQWVockUtWEFNMVQ3cjVQX1hCZkhkSnBZdFlqSk9jTUtCWUhlVmREUW5UdzNKLURrYldEMDFQd0hmcXZXS2ZaQkFsa2s1UlJJMzFKSHZ0SUlzdw?oc=5",
+          "description": "Elizabeth Holmes: Wer ist das gefallene Wunderkind aus »You Can See Everything«?  Spiegel",
+          "publisher": "Spiegel",
+          "pub_date": "2026-12-03T11:28:00+00:00"
+        },
+        {
           "title": "1,3 Millionen Haushalte: Was tun, wenn der alte Telekom-Telefonanschluss abgeschaltet wird",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ3NlbER3eDFWb3RsemFEOG9jN0ZUaFFEVVF6SVpKX0lqamVBUllVZUJSZkMtWHdCUk1rOG5IbGpGRzl4N092SWNNc3duUkhaZUM1ZVhZRmJ4TTdxOWxpWWNqTkpGT0VzQXNNd0h4bHBRWGI4WW81YjlLN2RBUXlwS29LMDU1RUtpQjNLdzB2LXpuX1JINmNKYTFrdml3aW9fZ3hXUklmbXVMQUg4cE84eDlLcjlNQ1FEOVAwTmFsX2hubnNpM2xINXZxVQ?oc=5",
           "description": "1,3 Millionen Haushalte: Was tun, wenn der alte Telekom-Telefonanschluss abgeschaltet wird  Golem.de",
           "publisher": "Golem.de",
           "pub_date": "2026-12-03T15:56:02+00:00"
+        },
+        {
+          "title": "„Europarechner“: Lautloser Mini-PC mit EU-Hardware",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcW5zNHBZdUwxelhPUl9LZUx2NUZlZXBsSF90VVBEMnktVGtfczVWQk1MOEZOZ0pUMU9UaVZfX1FTMkJ3bmVnUW90SGk2Z2dNNWllUDJnbTlrLU05TjZQaU4xbmVyRG9xMU9PSEc3TDZab21Yd3FwNTRVa2Z6cDN0MnNGZ3lFRlVKSV9KUkhndk8?oc=5",
+          "description": "„Europarechner“: Lautloser Mini-PC mit EU-Hardware  heise online",
+          "publisher": "heise online",
+          "pub_date": "2026-12-03T17:19:00+00:00"
         }
       ],
-      "entertainment": [
+      "entertainment": [],
+      "sports": [
         {
-          "title": "Tokio Hotel streitet mit Leipzig: Ehrlich Brothers zu Pyrotechnik in Arena - LVZ",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTVpKelk5S3BEeHFhUkZ2TWFJUmYwZ2JoeXY3SG1qSW8wc2g0dkhLa09WQzFRSnZCcWtaTE9ISlBjNjA1cGhJeGlYZm9tTmtVOWpSX0U4VTN1d3VRaS1EUGhzSkN3bVhEdmVYU0RnQVJPaTlMcGtGQUY2U3hZUGktdlRMLWlWeVJ1VVJKYi16bXFUUWZCUVRJcDhENXZ2MnROXzgzTWxoeVRLdElBbUt5VVlickNreVJPMDJMZEFJN01FcHEwUnVUdDdEUmlsb3U1eFlOdGJsRdIB8wFBVV95cUxOOVN4NWdGTzhjNjIwa3V2d1JENk83Qjcza0FaU28xZVdjY2xRWEZKVEdiR21INUJDb29mU3Y4S3pvbGJoWFpIOC1YZUhBa0NmVHZjZm9WN1RYNWZpczFucGxHbEk1eHItSWxGV3RsXzVIOHI5bXRTemppNy1nb0dWdUJ3QUkzN3lXVXNPOTdXSVByRS1MTXhqY01PS3VfQVpFWTBEbVZrc2FBUWhnNE96NUJZYXFfbzlSTWZjOFd3Y01KckxMNzB6UWZFQUo5Tzk0Vm1tWHE3c3lFRWJFTkpHQ1FqR082NXZNb1lzVnN2a3NYYjA?oc=5",
-          "description": "Tokio Hotel streitet mit Leipzig: Ehrlich Brothers zu Pyrotechnik in Arena  LVZ - Leipziger VolkszeitungWeitere Schlagzeilen und Meinungen in Google News",
-          "publisher": "Leipziger Volkszeitung",
-          "pub_date": "2026-12-03T16:22:12+00:00"
+          "title": "Vincent Kompany verkündet Urbig-Ausfall!",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXdvc0p5aFdWYmxJYlpYZzlwVjIwVWt4RjJNcF9FTjNRMC1ZV29IZUFPSjFWYk5HbnJodmxTOThfSlRtVEUwd1o5M1dzeDIxVnpQdWdTOHUwZGpGellhNEhraGV3ekVWY19LTlVxTngzY1NlRHhGRWRSOU01TXlCYUlZM2lId2xFb1VlNGNFblBQMThjWm5hQ0dmdGwwQWJxOVNwU3BVWmJfdw?oc=5",
+          "description": "Vincent Kompany verkündet Urbig-Ausfall!  SPORT1FC Bayern: Das ist der Umbruch-Plan mit Neuer und Urbig – Überraschung bei Ulreich!  BILDBayern-Verbleib? Ulreich hat \"bereits eine Tendenz\"  sport.deNä",
+          "publisher": "SPORT1",
+          "pub_date": "2026-12-03T09:08:00+00:00"
         },
         {
-          "title": "1LIVE Krone 2026 I Bester Song | Sido gewinnt mit “ISSA”",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsNFF4UUtCdXNhSWhUWXk2U3ZSRVZlRC0yaHlqQjhPazJZZWZUUDBwdDNaTHlfeXZEYzV3c280bjFhRWc4OFlRMVBqUDdmeXFGX3dVOFJJSDBRVllWNHdPdnhBTXdmMTBGbGJBVTZOdHBrM2p1OFHSAXRBVV95cUxPZXB5ZmF5Uk5hWWJ3di05SUxwNE52WTdTalo4VlNuX08yWUU3TDh5amtUSVhiTzBncHlXampJeU16S1kwc096RGJyYmx1U3I2TzNSTURCdEQwV0s4VF9LOWY4VkZfdVFkMTB2eUtwYVNiZW5zcQ?oc=5",
-          "description": "1LIVE Krone 2026 I Bester Song | Sido gewinnt mit “ISSA”  WDRWeitere Schlagzeilen und Meinungen in Google News",
-          "publisher": "WDR",
-          "pub_date": "2026-12-03T19:35:42+00:00"
+          "title": "FC Bayern Online Adventskalender | Türchen 4",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nM3ZCOWxwVGlCcVhablY0NTVjenYtclJtOU1BQUFJTzFDdUdsT2lhdl9FOUxWOTJkYVBfU0VfUU80QjRXVllCZzIzTXJIMWhBVUJ1RlFNNDVjWEFnUnFhR1Z2RjF5NzBCOVg5UA?oc=5",
+          "description": "FC Bayern Online Adventskalender | Türchen 4  FC BayernFC Bayern Online Adventskalender | Türchen 3  FC Bayern(k+) Informations- und Schweigepflicht: Die nächsten Fragen im Fall Musiala  KickerMario B",
+          "publisher": "FC Bayern",
+          "pub_date": "2026-12-03T23:05:33+00:00"
         },
         {
-          "title": "Zehneinhalb Jahre in Haft: Russell Brand legt Berufung gegen Verurteilung ein - n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWxMY0xGVDYzYTJtaklFakRDeEk3cEhyM3doVlNfeXNkZm5VazhROWRqZmpWcG9ySmR1MFljamxkalAxMkExa0VQNUJTMWZrSWFBd0NkdE5SRTBJZjQ4TXMzY1VacnhnOVhqQTVlcGZQQlRCRWRueEV2emNDWnZfU29CNWVqWHcxc1lPdU56SXF2VU1pTThj?oc=5",
-          "description": "Zehneinhalb Jahre in Haft: Russell Brand legt Berufung gegen Verurteilung ein  n-tv.deGroßbritannien: Russell Brand geht gegen Vergewaltigungsurteil in Berufung  DIE ZEITSchauspieler Russell Brand leg",
-          "publisher": "",
-          "pub_date": "2026-12-04T00:41:20+00:00"
-        },
-        {
-          "title": "Große ZDF‑Weihnachtsshow: Drei Engel für Giovanni Zarrella",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWDlxZ0w1NWp1UVYyTnlGWDQ0dzFxLXlVZkNrWjh3TDFwUzhrcGR2MTUzWTN1SjBkOE9RdTVvU25XVV83TnhmRDRySk5EdS0zYTVOMXRZTHdRSWxtVTZneHBiZjQtUGJnVVU0RnNQVURNY1VmVWNSd0dxaVdlSUJIT1RXVzdPSjNhdEhWSDhRbXg2QlBLNzM3VlRXQWFTaUhjM2k1dGFrY0N4cko5Z2N6Y0RWcjRzV2VFRkZMeldvUEJoVnM1Y252ZXhzLVJXeWc?oc=5",
-          "description": "Große ZDF‑Weihnachtsshow: Drei Engel für Giovanni Zarrella  BILDZarrellas Weihnachtsshow: Reiseunternehmen spendet eine Million Euro  BILD\"Da sind alle Menschen, die ich liebe\" Jana Ina + Giovanni Zar",
+          "title": "Tiger Woods: Frustrierendes Golf-Comeback nach 867 Tagen",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbHlYcXZHT1haM09KTEVWa1YwaTZ0YnNjRVB2SjM3WHEycmR1NEFYV1pQOVVWaktwQUhIZGRZSE56c3I1NEgyQzRQTUlZcGRfRkpjcENvcWQzR2lsTURzLUhKQkstZl9TTXZLMnpBRjJwX2lvSG4waXZOWk5IWkxoVG5fR1pKczh3RHBaTlhFZUpJeml4QjAtdWkwYnUzblFhX25aRWJTRmZRRzdpY3lyOUhUak1waVdwMXdDWHJ2dGw2UHpjMXdjeG02NA?oc=5",
+          "description": "Tiger Woods: Frustrierendes Golf-Comeback nach 867 Tagen  BILDComeback nach 867 Tagen: Tiger Woods mit schwacher Auftaktrunde - Sport - SZ.de  SZ.deHero World Challenge 2026 im Liveticker: Runde 1 bee",
           "publisher": "BILD",
-          "pub_date": "2026-12-03T12:05:57+00:00"
+          "pub_date": "2026-12-03T22:00:34+00:00"
         },
         {
-          "title": "Als Teenie-Stars: 2006 nahmen Bill und Tom Kaulitz erstmals auf der \"Wetten, dass..?\"-Couch Platz",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlZyN29JUU9yOXNzS3N4NHlNdGtPVVFGRUUxb3pXc05vd1hlSE1mWktWeXpCS0YxVnBOSThGNGY2cVR5RGxIclVQRlVNVmtKSXU1cUdUSjVFNUNwUWFkamZZNGJWUjVtaTNlcU1CM2VmLU5MNGtoblYzYUJHV3pkelVrX3BadVNUa2c5dUdndmx6V2ZPSU5ta09YRGNZekZDczJ0Tl9zQTVJT1ZrUDJBUFlSQTJBU3FuMEZpZEZ6blJ3NkE?oc=5",
-          "description": "Als Teenie-Stars: 2006 nahmen Bill und Tom Kaulitz erstmals auf der \"Wetten, dass..?\"-Couch Platz  Joyn»Wetten, dass..?« mit Bill und Tom Kaulitz: Neue Baggerwette und frischer Couchbezug  Spiegel\"Res",
-          "publisher": "Joyn",
-          "pub_date": "2026-12-03T10:35:56+00:00"
+          "title": "DFB-Pokal: VfL Bochum kritisiert Schiedsrichter-Leistung in Stellungnahme",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaHdVWHh6cWpCcDlncHBMdW5aWi1Nbmo1VUhWbmdOV1BLTm1BdFRVRlZKbFBqV3ZaNFZtNG5rbTk5NmxoZjVoUENJNDFOaXVRLWh5Rmh2Q1k4WUw0dFFOcW1QQlR4RWJsci1lRzk0UURwenF2bFg5ZHRadFllZ3lkcFBPSnl0ZXVvSkU4REdVelBIT3BURnVkd2dwZXhnZUFyeTZRYS1vaFJNTUpsY3ozdFVyYUo?oc=5",
+          "description": "DFB-Pokal: VfL Bochum kritisiert Schiedsrichter-Leistung in Stellungnahme  sportschau.deVfL kritisiert Benachteiligung im Pokalspiel gegen den FC Augsburg  VfL Bochum„Schlechtester Mann auf dem Platz“",
+          "publisher": "sportschau.de",
+          "pub_date": "2026-12-03T21:03:32+00:00"
         },
         {
-          "title": "Britney Spears überrascht mit seltenem Interview zum 45. Geburtstag",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmtNUTJmak1NbVFWdGxMMHREdVRFbnRkLURBWlc1T1VlN0lBM3BGYXhsSHlQUFBFZ2NOTW1mNDcxeTZ2Zm40Z1F1YTNaeUxFNk10S3BfZUk4NWd0RTVGX2t3MVhDckNvSFNuRUlCM2wyalR4VGZ1OTRDajlXWEVPQ2hiQlcwbVVRMU1hZDJseGIzbHRVOHdXYVh5NXRCREVpQWc0X0xVRHBfR3JZQ3A2Ng?oc=5",
-          "description": "Britney Spears überrascht mit seltenem Interview zum 45. Geburtstag  WEB.DEWeitere Schlagzeilen und Meinungen in Google News",
-          "publisher": "WEB.DE",
-          "pub_date": "2026-12-03T10:42:15+00:00"
+          "title": "FC Bayern will Union-Juwel Linus Güther: Konkrete Gespräche laufen",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakpQOGhLNVhlNVBySTJIb2tKZ1N6aDMybHRBVng0WHZ2b2hIZEtwUHNrdmZvN2xCaFlkeW1PdGNvdmV3WDlWUk9fcFE4eGRuajJfdjhFVTVOaXVKV29uVXc2TUxlSE95LTA5anZZZUVNdTNpdVhJLUJibW9GenN0Z2kxd0p0b1hGZ0hsc1F5THVJTzc4cEhyb0pTY29obXJOcVA1RklRT01EVlI5LW1fUlhfM1hOanBx?oc=5",
+          "description": "FC Bayern will Union-Juwel Linus Güther: Konkrete Gespräche laufen  Sky.deFC Bayern will Union-Toptalent (16) im Winter kaufen!  BILDFC Bayern will Union-Juwel Güther verpflichten  KickerFußball-Bunde",
+          "publisher": "Sky.de",
+          "pub_date": "2026-12-03T17:12:00+00:00"
         },
         {
-          "title": "Mitten im WM-Trubel! Laura Wontorra war in New York bereits schwanger",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNc1lSUXFWXzBIVDVwNDN6RXg4bDNheC1hT0o1c0RjREQ5OW94d0hHMU1uMVdWUVg3TDVUY3F2NHBZTWYyUkc0M0lVUTFVZHV4eUdTQUNsOXBCUDkzY1RhbmhNOVhLSzQxYVdHRk5tZDhEazJYY3MxeERJRmpFSFdrMVdsbWlndzRTQmZFRFVzRkR6UngxT1VTaHhIbENTampDWnF5YVcySlUyMFdEdk1oQkVPLV9iZjFFWmV5aDctNDlKMDFueUs3Qlc1X1M0WjZuYS1JRXJyYnJ2X1RGYzB0STRhRXNDOUU?oc=5",
-          "description": "Mitten im WM-Trubel! Laura Wontorra war in New York bereits schwanger  RTL.deLaura Wontorra: Mama-Einblicke „Menschen, Bilder, Emotionen“  BILDDas sagt Kompany zu Wontorras Babybauch  Joyn\"Wunderbare ",
-          "publisher": "RTL.de",
-          "pub_date": "2026-12-03T20:42:01+00:00"
+          "title": "Nach dem Pokal-Debakel: Auf Fan-Wut folgen harte Worte der FC-Profis - Kölner Stadt-Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd3Atd3VUdi05UHJrSmd6Tk9PeXJrWWZ1V2lZb180cWt0alJjWUtrM1FDWXNnRWpHTFN4N0o3YmltUFNYbGNScE1ISGFva3l0T1IyTkxKaWxYaFpiSXhSMUtWNVdUOFJ5alFNVXBPbEo4QUhCVEFYUkxtQTZsZGlBZ0V6c2dNVHFqMHYxZ3doT0hWbUtqSDhQb3hXWEdBM0xYNTFtY1V2ZEZDX1NnelpyR1d0ZVNKWHVMZHRHSGVB?oc=5",
+          "description": "Nach dem Pokal-Debakel: Auf Fan-Wut folgen harte Worte der FC-Profis  Kölner Stadt-AnzeigerWeitere Schlagzeilen und Meinungen in Google News",
+          "publisher": "",
+          "pub_date": "2026-12-03T17:02:59+00:00"
         },
         {
-          "title": "Ab heute im Kino: Endlich startet der größte Hypefilm des Jahres – und viele weitere Highlights",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5dDVmQ2hIV0RWTF82eURXTmItRjh2aWYwenFpYl81MTZ1Q0luQ3V3SXRSbk5uS0U5UC0xam1mbTlVeEp6aGNVaS1KSjhTS2g1eDQ3elp5ckoxeG5OUlNYSThTOA?oc=5",
-          "description": "Ab heute im Kino: Endlich startet der größte Hypefilm des Jahres – und viele weitere Highlights  FilmstartsElizabeth Holmes: Wer ist das gefallene Wunderkind aus »You Can See Everything«?  Spiegel»You",
-          "publisher": "Filmstarts",
-          "pub_date": "2026-12-03T16:00:00+00:00"
+          "title": "Dresden: Dynamo-Fans folgen Rechtsextremist bei Demo gegen Razzia",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU0Q1TXM2YXdXVTJ0Unl5a0xjWHhDQXFyVkNqY09NUmhsVkhOYWNWVXhqbmc2MDhaTnFEMnEyd0h4aEEtRldrbW1vRVNRdTFNeUZnY0oyekdQeGp2RDZJNDJqNkJjdnl4NmZSWGh6LTh3STVyTWFyVkc4Y2FmOEdqZ0lDU2ltVDhsM0hTdFQ3Q3ZWQWdjTzVoYjE4bVRUWjZwTkx6YlU3aDdzZ0ZUWENNU0pSTnVTVjg1dWU5QldvSkxTZVUxc2N3TFpveWJrcUdvTmhNTWx30gHyAUFVX3lxTE1YdzAzSW1Ka0NabzYxVXk2aHRTZHZyN3BFV0VsdzRZYlNOMzltTnNYSGRTeHBDNkFTQ3EwZXFDSlJsTFZJQi1sUmI5NFNGZ1FVbDUwMnJDdzIxNDdINjNqMHFjdXZVMjUxMld6bUp2cXBDWWdMT1I3N3E5YWswVFFJOVZQUVlQM21oeVZFdW04ck9WRTNqSGc0UEdibHprS2t4UzVXYmpIS2NhTjYwdmdfSEhMSXM5WTB0bTZPV2E4WGlMUXRYQzBzVXkwV25Mdll5Z0tEWlhpT2l3UkhqVXFqbjdmVVU2TUh4WHBkdWM5TWZB?oc=5",
+          "description": "Dresden: Dynamo-Fans folgen Rechtsextremist bei Demo gegen Razzia  Sächsische Zeitung„Berechtigte Sorge“  Dynamo Dresden\"Tribunal\", Schlägertruppe, Kampfsport - Das steckt hinter der Razzia bei Ultras",
+          "publisher": "Sächsische Zeitung",
+          "pub_date": "2026-12-03T17:53:23+00:00"
         },
         {
-          "title": "Zendaya spricht erstmals über Tom Hollands Alkoholproblem",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaU9TTmFZSGtOcktKdjNGeExySXU2UTZ3bzlNVjJfUXVSQVQ3MGZuV0t4Nl82Z0FETHVjX2E4eTFqbXBYRk5sbW0wZDNhUGdab3BDdXNNcnpXZmdMOUNyWDlhLVlLWjQxcDREa1RidEoxZWpQUmRZOWtPdmlmeHQ1NTZZX0M0N01sZGh4MEhiOThVSHN6Y3BpajdSWWNkN1BlM0lkSHpHUUtUVmhxZ1JyLWM4WGlwUWhwcS1CZHk4VDRRYVItbUFzTnRyZ20?oc=5",
-          "description": "Zendaya spricht erstmals über Tom Hollands Alkoholproblem  BILDWeitere Schlagzeilen und Meinungen in Google News",
+          "title": "Borussia Dortmund nach DFB-Pokal-Aus und vor Derby gegen FC Schalke 04",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWTZ1LVZ2QlNNTWdNenJORWJNUC1VbGJNbzA0YkR2Y1hKbE1YM2pERzJvZGhDSjcwUFB1X3pVMks0UU1YRER2a1daOGZPOFpvTy1WdjctOXlxQklHMFZpS2ZVczRhQkE2cjVEN2lwSGo4ZWtXQTF2TldLWWhXM0xrRkVURmxIRHE2ellscG9BTlJacXgteEw3MDRtbGgwcU1wZTE5VFdMR3hGSlJiQjlPM3NmN0ZMMlhxWU5leTlaakRYcFlZZmZsdmZaU1RxVE5mS0d4ZmhKQTBLQ0s3?oc=5",
+          "description": "Borussia Dortmund nach DFB-Pokal-Aus und vor Derby gegen FC Schalke 04  FAZEintracht schießt BVB aus dem Pokal: Dortmund fährt nach Frankfurt und lässt sich 90 Minuten lang herumschubsen  SpiegelBVB: ",
+          "publisher": "FAZ",
+          "pub_date": "2026-12-03T10:08:17+00:00"
+        },
+        {
+          "title": "Handball-EM der Frauen 2026: Spielplan, Ergebnisse, Modus",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMng1T0RnbldUSU5QTlNHMlcxRlByaXQ1S05BSzZxZFh4YU1zNzNkcmR4ek8zUkZIdWpiTjNSSWM2UUd0ZWdHYm10RXZBQWs1V3JVN1dwbXVuNFp3OXFQQm8xaXotcGhDYm5JUVFKbzR5R3dDRWtaNmZ0S2VVZnNCbkJzZ1Bad1BZbW04NzJQcFlRSlVxZ25QR0dfNm45R1pIQ29tcnZmSTBkNVBWWkFGNzB2YmR3eF9vdUFSTHgzWDJTaDQ1WTZ1cWRZbw?oc=5",
+          "description": "Handball-EM der Frauen 2026: Spielplan, Ergebnisse, Modus  SpiegelHandball-EM: Deutschlands Schlüsselspielerinnen  sportschau.de﻿Deutsche Handballerinnen: Mit positiver Arroganz ins EM-Abenteuer - Spo",
+          "publisher": "Spiegel",
+          "pub_date": "2026-12-03T12:18:00+00:00"
+        },
+        {
+          "title": "Bei zwei Gegenstimmen: Profiklubs bekennen sich mehrheitlich zu 50+1",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdkloMXdKTF9aX1l6XzI1ZlFpakJ3d3ZXVHowTUFYWG85Y1RTWF9VTU83RkZhNGZnbGxLcnFwSjB6TG9paE1MY0F2cE9GUm1nQVR1dWV6R1FmYmhMa1AtTTZBMWZsNjVoakZHYlltMVV5ZDBfWUYxLUNNVS1VZTBMOG9lWXk3b2hxVm1QVXB5YWZQZHAzdkpQdlFUaVYyUVpwS24wd1l1azNqOWhETlhxdEppOHhNR09XSzFNMUtlTEdaMEk?oc=5",
+          "description": "Bei zwei Gegenstimmen: Profiklubs bekennen sich mehrheitlich zu 50+1  sportschau.de50+1-Debatte: Mehrheit der Profiklubs folgt Liga-Vorschlag  KickerInvestorenregel in der Fußballbundesliga: Klubs der",
+          "publisher": "sportschau.de",
+          "pub_date": "2026-12-03T15:46:00+00:00"
+        },
+        {
+          "title": "\"Kotzt mich an\": Blessin fordert kämpfende Gladbacher",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY0VWY3dHOWxISFNleEhoMXhDUHUtYVBSelFVM2tEMk9RRFNCbEJxSUhCTlhlWHM0bUhKMGEyYzRvSjlDaktDalVob1VUYUNwbGpIcURjUk84dkxTWWpqaldPVFBIWDlIeHRDR2xQMXo0SVc0VGt5Y1hmR3YyUGVieEh2R01GODFrX24zT1pWclJVSDd0YVRXQ0ZIWUxxeHgtbGd1Q2ZPQjB3UQ?oc=5",
+          "description": "\"Kotzt mich an\": Blessin fordert kämpfende Gladbacher  SPORT1Borussia Mönchengladbach: Blessin stellt sich nach Coaching-Panne  BILD„Für mich ist das ein Skandal“, poltert der Kapitän nach Gladbachs B",
+          "publisher": "SPORT1",
+          "pub_date": "2026-12-03T13:43:00+00:00"
+        },
+        {
+          "title": "Neun Tore, drei Führungswechsel, zweimal Rot: RB Leipzig siegt in Leverkusen und steht im Viertelfinale",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRXlsb1dUYS1zdFRrMGhZWjYzOFk3M3NiZF9RRFRiSzUtdVE4SDJVTnRTNngyNDIwekRxUDN1cFZjZEJGVFRnaC1hY3ZJNDk2Q2M1blBwWEliOVpyaXhXUUxpcm5ScFlib1RlQ2dTaFBtc0RvSzRnclRQRmNaM1NwNEtKY2pDWWd5NmxoazRuVnZ3MFhhRUVYV3M4NTB6VXN3bG5Qc19QWG5oOUd4aG1FMFdkVXdWWjdpQzlUZFUzLU9uX2o4N2N2Wjh6eUJnQTlOX3pIMkd0ZEt2NzBPXzZJcGdGMWVHOFMteXVfWXRrUE5rdExoQnJjbmVLdmtFS2t2?oc=5",
+          "description": "Neun Tore, drei Führungswechsel, zweimal Rot: RB Leipzig siegt in Leverkusen und steht im Viertelfinale  MDR.deDFB-Pokal: RB-Trainer Demichelis verteidigt Prügel-Argentinier: „Das ist unser Blut“  BIL",
+          "publisher": "MDR.de",
+          "pub_date": "2026-12-02T22:32:56+00:00"
+        },
+        {
+          "title": "Formel 1: Paarung mit Verstappen? Antonelli fänd es \"auf jeden Fall großartig\"",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN0dGU2RtTFNva0IzNmpyTEJRWUM3dE93aDJVREc4SGFiMnRTdGZENHNSMHV5ZmNMQzNtY1BocUhnV04tUHlCdzI5b3d5c28zc0VEaGlhMHljU0FkalpIWXcyNVVVN1hQWTFmOHhGVjNpOGZhVlR1TklZdTluTW9ERGpTdXQyQ1RSVGdadDJ5Q3Jmb3lrZXpBZTFlTGFxLVA3cVczLWFzenpaN2I0ZjVLMUtIUmc?oc=5",
+          "description": "Formel 1: Paarung mit Verstappen? Antonelli fänd es \"auf jeden Fall großartig\"  sport.deFormel-1-Finale - So sehen Antonellis und Verstappens Nürburgring-Pläne aus - Sport - SZ.de  SZ.deZusammen mit V",
+          "publisher": "sport.de",
+          "pub_date": "2026-12-03T18:20:00+00:00"
+        },
+        {
+          "title": "DFB-Pokal: SC Freiburg kämpft sich gegen Kaiserslautern ins Viertelfinale",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVktKcFlFRmgzcjdxRmNxWkh2SG5uSW5HeEZoZWQ5c21uM2dFZVBZN3BhcGRxYVVLMGtqRGkxaHFBM3RHTGZ1ZERBYlR1RzhhZjJRZ0tlNHVveHNRektnMlZjWFMwWm5TZnBlU0Q4Y3d0ZGVNclQzX3VYcDVKMm1paDctbnJzS0pVZGdpQmt3UmtOOXBrTDZLNWJfYl9aNkx3VUFjeDJSY2g4UQ?oc=5",
+          "description": "DFB-Pokal: SC Freiburg kämpft sich gegen Kaiserslautern ins Viertelfinale  sportschau.deFCK muss mit \"Mut und Selbstvertrauen\" aus der Woche der Extreme gehen  SWRBewunderung für den Betzenberg: \"Für ",
+          "publisher": "sportschau.de",
+          "pub_date": "2026-12-02T20:56:00+00:00"
+        },
+        {
+          "title": "Der Fall Johannes Golla: MT Melsungen fordert 2 Millionen Euro Ablöse",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRWoxSk9tenA2RW52VzkzbXZVMjZlZ3VtbkVnMnpvdjFiSWgtUjB5YjloQXNMY3NKY1Z1VzRrQzlTNlNJeUlaR2hIT09Kb2NBV3htUFY4b3hma0hDQnkwZFZiVHV5dXF5a1Axc3FlaTJlU0kzZnhUS3ExYTlzR0RmZUNXSUlHTmQ0eDdVTjAtM3BGMEsyYXpDaE11NnpfM05ockpsRVNiakNYOWRqMW1BYVczSDBIXzAzc3ZwQzVGelhrZEZLVW5TSUZnYw?oc=5",
+          "description": "Der Fall Johannes Golla: MT Melsungen fordert 2 Millionen Euro Ablöse  BILDHessen: MT Melsungen holt Schweizer Nationalspieler Lukas Laube aus Kiel  tagesschau.deHandball-Bundesliga: Im Golla-Streit: ",
           "publisher": "BILD",
-          "pub_date": "2026-12-03T17:17:33+00:00"
-        },
-        {
-          "title": "Trennung von Carey Hart: Das Ehe-Aus von Sängerin Pink soll besiegelt sein - n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1kxbElnSjU4SGtmTmtSMENhWlRVa2F6MlVpTFVVNE80Vzl0MzdmVmI2dG5lQ21vTllRS0dScTBSMjV0VFlZSG5GYm5pLVhKNnNURXdWU2RFX2liNVJXWktIaWpVbWhZUUgwNmI1QTQ5X3RyeExxUS1CMGF0cWVFSDR3OC1tM3A2eDhKdUVDR2F1YVQ3S1U4?oc=5",
-          "description": "Trennung von Carey Hart: Das Ehe-Aus von Sängerin Pink soll besiegelt sein  n-tv.dePink und Carey Hart: Trennung laut „TMZ“ seit über einem Jahr besiegelt  BILDPink zeigt sich nach Trennungsgerüchten ",
-          "publisher": "",
-          "pub_date": "2026-12-03T15:54:12+00:00"
-        },
-        {
-          "title": "Zum Tod von Michael Caine: Seine Filme, seine Liebe – das Leben des Hollywoodstars in Bildern",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONUg3RktpV2xpU01pTUdGbXhzQUkxTnNzS1RkeW5Xa1lqVTZFaG1zb2xFeHBXeTBTUndGaFJBSFhKNVlpUDdWdTRGbzU4VXc4WVBYRTBMVEJGOWhUSEV4S1VmajB0dFRaU0dvdnZuYkc1bEtPdTgxN2tZby01UFNvUjdkQ1dwWG9CSFNTVFcwbTRBZ01TQTV3SG1iRl9MXzBpLW1HelptVDM5UVdiSHEyLTdrbzJTeHEwWGNR?oc=5",
-          "description": "Zum Tod von Michael Caine: Seine Filme, seine Liebe – das Leben des Hollywoodstars in Bildern  GALA.deMichael Caine und Warren Buffett: Ihre ungewöhnlichen Liebesgeschichten  BILDSir Michael Caine: Vo",
-          "publisher": "GALA.de",
-          "pub_date": "2026-12-02T15:42:43+00:00"
-        },
-        {
-          "title": "Familiäres Doppelleben und viel kriminelle Energie: Helena Zengel in Thrillerserie \"Westend Girl\"",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcVJDdkxIcGtmdjdCbWUyT0MyLWp5RTBwdEFkN0pHdDlTQmFfeVZ0dEh5blF6SEsyNmxNV3pfOHhDOHpwWDgzQ0hQZi1feEJwYzVTYTRrcGxJWDRycmZYWE5RanBUMXNZM29aRVRzeXpEN3pucmRWcDhsbzhmd1JXLVBLWHhCUWM3ckRaa0p5NW5YYzFDd0YyM2ZtclB6bmFMZ0U3TS1HZUNUSDF6djg0NjhoZXliN2x2bmlhZkRJM3ZHSGVjdkJ2dmlZOWgzczlrUE5aUGM1WHFRZw?oc=5",
-          "description": "Familiäres Doppelleben und viel kriminelle Energie: Helena Zengel in Thrillerserie \"Westend Girl\"  derStandard.deNordrhein-Westfalen: Warum Oberkassel perfekt für den Krimi ist  tagesschau.deNeue ARD-",
-          "publisher": "derStandard.de",
-          "pub_date": "2026-12-03T15:00:00+00:00"
-        },
-        {
-          "title": "Michel Houellebecq: Houellebecq-Roman erscheint nach Vergewaltigungsvorwurf vorerst nicht",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHJaOWgtd2cyRllGbXRHbF8xbzVabHdEYjJRWW9adFFzdWFkQUZjQjRCbTAtODltS28zMDh0R2dwMVk0aFI3S08tWEFubUdscGF0UnV0c25iazYtZDVPWjBfbG5Lb0JISUhyLTE4Z1VDMVFhUm5RUWMyNTE1WHFOZ3huUmNQTmtkNkc5cFNXakZBWEtlY0p4c1l5TGdYN3Z1ZldlUVlSSUs1aXJD?oc=5",
-          "description": "Michel Houellebecq: Houellebecq-Roman erscheint nach Vergewaltigungsvorwurf vorerst nicht  DIE ZEITMichel Houellebecq: Verlag Flammarion veröffentlicht neuen Roman vorerst nicht  SpiegelVergewaltigung",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-03T12:45:39+00:00"
-        },
-        {
-          "title": "Spotify Wrapped: Diese Rockband führt Deutschlands Streaming-Charts an und schlägt Taylor Swift",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQmpRcFRZOGZYbmNFRWlMaEZ2dE13eEw3RU51blR2V1MwcmZaMTZQTUNxempieG1QZjlKN2FPbFNFMjlSamRWZzhQdURSa2xOdmViSnVBTmZKNUFNcXhUT0NVWGZQcFhFOWtQazVZdUl0QVhYQ3lJMmhGWkZSZTdVa2tXLWVweWZVdHFIR0hQamY5QXRfWXZRRFVkd0hnUFpvc29KQ3BwR2Faa0Z0cjlMX2VfbTNtVGQyaVUzVzRkM0lUOXN1eEk0QV96Q01ZOHhrWnRieXhnUzlEYi1MVXFtbzRYN2FmTWE0ZURKYUZiaHB1QQ?oc=5",
-          "description": "Spotify Wrapped: Diese Rockband führt Deutschlands Streaming-Charts an und schlägt Taylor Swift  WELT»Musik ist nur der Vorwand, Spotify geht es um Daten«  SpiegelJahresrückblick: Das haben die Saarlä",
-          "publisher": "WELT",
-          "pub_date": "2026-12-03T07:49:14+00:00"
-        },
-        {
-          "title": "\"König der Löwen\" in Hamburg: Große Gala für Musical – Popstar stürmt Bühne - t-online – Hamburg",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ2VtLXN0MERJRTM0amwwZW9DSmpfVkh5NVFna3VkcFlmaGxNYWZOdXRSOVE5OExscUQ1NHBOSmhQY3lBMklGM3NzYVgyWVhnenZtTGJraEdESDJraTR4aU1HcmQ4dVRmOS02QmZxSGt6UUZHdEtEMVRkdW5SX1UwejlyX1huazlPQ1d4OXhSbUM2eXZWTi1tNmxNd2dkeDJQQ19CMVluQ3FsNVV5cnFIOEVfOWZ2UTh1dU1CT1lJN3UzYVlBSzdqdXNlZVV6QUFkVUkwSA?oc=5",
-          "description": "\"König der Löwen\" in Hamburg: Große Gala für Musical – Popstar stürmt Bühne  t-online – Hamburg„Kindheitstraum“ erfüllt! Mark Forster singt bei „Der König der Löwen“  RTL.de„König der Löwen“ feiert 25",
-          "publisher": "",
-          "pub_date": "2026-12-03T10:46:01+00:00"
+          "pub_date": "2026-12-03T16:52:37+00:00"
         }
       ],
-      "sports": [],
       "health": [
         {
           "title": "Invasive Aspergillose: Neuer Wirkmechanismus am Horizont",
@@ -1037,7 +931,7 @@
         {
           "title": "HIV/AIDS-Beratung und -Tests",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWFBVERGMVljQno5d2pkempxZ0hybE9wMjFuZmZsa3lVcVJ0YzB4OWJJcHhxSmJHczdrRDktWF9UMEp3bWR0S0pRVUVHRGJja1EzMzRPN2d4OF9CV0ZTSC1wRHVDV0pSNGMycGxUZEo4SGw3OXVNUlotS1hnY3lhdG1qMXNYcC1XLWVRakZNR2hPSk1vcUVlUDM4UzE3eGtEZGhUQnhqdDFLSEh3RmFfemtJRlBTcFo1eTZz?oc=5",
-          "description": "HIV/AIDS-Beratung und -Tests  maenner.mediaWelt-Aids-Tag: Tabu trotz guter Therapie-Möglichkeiten  tagesschau.deDas wird heute wichtig 01.12.26  SWRWelt-Aids-Tag in Düsseldorf: Es war ein ganz normale",
+          "description": "HIV/AIDS-Beratung und -Tests  maenner.mediaIn Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert  tagesschau.deWelt-Aids-Tag in Düsseldorf: Es war ein ganz normaler Tag – dann erhielt Fab",
           "publisher": "maenner.media",
           "pub_date": "2026-12-02T19:58:30+00:00"
         },
@@ -1077,11 +971,25 @@
           "pub_date": "2026-12-02T09:01:44+00:00"
         },
         {
+          "title": "Nicht im Winter testen lassen Niedriger Vitamin-D-Spiegel oft nur im Sommer ein Warnsignal",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ2REbV9CYTJZNXRqZ2FIYURDVHFKc21VU0pBNGtOeGd6SDdMYjdKQUExcEZ4eFVUOUFEbVI3R3FCRkZaOXFLUnpQUm0tcktWSWNLRFJwMkNlOFJMYzdQY09nM3ZWb3lGWUc5ZTVNcmVxcEIwcXh4MnFDUHBpWFhYbGZDd0dRTU4zSFBXaldsNnJwLWZoU0sxTDQteXFpc2h0bkdBU05zVHdmcFF5OG5GRnVIWV9MOGtiQVpBeEd5QkZiNW1ub3ZVS2Fhck1rSWVTcm8zbVlUUUxrTTg?oc=5",
+          "description": "Nicht im Winter testen lassen Niedriger Vitamin-D-Spiegel oft nur im Sommer ein Warnsignal  TagesspiegelNiedriger Vitamin-D-Spiegel oft nur im Sommer ein Warnsignal  WELTVitamin D ist im Winter ein Th",
+          "publisher": "Tagesspiegel",
+          "pub_date": "2026-12-04T03:03:12+00:00"
+        },
+        {
           "title": "Welchen Überlebensvorteil übergewichtige Darmkrebs-Patienten wirklich haben",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbmxmZWRaWHlwRU5uLU9paDVaSUExS191THg4dEVDV0JlVHRKTVEwNDlRQnlDNmVvQ1VsbGFOejdtbk8zWGROeFNJWWxHa1RjT1R0aEdZV282VFFQR3BJZkJONDRBbGxUZ2xoeTFMbVdiTWZYYTNfNkFxQzlyRDdzRThjUEg3ejM0NnlhdER1eFdfQVRWMm4yUTJYX0M4TE9p?oc=5",
           "description": "Welchen Überlebensvorteil übergewichtige Darmkrebs-Patienten wirklich haben  AerzteZeitung.de",
           "publisher": "AerzteZeitung.de",
           "pub_date": "2026-12-03T06:48:00+00:00"
+        },
+        {
+          "title": "Studie: Fortschritte bei HIV-Prävention in deutscher queerer Community – aber nicht für alle",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSVUd4eUotOGdxOU1yVkhSWHI3NDVNdlBfaDV6d0RXUzVQR3cyQzFjS3VLLTdSVUNsWnlWRUZ6RG9iYUFtQ3NPR2lsWjRmU2pTTDlSVllSZHVwWjFu?oc=5",
+          "description": "Studie: Fortschritte bei HIV-Prävention in deutscher queerer Community – aber nicht für alle  Queer.deWelt-Aids-Tag - Umfrage: Zwei Drittel der Erwachsenen in Deutschland haben noch nie HIV-Test gemac",
+          "publisher": "Queer.de",
+          "pub_date": "2026-11-27T14:01:00+00:00"
         },
         {
           "title": "Kann man gleichzeitig Grippe und Corona haben?",
@@ -1098,11 +1006,11 @@
           "pub_date": "2026-12-03T15:24:36+00:00"
         },
         {
-          "title": "Studie: Fortschritte bei HIV-Prävention in deutscher queerer Community – aber nicht für alle",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSVUd4eUotOGdxOU1yVkhSWHI3NDVNdlBfaDV6d0RXUzVQR3cyQzFjS3VLLTdSVUNsWnlWRUZ6RG9iYUFtQ3NPR2lsWjRmU2pTTDlSVllSZHVwWjFu?oc=5",
-          "description": "Studie: Fortschritte bei HIV-Prävention in deutscher queerer Community – aber nicht für alle  Queer.deWelt-Aids-Tag - Umfrage: Zwei Drittel der Erwachsenen in Deutschland haben noch nie HIV-Test gemac",
-          "publisher": "Queer.de",
-          "pub_date": "2026-11-27T14:01:00+00:00"
+          "title": "HIV in Europa – fast jede zweite erfasste Neudiagnose kommt spät",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3VzROeXNqVlBtSXlScTFPWlJZM1I4cE9oZExaazl3aHFWSm83UjllQ2xPRHo1TjJSZFlqYVJ1N29FTjBVTEJ6SS1qOVNCSXNhdlFNQkstT1NNNnVoaXUwMjBfMU1DY00zckR1c1BGbW1tdTZ4bXd6ZFc1UlB5UQ?oc=5",
+          "description": "HIV in Europa – fast jede zweite erfasste Neudiagnose kommt spät  GGG.atInfografik: Wie stark kann sich HIV in Europa ausbreiten?  StatistaHIV in Europa: Fast jede zweite Diagnose erfolgt zu spät  WEB",
+          "publisher": "GGG.at",
+          "pub_date": "2026-12-02T09:09:00+00:00"
         },
         {
           "title": "Hypertriglyzeridämie: Plozasiran kann akute Pankreatitis vermeiden",
@@ -1112,25 +1020,11 @@
           "pub_date": "2026-12-03T15:10:11+00:00"
         },
         {
-          "title": "HIV in Europa – fast jede zweite erfasste Neudiagnose kommt spät",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3VzROeXNqVlBtSXlScTFPWlJZM1I4cE9oZExaazl3aHFWSm83UjllQ2xPRHo1TjJSZFlqYVJ1N29FTjBVTEJ6SS1qOVNCSXNhdlFNQkstT1NNNnVoaXUwMjBfMU1DY00zckR1c1BGbW1tdTZ4bXd6ZFc1UlB5UQ?oc=5",
-          "description": "HIV in Europa – fast jede zweite erfasste Neudiagnose kommt spät  GGG.atInfografik: Wie stark kann sich HIV in Europa ausbreiten?  StatistaHIV in Europa: Fast jede zweite Diagnose erfolgt zu spät  WEB",
-          "publisher": "GGG.at",
-          "pub_date": "2026-12-02T09:09:00+00:00"
-        },
-        {
           "title": "Welt-Aids-Tag – Fernziel HIV-Heilung - nd-aktuell.de",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2ZIVHYxRlQyNUFMT2I3cGpjelRKZFlsem9OQmQtRFY5T2x5RzJvd01uZEtnbnU1Sk5hV0tqNGp4WElObF9YeHRyVzBMd3JsUWdfbHIyNjJ1aDZsNVFUdGtsVU1aNkVlSFJiV09mckxYWFhfakdacVZ5SXZ5bGVJVG9TQ2wtTDN4?oc=5",
           "description": "Welt-Aids-Tag – Fernziel HIV-Heilung  nd-aktuell.deWelt-Aids-Tag: Neuartiger Ansatz zur Behandlung von HIV - Antikörper können Virus unterdrücken  ZDFheute\"Der Zugang zur Therapie muss lebenslang gewä",
           "publisher": "",
           "pub_date": "2026-12-01T13:05:08+00:00"
-        },
-        {
-          "title": "Ebola in der Demokratischen Republik Kongo: Tests mit neuem Impfstoff gestartet",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ05qTXA5UEdIaV9xcnRKc1VRWXlwTzRMWDhRb2VDY0xYR1dhY2hhd284NlpudGRndVFWbjRBeEtYZjBRaThxbFVWSUQ5X25mWlNwR1FUajVOYmFZdi1USGFOalk4RlRYdDNFdmJTWGVCaUVrQlI1Z0tVc2pXNThJX3ZGMHkwVjgyMTkxOEx0aXhMT1lRek1uNnVKT3ZtTkUxc2dmbUlzdWZaZUpKSnFyMDhYMzlzbzRPdGtfaU9kRUQ2R2dhZUt1b0VySjB5NVVGZ0gwZ0hFVVFUeTV3WXpWb1huR0xpRnM?oc=5",
-          "description": "Ebola in der Demokratischen Republik Kongo: Tests mit neuem Impfstoff gestartet  SpiegelEbola im Kongo: Tests mit neuem Impfstoff gestartet  SpiegelEbola-Epidemie : Erprobung eines neuen Ebola-Impfsto",
-          "publisher": "Spiegel",
-          "pub_date": "2026-12-01T14:23:00+00:00"
         }
       ]
     },
@@ -1139,6 +1033,12 @@
         "name": "Der Spiegel",
         "type": "articles",
         "items": [
+          {
+            "title": "Tokio Hotel: Leipzigs Oberbürgermeister wirft Bill Kaulitz Machtmissbrauch vor",
+            "link": "https://www.spiegel.de/panorama/leute/tokio-hotel-leipzigs-oberbuergermeister-wirft-bill-kaulitz-machtmissbrauch-vor-a-9cc66887-e851-4dbc-bd5d-2d644e80641c#ref=rss",
+            "description": "Erst die Strafanzeige, jetzt der verbale Nachschlag: Der Leipziger OB ist sauer, weil Bill Kaulitz bei einem Konzert über einen Stadtmitarbeiter gelästert hat. Burkhard Jung hat eine klare Forderung a",
+            "pub_date": "2026-12-04T03:29:00+00:00"
+          },
           {
             "title": "Estland will Ostsee bei russischem Angriff abriegeln",
             "link": "https://www.spiegel.de/ausland/estland-will-ostsee-bei-russischem-angriff-abriegeln-a-f18205c3-4f19-4db0-a3c8-bceec0c3d648#ref=rss",
@@ -1222,12 +1122,6 @@
             "link": "https://www.spiegel.de/panorama/helene-fischer-schlagerstar-verraet-warum-sie-gern-ueber-toxische-beziehungen-singt-a-3bf777ed-c015-46cb-9d24-31c61c79680f#ref=rss",
             "description": "Wie läuft es privat bei Schlagerstar Helene Fischer? In einem Interview hat sie jetzt verraten, warum sie plötzlich über kaputte Liebe singt. Und was sie zu einem neuen Menschen gemacht hat.",
             "pub_date": "2026-12-03T18:36:00+00:00"
-          },
-          {
-            "title": "Kurt Beck: Ex-SPD-Chef wirbt für Lars Klingbeil als Parteichef: »Brauchen Kontinuität«",
-            "link": "https://www.spiegel.de/politik/deutschland/kurt-beck-ex-spd-chef-wirbt-fuer-lars-klingbeil-als-parteichef-brauchen-kontinuitaet-a-0eb19c26-2557-4e2b-bdd0-73770676c9e5#ref=rss",
-            "description": "Die SPD sucht eine neue Führung, aber bislang ist die Zahl der Bewerber überschaubar. Jetzt meldet sich Ex-Parteichef Kurt Beck zu Wort. Er findet: Lars Klingbeil muss an der Parteispitze bleiben.",
-            "pub_date": "2026-12-03T18:34:00+00:00"
           }
         ]
       }
