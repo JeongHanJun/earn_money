@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T05:01:30.335388+00:00",
+  "fetched_at": "2026-12-11T06:01:35.673119+00:00",
   "data": {
     "country_code": "vn",
     "country_name": "베트남",
@@ -7,20 +7,64 @@
     "google_trends": [
       {
         "rank": 1,
-        "keyword": "samsung",
-        "traffic": "500+",
-        "pub_date": "2026-12-11T04:40:00+00:00",
+        "keyword": "solar eclipse",
+        "traffic": "100+",
+        "pub_date": "2026-12-11T05:30:00+00:00",
         "articles": []
       },
       {
         "rank": 2,
+        "keyword": "gsw",
+        "traffic": "100+",
+        "pub_date": "2026-12-11T05:30:00+00:00",
+        "articles": []
+      },
+      {
+        "rank": 3,
+        "keyword": "the last of us",
+        "traffic": "100+",
+        "pub_date": "2026-12-11T05:20:00+00:00",
+        "articles": []
+      },
+      {
+        "rank": 4,
+        "keyword": "pháo",
+        "traffic": "2000+",
+        "pub_date": "2026-12-11T05:00:00+00:00",
+        "articles": [
+          {
+            "title": "Đại sứ Pháp: Việt Nam đã thành nước có tiềm năng xuất khẩu quốc phòng",
+            "url": "https://vnexpress.net/dai-su-phap-viet-nam-da-thanh-nuoc-co-tiem-nang-xuat-khau-quoc-phong-5154890.html",
+            "source": "VnExpress"
+          },
+          {
+            "title": "Chiến sĩ đặc công hóa thân Thánh Gióng: Tự hào khi nhìn từ độ cao 13m",
+            "url": "https://vietnamnet.vn/chien-si-dac-cong-hoa-than-thanh-giong-tu-hao-nhin-tu-do-cao-13m-2584120.html",
+            "source": "Báo VietNamNet"
+          },
+          {
+            "title": "Thử làm chiến sĩ đặc công tại Triển lãm Quốc phòng quốc tế 2026",
+            "url": "https://dantri.com.vn/thoi-su/thu-lam-chien-si-dac-cong-tai-trien-lam-quoc-phong-quoc-te-2026-20261211105430496.htm",
+            "source": "Báo Dân trí"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "keyword": "samsung",
+        "traffic": "1000+",
+        "pub_date": "2026-12-11T04:40:00+00:00",
+        "articles": []
+      },
+      {
+        "rank": 6,
         "keyword": "phó hiệu trưởng",
-        "traffic": "200+",
+        "traffic": "500+",
         "pub_date": "2026-12-11T04:40:00+00:00",
         "articles": [
           {
-            "title": "Số lượng hiệu trưởng, phó hiệu trưởng tại trường tiểu học theo quy định mới",
-            "url": "https://laodong.vn/ban-tin/so-luong-hieu-truong-pho-hieu-truong-tai-truong-tieu-hoc-theo-quy-dinh-moi-1815183.ldo",
+            "title": "Số lượng nhân viên y tế được bố trí tại trường THCS theo Thông tư mới",
+            "url": "https://laodong.vn/ban-tin/so-luong-nhan-vien-y-te-duoc-bo-tri-tai-truong-thcs-theo-thong-tu-moi-1814666.ldo",
             "source": "Laodong.vn"
           },
           {
@@ -29,16 +73,16 @@
             "source": "Laodong.vn"
           },
           {
-            "title": "Công việc của giáo viên có phải chỉ 8 tiếng/ngày ?",
-            "url": "https://thanhnien.vn/cong-viec-cua-giao-vien-co-phai-chi-8-tieng-ngay-185261210205502669.htm",
-            "source": "Thanh Niên"
+            "title": "Bộ Giáo dục và Đào tạo giảm định mức giáo viên ở trường THCS, THPT",
+            "url": "https://congluan.vn/bo-giao-duc-va-dao-tao-giam-dinh-muc-giao-vien-o-truong-thcs-thpt-post370152.html",
+            "source": "Báo Công Luận"
           }
         ]
       },
       {
-        "rank": 3,
+        "rank": 7,
         "keyword": "kim tử long",
-        "traffic": "200+",
+        "traffic": "1000+",
         "pub_date": "2026-12-11T04:30:00+00:00",
         "articles": [
           {
@@ -59,16 +103,16 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 8,
         "keyword": "huawei watch air",
         "traffic": "100+",
         "pub_date": "2026-12-11T04:00:00+00:00",
         "articles": []
       },
       {
-        "rank": 5,
+        "rank": 9,
         "keyword": "lũ quét",
-        "traffic": "1000+",
+        "traffic": "2000+",
         "pub_date": "2026-12-11T03:40:00+00:00",
         "articles": [
           {
@@ -82,61 +126,17 @@
             "source": "thethaovanhoa.vn"
           },
           {
-            "title": "Bản tin thời tiết 5h30 - 08/12/2026: Bắc miền Trung có mưa từ ngày 10/12",
-            "url": "https://vtv.vn/video/ban-tin-thoi-tiet-5h30-08-12-2026-bac-mien-trung-co-mua-tu-ngay-10-12-108703869.htm",
-            "source": "VTV.vn"
+            "title": "Cảnh báo lũ quét, sạt lở đất ở Hà Tĩnh và Quảng Trị",
+            "url": "https://suckhoedoisong.vn/canh-bao-lu-quet-sat-lo-dat-o-ha-tinh-va-quang-tri-16926121109064918.htm",
+            "source": "Báo Sức khỏe & Đời sống"
           }
         ]
-      },
-      {
-        "rank": 6,
-        "keyword": "epic game",
-        "traffic": "100+",
-        "pub_date": "2026-12-11T03:40:00+00:00",
-        "articles": []
-      },
-      {
-        "rank": 7,
-        "keyword": "thủ tướng israel netanyahu",
-        "traffic": "500+",
-        "pub_date": "2026-12-11T03:20:00+00:00",
-        "articles": [
-          {
-            "title": "Tân Thủ tướng Israel điện đàm với ông Trump ngay sau khi nhậm chức",
-            "url": "https://vnexpress.net/tan-thu-tuong-israel-dien-dam-voi-ong-trump-ngay-sau-khi-nham-chuc-5154963.html",
-            "source": "VnExpress"
-          },
-          {
-            "title": "Ông Eisenkot 'lật' ghế thủ tướng, nhưng có thể cản đối thủ Netanyahu quay lại hay không?",
-            "url": "https://thanhnien.vn/ong-eisenkot-lat-ghe-thu-tuong-nhung-co-the-can-doi-thu-netanyahu-quay-lai-hay-khong-185261211103318941.htm",
-            "source": "Thanh Niên"
-          },
-          {
-            "title": "Ông Netanyahu mất ghế Thủ tướng, Iran nói do 'thất bại dưới tay Iran'",
-            "url": "https://tuoitre.vn/ong-netanyahu-mat-ghe-thu-tuong-iran-noi-do-that-bai-duoi-tay-iran-100261211105122806.htm",
-            "source": "Báo Tuổi Trẻ"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "keyword": "2026",
-        "traffic": "200+",
-        "pub_date": "2026-12-11T03:10:00+00:00",
-        "articles": []
-      },
-      {
-        "rank": 9,
-        "keyword": "keanu reeves",
-        "traffic": "200+",
-        "pub_date": "2026-12-11T03:10:00+00:00",
-        "articles": []
       },
       {
         "rank": 10,
-        "keyword": "mark zuckerberg",
+        "keyword": "epic game",
         "traffic": "100+",
-        "pub_date": "2026-12-11T03:10:00+00:00",
+        "pub_date": "2026-12-11T03:40:00+00:00",
         "articles": []
       }
     ],
@@ -148,8 +148,8 @@
         "channel": "Sơn Tùng M-TP Official",
         "thumbnail": "https://i.ytimg.com/vi/KIvToUOc2Tc/mqdefault.jpg",
         "published_at": "2026-12-03T13:00:06Z",
-        "view_count": 9237270,
-        "like_count": 303101
+        "view_count": 9254403,
+        "like_count": 303224
       },
       {
         "rank": 2,
@@ -158,8 +158,8 @@
         "channel": "Xin Chào Thứ Bảy",
         "thumbnail": "https://i.ytimg.com/vi/QhbL5TwhEPI/mqdefault.jpg",
         "published_at": "2026-12-08T10:08:40Z",
-        "view_count": 364895,
-        "like_count": 2277
+        "view_count": 370214,
+        "like_count": 2301
       },
       {
         "rank": 3,
@@ -168,8 +168,8 @@
         "channel": "Liên Quân Mobile eSports-Garena",
         "thumbnail": "https://i.ytimg.com/vi/T5d0iZmLVhU/mqdefault.jpg",
         "published_at": "2026-12-10T18:17:32Z",
-        "view_count": 2150869,
-        "like_count": 5259
+        "view_count": 2155811,
+        "like_count": 5261
       },
       {
         "rank": 4,
@@ -178,7 +178,7 @@
         "channel": "Ca- Nhạc sĩ Ánh Như",
         "thumbnail": "https://i.ytimg.com/vi/FgVyF-OdZVg/mqdefault.jpg",
         "published_at": "2026-12-02T11:30:09Z",
-        "view_count": 1443845,
+        "view_count": 1474000,
         "like_count": 592
       },
       {
@@ -188,8 +188,8 @@
         "channel": "Phê Phim",
         "thumbnail": "https://i.ytimg.com/vi/uI_HcHayUpE/mqdefault.jpg",
         "published_at": "2026-11-27T11:30:21Z",
-        "view_count": 1043810,
-        "like_count": 4274
+        "view_count": 1044606,
+        "like_count": 4276
       },
       {
         "rank": 6,
@@ -198,8 +198,8 @@
         "channel": "Toga TV",
         "thumbnail": "https://i.ytimg.com/vi/_cnhfqfjrl0/mqdefault.jpg",
         "published_at": "2026-12-08T10:30:11Z",
-        "view_count": 840169,
-        "like_count": 3766
+        "view_count": 848414,
+        "like_count": 3805
       },
       {
         "rank": 7,
@@ -208,8 +208,8 @@
         "channel": "Quốc Thiên Official",
         "thumbnail": "https://i.ytimg.com/vi/v3U6zKeRJf8/mqdefault.jpg",
         "published_at": "2026-12-04T13:00:00Z",
-        "view_count": 1011736,
-        "like_count": 3523
+        "view_count": 1025392,
+        "like_count": 3530
       },
       {
         "rank": 8,
@@ -218,8 +218,8 @@
         "channel": "Warner Bros.",
         "thumbnail": "https://i.ytimg.com/vi/7-H5jiGZeTM/mqdefault.jpg",
         "published_at": "2026-12-08T16:59:10Z",
-        "view_count": 22788580,
-        "like_count": 263406
+        "view_count": 23091758,
+        "like_count": 263772
       },
       {
         "rank": 9,
@@ -228,8 +228,8 @@
         "channel": "MrBeast Gaming",
         "thumbnail": "https://i.ytimg.com/vi/YJ6MBae2ODE/mqdefault.jpg",
         "published_at": "2026-12-05T17:00:06Z",
-        "view_count": 56267073,
-        "like_count": 542590
+        "view_count": 56361621,
+        "like_count": 543148
       },
       {
         "rank": 10,
@@ -238,8 +238,8 @@
         "channel": "PHỐ NHẠC VIỆT",
         "thumbnail": "https://i.ytimg.com/vi/IhB4fnGXyvQ/mqdefault.jpg",
         "published_at": "2026-11-30T11:30:02Z",
-        "view_count": 1496316,
-        "like_count": 1399
+        "view_count": 1509919,
+        "like_count": 1407
       },
       {
         "rank": 11,
@@ -248,8 +248,8 @@
         "channel": "MixiGaming",
         "thumbnail": "https://i.ytimg.com/vi/92P891H8ikc/mqdefault.jpg",
         "published_at": "2026-12-09T13:00:33Z",
-        "view_count": 445758,
-        "like_count": 3312
+        "view_count": 450762,
+        "like_count": 3358
       },
       {
         "rank": 12,
@@ -258,8 +258,8 @@
         "channel": "SS Remix",
         "thumbnail": "https://i.ytimg.com/vi/3FInwxrVlhM/mqdefault.jpg",
         "published_at": "2026-11-28T04:00:21Z",
-        "view_count": 898927,
-        "like_count": 706
+        "view_count": 910941,
+        "like_count": 714
       },
       {
         "rank": 13,
@@ -268,8 +268,8 @@
         "channel": "Bi Huỳnh Gaming",
         "thumbnail": "https://i.ytimg.com/vi/ZLLxU1PTtn4/mqdefault.jpg",
         "published_at": "2026-12-04T11:18:34Z",
-        "view_count": 1544913,
-        "like_count": 13700
+        "view_count": 1548785,
+        "like_count": 13707
       },
       {
         "rank": 14,
@@ -278,8 +278,8 @@
         "channel": "Hạ Vy AI Bolero",
         "thumbnail": "https://i.ytimg.com/vi/UbJ68JDMiMs/mqdefault.jpg",
         "published_at": "2026-11-19T12:00:16Z",
-        "view_count": 1013814,
-        "like_count": 659
+        "view_count": 1021431,
+        "like_count": 662
       },
       {
         "rank": 15,
@@ -288,8 +288,8 @@
         "channel": "Lai Bâng",
         "thumbnail": "https://i.ytimg.com/vi/T_Ri0phgvTI/mqdefault.jpg",
         "published_at": "2026-12-10T17:55:55Z",
-        "view_count": 292130,
-        "like_count": 3064
+        "view_count": 293320,
+        "like_count": 3073
       },
       {
         "rank": 16,
@@ -298,8 +298,8 @@
         "channel": "Vie Channel - MUSIC",
         "thumbnail": "https://i.ytimg.com/vi/FyHzDUe4SK4/mqdefault.jpg",
         "published_at": "2026-12-06T07:00:08Z",
-        "view_count": 516221,
-        "like_count": 3499
+        "view_count": 521374,
+        "like_count": 3513
       },
       {
         "rank": 17,
@@ -308,8 +308,8 @@
         "channel": "BLV Thanh Tùng",
         "thumbnail": "https://i.ytimg.com/vi/ii1u-87I6Wk/mqdefault.jpg",
         "published_at": "2026-12-10T18:22:30Z",
-        "view_count": 317994,
-        "like_count": 1497
+        "view_count": 320126,
+        "like_count": 1504
       },
       {
         "rank": 18,
@@ -318,8 +318,8 @@
         "channel": "Orinn Mix",
         "thumbnail": "https://i.ytimg.com/vi/L9Z1-yEQIGY/mqdefault.jpg",
         "published_at": "2026-11-23T11:12:53Z",
-        "view_count": 803373,
-        "like_count": 349
+        "view_count": 816588,
+        "like_count": 356
       },
       {
         "rank": 19,
@@ -328,18 +328,18 @@
         "channel": "Garena Liên Quân Mobile",
         "thumbnail": "https://i.ytimg.com/vi/ermkCRks9zw/mqdefault.jpg",
         "published_at": "2026-12-10T18:16:52Z",
-        "view_count": 768777,
-        "like_count": 2272
+        "view_count": 771133,
+        "like_count": 2275
       },
       {
         "rank": 20,
-        "video_id": "Q8us3Dg2HAo",
-        "title": "Bến Hẹn Chiều mưa_ Anh Ơi Phố Thị Phồ Hoa Anh Nhớ Gì Quê Mình Không Anh| Cherry Music",
-        "channel": "Cherry Music",
-        "thumbnail": "https://i.ytimg.com/vi/Q8us3Dg2HAo/mqdefault.jpg",
-        "published_at": "2026-11-18T11:23:16Z",
-        "view_count": 1645947,
-        "like_count": 578
+        "video_id": "ChDu3TJ3Fxw",
+        "title": "Đến Khi Nào - Hà Nhi ft. Khắc Việt (Official Live Performance)",
+        "channel": "Hà Nhi Official",
+        "thumbnail": "https://i.ytimg.com/vi/ChDu3TJ3Fxw/mqdefault.jpg",
+        "published_at": "2026-12-04T12:30:41Z",
+        "view_count": 495838,
+        "like_count": 978
       },
       {
         "rank": 21,
@@ -348,28 +348,28 @@
         "channel": "ADC Gaming",
         "thumbnail": "https://i.ytimg.com/vi/hza88CMIMUs/mqdefault.jpg",
         "published_at": "2026-12-10T17:29:07Z",
-        "view_count": 244490,
-        "like_count": 1588
+        "view_count": 245713,
+        "like_count": 1600
       },
       {
         "rank": 22,
-        "video_id": "ChDu3TJ3Fxw",
-        "title": "Đến Khi Nào - Hà Nhi ft. Khắc Việt (Official Live Performance)",
-        "channel": "Hà Nhi Official",
-        "thumbnail": "https://i.ytimg.com/vi/ChDu3TJ3Fxw/mqdefault.jpg",
-        "published_at": "2026-12-04T12:30:41Z",
-        "view_count": 488474,
-        "like_count": 976
+        "video_id": "Q8us3Dg2HAo",
+        "title": "Bến Hẹn Chiều mưa_ Anh Ơi Phố Thị Phồ Hoa Anh Nhớ Gì Quê Mình Không Anh| Cherry Music",
+        "channel": "Cherry Music",
+        "thumbnail": "https://i.ytimg.com/vi/Q8us3Dg2HAo/mqdefault.jpg",
+        "published_at": "2026-11-18T11:23:16Z",
+        "view_count": 1649206,
+        "like_count": 579
       },
       {
         "rank": 23,
-        "video_id": "e07HktRsbKk",
-        "title": "skibidi toilet 83 (part 3)",
-        "channel": "skibidi",
-        "thumbnail": "https://i.ytimg.com/vi/e07HktRsbKk/mqdefault.jpg",
-        "published_at": "2026-12-04T15:00:09Z",
-        "view_count": 9668634,
-        "like_count": 270609
+        "video_id": "JDxFeGoijEg",
+        "title": "SLENDERMAN 3 GIỜ SÁNG CHECK CAMERA NGÔI LÀNG BỊ BỎ RƠI Ở THÁI LAN TÌM CAN'T STOP GROWING AT NIGHT",
+        "channel": "SlenderMan™",
+        "thumbnail": "https://i.ytimg.com/vi/JDxFeGoijEg/mqdefault.jpg",
+        "published_at": "2026-12-03T11:00:33Z",
+        "view_count": 1354715,
+        "like_count": 3040
       },
       {
         "rank": 24,
@@ -378,42 +378,35 @@
         "channel": "QuanFM",
         "thumbnail": "https://i.ytimg.com/vi/XgHPl2tq-h8/mqdefault.jpg",
         "published_at": "2026-12-01T12:19:54Z",
-        "view_count": 239041,
+        "view_count": 244171,
         "like_count": 183
       },
       {
         "rank": 25,
-        "video_id": "JDxFeGoijEg",
-        "title": "SLENDERMAN 3 GIỜ SÁNG CHECK CAMERA NGÔI LÀNG BỊ BỎ RƠI Ở THÁI LAN TÌM CAN'T STOP GROWING AT NIGHT",
-        "channel": "SlenderMan™",
-        "thumbnail": "https://i.ytimg.com/vi/JDxFeGoijEg/mqdefault.jpg",
-        "published_at": "2026-12-03T11:00:33Z",
-        "view_count": 1351274,
-        "like_count": 3026
+        "video_id": "e07HktRsbKk",
+        "title": "skibidi toilet 83 (part 3)",
+        "channel": "skibidi",
+        "thumbnail": "https://i.ytimg.com/vi/e07HktRsbKk/mqdefault.jpg",
+        "published_at": "2026-12-04T15:00:09Z",
+        "view_count": 9686818,
+        "like_count": 270712
       }
     ],
     "google_news": {
       "top": [
         {
-          "title": "Lý do hai nghi phạm đánh chết đầu bếp gốc Hoa đối mặt mức án khác biệt",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHl3emliV3RUQXo1dDhoOUFtWmFIVUVCeDhreFBMQTZ4UkZ3TGFVR1FLOHN3dmhuNFkxZFF3Rl9zdFNCZnpQWjFmMEdubXB6Z2RyNUlsWEFxVU5xSkpiWUlWWHF5empHMU5fa3ZjaGFjM3FnSVNKbHZ2UnYxMzlzaldfMkhWdlczTmI3UmE1MDk1VHIxVkdOUDM2T0xhZkZ0RXZoQXlYUGs?oc=5",
-          "description": "Lý do hai nghi phạm đánh chết đầu bếp gốc Hoa đối mặt mức án khác biệt  VnExpressÔng Trump muốn thiếu niên 13 tuổi đánh chết đầu bếp gốc Hoa phải ngồi tù chung thân  VnExpressCái chết của đầu bếp 42 t",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-11T04:25:13+00:00"
+          "title": "'Người hùng' cứu người trước mũi tàu hỏa ở Đà Nẵng làm việc nghĩa",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN1dLS3o3Nl8zWUZFUTZ0MVVWZFpzNFVUaWkwQktpMUJac1lVWG9jUlJCeWFEb011Y1hvOFJyQUg1cm5PMTlKeGxab3FVZmQ3Ukk0a1BfS1ZYLWgwRXZRbldPTEowWHpkUmNqbnVkUmF6bGJDZFh5RWtBSDlCQ1E1SU0taVItWEJvNU00dExnYlMyc0JtdWU0cFpXZGZHUThkbUZYbUNtTXhPazhrUDRFNWFQc3NJdkpSTmc?oc=5",
+          "description": "'Người hùng' cứu người trước mũi tàu hỏa ở Đà Nẵng làm việc nghĩa  Thanh NiênHuân chương Dũng cảm cho ông Thân Nhơn và lòng tốt được tiếp nối bằng lòng tốt  Laodong.vnNgười được cứu sống trước mũi tàu",
+          "publisher": "Thanh Niên",
+          "pub_date": "2026-12-11T03:44:00+00:00"
         },
         {
           "title": "Ông Trump mời tân Thủ tướng Israel thăm Mỹ, nói về thỏa thuận với Trung Quốc",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQjlBTExTTTllMkZZV3lheElEcVN3cG16eEpTLVU1UjZwOUN2WnlxMnh4OTJadEJrS3dtLXhBS2sxRGVzZU4zVUZ6cXNtZUt3MTRKamtJRzV0bWNXd0ctYk9KYVBWMHNhd2RIRmJnTnRFZy02UnBZVE5YdXVsR1BmQzNqQQ?oc=5",
-          "description": "Ông Trump mời tân Thủ tướng Israel thăm Mỹ, nói về thỏa thuận với Trung Quốc  Báo VietNamNetBa quân bài ông Eisenkot tung ra để lật đổ ông Netanyahu  VnExpressTân Thủ tướng Israel chủ trì cuộc họp nội",
+          "description": "Ông Trump mời tân Thủ tướng Israel thăm Mỹ, nói về thỏa thuận với Trung Quốc  Báo VietNamNetKhoảnh khắc hỗn loạn khi ông Netanyahu quyết không rời bục phát biểu  VnExpressNhững di sản của kỷ nguyên Ne",
           "publisher": "Báo VietNamNet",
           "pub_date": "2026-12-11T01:56:00+00:00"
-        },
-        {
-          "title": "Miền Bắc đón không khí lạnh liên tiếp",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jRWxmS3JSM1BPajVyQzMwZnhRWjU3ajZ1TnZFb0tDQ0FYdmxDOHpqb0ZoeVBOY3RKc3dLM0YwQkhpWk4yZ0h3VkxmQ2U0RG9DMHZianZGVmxHMzBubnBrcnByZmE1cWFnOUhBWFlULVlzTmJKS3piMjhQMm9Hbk0?oc=5",
-          "description": "Miền Bắc đón không khí lạnh liên tiếp  Báo Tiền PhongKhông khí lạnh lan rộng, miền Bắc có nơi dưới 13 độ C  Báo Dân tríKhông khí lạnh tràn về, miền Bắc giảm 11 độ C  VnExpressKhông khí lạnh khiến nền ",
-          "publisher": "Báo Tiền Phong",
-          "pub_date": "2026-12-10T23:17:30+00:00"
         },
         {
           "title": "Tình trạng người phụ nữ ngã gập chân trên sân pickleball Hải Phòng",
@@ -423,32 +416,39 @@
           "pub_date": "2026-12-11T03:20:23+00:00"
         },
         {
-          "title": "Tổng thống Nga Putin tiết lộ hành động mạo hiểm nhất từng làm",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOVM5WXNaRU5wYlFHVWtKemthbWtYc0pnN19XbDNSbEFzNjBkRV8wWE5VdXFpU2cyRl8zNGZ0eEJpRU9XYzJJX3BWZllCcnhIQVl0dWRKUTN5dDNDSEY0ZjNkYUNvV3gxVExZWnJzU3JwTkJmSXVhRldhUFkwdDZna0RJU0VqVUlDYVJ0Tnl1RTcweVctdllGemlQU2I?oc=5",
-          "description": "Tổng thống Nga Putin tiết lộ hành động mạo hiểm nhất từng làm  Báo VietNamNetTổng thống Putin tổng kết năm 2026: Ý tưởng dời đô đến Omsk; mời Tổng thống Zelensky tới Matxcơva  Báo Tuổi TrẻThông điệp c",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-10T13:25:00+00:00"
-        },
-        {
-          "title": "Houthi leo thang tấn công, Thái tử Ả-rập Xê-út sẽ vắng mặt ở Thượng đỉnh G20",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ3FYa3RrTE0xY0lIQ2tYNDlUN2RWWWh3elJrcEVNeTJnLVhmQkpHNVg0dng3cmU5cTlJbjJpU3FRY25GdGpYV2x2cE9XbjluMldUY0k1c0M1T3IzcnI1SktVX09sd1U5WlRZUHczdWVMelY2ZEpXLWxXSFhBT3NyenduUnRIM1BVcm0yTmVRdmY0cWFrRzlyUjQxZmZvem9MUmg1NDNnWWFpUmw4NHhOYVNJX2pBNGtRYVAxZXltUkNxOVFKWDVmRW4wc00?oc=5",
-          "description": "Houthi leo thang tấn công, Thái tử Ả-rập Xê-út sẽ vắng mặt ở Thượng đỉnh G20  Tin tức 24hXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
-          "publisher": "Tin tức 24h",
-          "pub_date": "2026-12-11T02:30:00+00:00"
-        },
-        {
-          "title": "Khóm tre Việt Nam rực sáng trên trời Hà Nội mừng Triển lãm Quốc phòng",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemk3S3lmUEtEWW84bTM5dWVMRm1rTVpub3ZEMmFKYU0tMkphODRJajNhVFFmNHlnTnBURDA3b2htTDg1X2ZRdnZydGFUQ0dNakRTemtObnNGOXFhUGhPMDlWeFdDQzA3OTk2WFNQWmthN0Q1eXlGUE0zVENtY3d5R1RLVHVVbjAwYkRlMS1Cb29zTndaMmJZWmRNR29PR3NVQ3hjeXMxdGVEaktSeE5QSWg4SV91VE1GbHFUMTlB?oc=5",
-          "description": "Khóm tre Việt Nam rực sáng trên trời Hà Nội mừng Triển lãm Quốc phòng  Báo Dân tríĐại sứ Pháp: Việt Nam đã thành nước có tiềm năng xuất khẩu quốc phòng  VnExpressTrung tá đặc công hóa thân Thánh Gióng",
-          "publisher": "Báo Dân trí",
-          "pub_date": "2026-12-10T15:18:12+00:00"
-        },
-        {
-          "title": "Cứu cụ ông thoát chết cách mũi tàu 1m, nữ nhân viên gác chắn rưng rưng kể phút 'chạy bạt mạng'",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUd3NXhFZWVTeUtTWDZ4cmlhbC0tR25DZ1RlOThDNDlzWkpodl80bnRRVzNsWTJHc1pEdE9JOHB3c0lBamVYdy01T0t4Y1JFX3lCWDZ5ZUUtMU1pUThURTcwZ0xJSy0teGdUUjJzNkZmU3RzRGlTUmRFXzZJWmxBWC01c2U4UnhaMWlPdWlXcDBXcTZMeFFEYjZzUTlRb2ozd3pWM0gxNVpjQzVrSEN0MXNvZ1N5SC1pNTlpVmFOR2hHaWxfdGxB?oc=5",
-          "description": "Cứu cụ ông thoát chết cách mũi tàu 1m, nữ nhân viên gác chắn rưng rưng kể phút 'chạy bạt mạng'  Báo Tiền PhongKhen thưởng 2 nữ nhân viên gác chắn cứu ông lão trước mũi tàu  Báo Dân tríHai nữ nhân viên",
+          "title": "Miền Bắc đón không khí lạnh liên tiếp",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jRWxmS3JSM1BPajVyQzMwZnhRWjU3ajZ1TnZFb0tDQ0FYdmxDOHpqb0ZoeVBOY3RKc3dLM0YwQkhpWk4yZ0h3VkxmQ2U0RG9DMHZianZGVmxHMzBubnBrcnByZmE1cWFnOUhBWFlULVlzTmJKS3piMjhQMm9Hbk0?oc=5",
+          "description": "Miền Bắc đón không khí lạnh liên tiếp  Báo Tiền PhongKhông khí lạnh lan rộng, miền Bắc có nơi dưới 13 độ C  Báo Dân tríKhông khí lạnh tràn về, miền Bắc giảm 11 độ C  VnExpressKhông khí lạnh khiến nền ",
           "publisher": "Báo Tiền Phong",
-          "pub_date": "2026-12-10T02:50:43+00:00"
+          "pub_date": "2026-12-10T23:17:30+00:00"
+        },
+        {
+          "title": "Chiến sự Ukraine 11/12: Nga bao vây thành trì kiên cố Orekhov?",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMTVyZjkyM2ltRThibXl2T2Z3QXZncUZRQU9BSzlIM256Sk9JMmRpZnBmX0VTTjRXM2lKc0xyQ2g4dk5IUTRHcTFPQVRvN3dzOEpKMXY5Z3NKbUM2NkFSVF9ZaGpBZThQYU1xQjVmYmVhUEh5RkhxdnNMYU1ueV91QTVrMXpMSXBDeFowNWw4ZjFWZDVxeGdJUzBEWXl6dlZfMU1FSmttcHg3RklxOGlGRmdn?oc=5",
+          "description": "Chiến sự Ukraine 11/12: Nga bao vây thành trì kiên cố Orekhov?  Báo Dân tríMột đồng minh châu Âu của Kiev tuyên bố đã cạn kiệt khả năng giúp Ukraine, muốn quay lại làm bạn với Nga  Tin tức 24hTổng thố",
+          "publisher": "Báo Dân trí",
+          "pub_date": "2026-12-11T04:41:10+00:00"
+        },
+        {
+          "title": "Tổng thống Trump nói về mức án áp cho thiếu niên 12 tuổi đánh chết đầu bếp gốc Hoa",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONF9tUlE5V0U5X3FjakNlUlRKemJ0YlVkTllyM29GXzllazJZWGF2bnZyanlaeUthWnFTdzFxekdsN0phSDdFWVk4amdDcDJUcFpaYUw2M0pMd1dldXpOWmhFR3lCcEVrVVlRMGp4NW1pWEFVY3ZiZ0JqUm91ZUtRLTA4emxOb09hcWZWZ0xZZ1JKbkVxa1BYUzlQNm9JaU5VQlIzNmhHcXQyZ1R0b3ZZMk44QnJZOGxUMTBqamNvN3Rndw?oc=5",
+          "description": "Tổng thống Trump nói về mức án áp cho thiếu niên 12 tuổi đánh chết đầu bếp gốc Hoa  Báo Tuổi TrẻÔng Trump muốn thiếu niên 13 tuổi đánh chết đầu bếp gốc Hoa phải ngồi tù chung thân  VnExpressVụ đầu bếp",
+          "publisher": "Báo Tuổi Trẻ",
+          "pub_date": "2026-12-11T04:19:00+00:00"
+        },
+        {
+          "title": "Kiều bào xem tên lửa, xe tăng 'Make in Việt Nam' tại triển lãm quốc phòng",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUE1NOTJ2SERaM1hfanFsNGl3Nkp3OGxkbnhzYlo1b2dsWWozSmRiSU1ISUstcFh4cG1rX0xmMllwMlVEaGFxa3JkTXJyUC1LejE5ZF9McXZKOGkwcWNlMGI1UlhQV2tXM2tvb3c0SDZRSGdPRVVhZWlhWGNQX3RCOVh5aWItUGQzRTZ4NEJNQVA3Wk42aGtEblJwYXBnSVE1dTh3LThVcmMzU1VYRUM4Vl93?oc=5",
+          "description": "Kiều bào xem tên lửa, xe tăng 'Make in Việt Nam' tại triển lãm quốc phòng  Báo Tuổi TrẻĐại sứ Pháp: Việt Nam đã thành nước có tiềm năng xuất khẩu quốc phòng  VnExpressChiến sĩ đặc công hóa thân Thánh ",
+          "publisher": "Báo Tuổi Trẻ",
+          "pub_date": "2026-12-11T03:31:00+00:00"
+        },
+        {
+          "title": "Nỗi lo của người bệnh khi bác sĩ 'gánh' KPI",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQzNiOEFmaTZYckU1aDRUakZRcTlyVUNELUFZd0c0SlpKbFZlZlJPa2JYOW5CbU1qbXJUTGs4MnB2VEpwYlB0MmZpOXJZMlVQMlhjemxYVVBVcFlvVElzVW9FRl9wcVR4NWxnUG1aZ2R1NzZmUFljU3hERHRHTnZFSE9R?oc=5",
+          "description": "Nỗi lo của người bệnh khi bác sĩ 'gánh' KPI  VnExpressGiám đốc Sở Y tế TP.HCM nói về việc triển khai KPI trong bệnh viện  Báo Tuổi TrẻSở Y tế TPHCM lên tiếng trước thông tin 'bác sĩ phải chụp ảnh minh",
+          "publisher": "VnExpress",
+          "pub_date": "2026-12-10T23:00:00+00:00"
         },
         {
           "title": "Quảng Ninh có luật sư công đầu tiên",
@@ -458,18 +458,32 @@
           "pub_date": "2026-12-11T02:24:24+00:00"
         },
         {
-          "title": "KPI cho bác sĩ: Không thể vừa cấp cứu vừa chụp ảnh minh chứng",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcWs0Y1YxeHNsbXNpUXZSU2ZVaWJEOW9wVFhvX3FoRzVIOEttalQ4ZUZ2SEJjSHp2Uy1pLXpXZU56OXpxWnNybHlTS3hfQWFGWDRONDVLUlo2eU9ZTzB5VEdqOGRfQjUyb1JYNE1uVFU3Y3FjZHdTVThwSWY2ejlEWFlaaGwzMnBXWFd3OHNoNlFvTXkyX0VXSUxCczc5dzdpM3BiZEEzbw?oc=5",
-          "description": "KPI cho bác sĩ: Không thể vừa cấp cứu vừa chụp ảnh minh chứng  Thanh NiênBác sĩ phải chụp ảnh làm KPI khi cấp cứu: Sở Y tế TP.HCM nói gì?  ZnewsBác sĩ chụp ảnh chứng minh đã cấp cứu bệnh nhân: Sở Y tế",
-          "publisher": "Thanh Niên",
-          "pub_date": "2026-12-11T02:13:00+00:00"
+          "title": "Dự báo thời tiết ở TPHCM và Nam Bộ ngày 11.12",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa3NHWGNXUHBBakZfZ21oR19hb0U5WUQ3UkQ2NVlwZXdYWmxKa0dQVVNkS291YXVZaGViSW1INXRLWTRNbjRiMUZNYWVuZDlOZGF3b1gzZUhFX3FEbDUtUlVlOEZZdVhENjJqWWdyY3BReDVSNHBCTWxaaE9CUUd2U3ltZUNWRGZRdkYtTUtsOVdkT05K?oc=5",
+          "description": "Dự báo thời tiết ở TPHCM và Nam Bộ ngày 11.12  Laodong.vnThời tiết Nam Bộ hiếm thấy trong 20 năm qua, chỉ có một ngày dưới 20 độ C trong tháng 11 và 12  Báo Tuổi TrẻNam Bộ cuối tuần nắng nóng, có nơi ",
+          "publisher": "Laodong.vn",
+          "pub_date": "2026-12-10T15:26:56+00:00"
         },
         {
-          "title": "Hạ viện Mỹ thông qua dự luật ngân sách, chính phủ chưa thoát nguy cơ đóng cửa",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzVjTWNnYlR0RGllNjRnVmxxMWZoWjdJMmc2REhIYnQ4bUxyRENsSlFQNElkSVo4angzUmwydVBEYnRWQVNvQjFXb1VsZ25CMVBPRFZGVmREei1xVzJRUDhpajlHR0o0cWVVM19Ld2twZUVzWTRiZVFxUUk1MXdwQ2F3Z0o3WlEtUXp0WGZOamFUUVhlblFlNEozWEVrOHk1OHZkNmdlR0c1VUdZdEFZQ2lmMGVILXVORmc?oc=5",
-          "description": "Hạ viện Mỹ thông qua dự luật ngân sách, chính phủ chưa thoát nguy cơ đóng cửa  Báo Tuổi TrẻHạ viện Mỹ thông qua nghị quyết yêu cầu Tổng thống Trump rút quân khỏi Iran  Báo Tiền PhongUkraine hứng đòn g",
-          "publisher": "Báo Tuổi Trẻ",
-          "pub_date": "2026-12-10T01:09:00+00:00"
+          "title": "Hai cơn bão xoáy ngược chiều áp sát xích đạo tạo hiện tượng hiếm gặp",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRXVaclZQTjFZTlJKUm1icGgwQ3MxYnhOMFgyYkFuOXM3LVd6TU5zSU8xdHRPYlhWNkwtbUxDcW16YUswS0htNVFEQjkxdU9wU1hxMTY2Sk8tT2VLYXhWbmota0k4Zy14SjhQa1ZfVGc4ci1EMUd2SnZObDRvUjQyVS1nSHZTVkVpYklTNU5jbXp5S2Z4SUo5RllqcV9heWJ2S1RrcGFGV2RuTWVfdU14aUhvTXpRN3E2b3VxVE45T1lfazQ?oc=5",
+          "description": "Hai cơn bão xoáy ngược chiều áp sát xích đạo tạo hiện tượng hiếm gặp  Tin tức 24hMaldives ứng phó cơn bão đầu tiên sau gần 150 năm  VTV.vnBão Kaani mạnh lên, đe dọa Maldives sau khi gây thiệt hại tại ",
+          "publisher": "Tin tức 24h",
+          "pub_date": "2026-12-11T05:00:00+00:00"
+        },
+        {
+          "title": "Hạ viện Mỹ thông qua nghị quyết yêu cầu Tổng thống Trump rút quân khỏi Iran",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLUtVQldtOVZFSXptd3dEQTVxdnlhTzlSQkt4YmVNVmhZa3JYMl9fR29wX0pXczJzc3JfMFQxVGlQVndvNnhfMjJ3ZDBzdWgxS250c1FWR1g1YTlPcE5vcXpJczRJSFVfMWtYaHJwemVFY1d1RVFkT19SSlNsc0RDM1lBUkJCWDE0U1ZUeTNDYzYxeHJ0b3dqMy1EeG1mN1IwTUpqdlByekRLM1Z0TVhHYktR?oc=5",
+          "description": "Hạ viện Mỹ thông qua nghị quyết yêu cầu Tổng thống Trump rút quân khỏi Iran  Báo Tiền PhongHạ viện Mỹ thông qua nghị quyết yêu cầu chấm dứt cuộc chiến với Iran  Báo Tuổi TrẻHạ viện Mỹ yêu cầu Tổng thố",
+          "publisher": "Báo Tiền Phong",
+          "pub_date": "2026-12-11T00:31:20+00:00"
+        },
+        {
+          "title": "Hạ viện Mỹ thông qua dự luật ngân sách, Thượng viện vẫn bế tắc",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaURjNU5lNTd2QnZKMVhRSWtJY2p4UG13Nno5R3Q5U19JLXB0RkNOQ3FRS2pxbmRmRzFTRGJ5dnFaejhUYnlmanFSaUNiNFlvbDdBaVVvNEdhb1cyQWdyS0t6ZFBJaGdpdm1kX2NyalhoS2diWk1ZN2JTaVlpX3JldzE0Z3haV3BNN2NaUGw0a082ZllpaHlFUnZNTmc2Y3FBWDN2Qlpjajdva0xfZFo1bXJB?oc=5",
+          "description": "Hạ viện Mỹ thông qua dự luật ngân sách, Thượng viện vẫn bế tắc  Thanh NiênThượng viện bác dự luật ngân sách, chính phủ Mỹ có nguy cơ đóng cửa  Báo VietNamNetUkraine hứng đòn giáng mới: Viện trợ Mỹ lun",
+          "publisher": "Thanh Niên",
+          "pub_date": "2026-12-10T00:34:00+00:00"
         },
         {
           "title": "Nga gây bất ngờ cho Ukraine bằng vũ khí mới uy lực khủng khiếp - Phòng không Ukraine bó tay, cực khó đánh chặn",
@@ -479,142 +493,22 @@
           "pub_date": "2026-12-11T03:08:00+00:00"
         },
         {
-          "title": "Giám đốc FBI bí mật thăm Nga",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80ZU5KR29YcnMteENyQk5HMXBleFNQNHhtX3ZubHN6d01mRWVhbFg2ZDFPNkI4WHpPdlNmbUhVREhtUXF3RmZFVE40WUpEN2dLUVQ3OTl6amRTYjdOYnRsal9jZHZxUzlFYmw0VHBjNTg?oc=5",
-          "description": "Giám đốc FBI bí mật thăm Nga  Báo VietNamNetLãnh đạo CIA, FBI liên tiếp đến Matxcơva, Mỹ gửi thông điệp gì tới Nga?  Báo Tuổi TrẻMỹ tiết lộ mục đích chuyến thăm hiếm hoi tới Mátxcơva của Giám đốc FBI ",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-10T01:43:00+00:00"
-        },
-        {
-          "title": "Hệ thống giúp hạn chế nguy cơ tiêm kích bắn nhầm đồng đội",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaUdqWEV3dk5wUzVOdnNxXzdpdDFoQzRpUWZTd04zV0FEcTQtV1pJRU1uZDY2RXVOV2sxdHl1U2tYZXIwTUxLakhURk5TajRvSXhPcUJQNXdsQVduQUlOLV9uMHMzMGdtUmJGUWw2b0Ryd3VwOWZHc3RNQWpNLWVVMWs4Mk02cm80ZzJrYnJaOE5kTklWNjlv?oc=5",
-          "description": "Hệ thống giúp hạn chế nguy cơ tiêm kích bắn nhầm đồng đội  VnExpressThế giới ngày 7.12: Mỹ công bố nguyên nhân tiêm kích F-16 rơi gần eo biển Hormuz  Laodong.vnTin tức thế giới 7-12: Quân đội Ukraine ",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-10T18:00:00+00:00"
-        },
-        {
-          "title": "Bộ luật Hình sự bãi bỏ tội tổ chức tảo hôn, bổ sung 11 tội danh mới",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPajZWU0xDUVRuMUNpZlYyNlhTSjV2dlVIZVc3NmpvZUpfZWVvZFFqSVcyYTFTM0Z2R0pSWnBYZzJYUFI5OVJMWGdvM2lTTnhjNExkTXl4bkhob3UtMml1UExIbzBNSXZOMGtrNTEyWFQxU0tPc3FxU05fXzVaUjBpa0pUem10TmQ5YXc?oc=5",
-          "description": "Bộ luật Hình sự bãi bỏ tội tổ chức tảo hôn, bổ sung 11 tội danh mới  Báo VietNamNetTội phạm hình sự có thể được hưởng \"cơ chế khoan hồng đặc biệt\"  Báo Dân tríBỏ tử hình với 6 tội danh, sửa quy định v",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-11T03:25:00+00:00"
+          "title": "Cục Thuế trả lời trực tiếp kiều bào về việc bị mạo danh, nợ thuế và hoãn xuất cảnh",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON015OFRzYmNwZEF0aGNpTlVtWTBRMHBfbklQMWwwb2NuWWpZZjRPaTRVMTBwbHdJaEJnT3BQVWRkMkRHR29NOVlPd01vRFNobWUyY0pKVkxVekhNSnB1Vkp3YWRwUjVKS0Y2bWxGZ0h3V0RBRF9oMHBjeGJfSUl0aHJJYlNvdkhwSTduSmktenBLZkEyTllxdF9ya2p0U21FdE1ray1ZcEpnalBKQ3U2azNDWnQzOXNGdnpjdUluRHQ?oc=5",
+          "description": "Cục Thuế trả lời trực tiếp kiều bào về việc bị mạo danh, nợ thuế và hoãn xuất cảnh  Báo Tuổi TrẻBỗng dưng nợ thuế: Lo sốt vó về quê ăn Tết rồi... mắc kẹt  Báo Tiền PhongViệt Nam sẽ tháo gỡ vướng mắc v",
+          "publisher": "Báo Tuổi Trẻ",
+          "pub_date": "2026-12-10T16:43:00+00:00"
         }
       ],
       "nation": [],
-      "world": [
-        {
-          "title": "Ông Trump mời tân Thủ tướng Israel thăm Mỹ, nói về thỏa thuận với Trung Quốc",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQjlBTExTTTllMkZZV3lheElEcVN3cG16eEpTLVU1UjZwOUN2WnlxMnh4OTJadEJrS3dtLXhBS2sxRGVzZU4zVUZ6cXNtZUt3MTRKamtJRzV0bWNXd0ctYk9KYVBWMHNhd2RIRmJnTnRFZy02UnBZVE5YdXVsR1BmQzNqQQ?oc=5",
-          "description": "Ông Trump mời tân Thủ tướng Israel thăm Mỹ, nói về thỏa thuận với Trung Quốc  Báo VietNamNetBa quân bài ông Eisenkot tung ra để lật đổ ông Netanyahu  VnExpressTân Thủ tướng Israel chủ trì cuộc họp nội",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-11T01:56:00+00:00"
-        },
-        {
-          "title": "Tổng thống Putin phát tín hiệu về khả năng ký kết các thỏa thuận bảo đảm an ninh - Báo Tin tức và Dân tộc",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3hhUDZWYVBUWUE5a2lHdkxsMFJycFRJTk84ZHhCZGt5QUNrdnhLVXZ5ZW5vZW92Wjh4MXpkcXFZWmltRkMyMEVmMnFjdkM1elotS3RFNHJiTFBWZEtXdDhkUDdkWG85dnc5c1VDQk4tQjVZU25PTUVXSnpfNjloUjB3dW5VaGpkVko2bW9aRzduZzBwUkZDa3dvODNJRWtmTlF1Ty0yUEVhMmxVZ2I3R3V0dzNOVlpkNUE?oc=5",
-          "description": "Tổng thống Putin phát tín hiệu về khả năng ký kết các thỏa thuận bảo đảm an ninh  Báo Tin tức và Dân tộc - TTXVNChiến sự Ukraine 11/12: Nga bao vây thành trì kiên cố Orekhov?  Báo Dân tríTổng thống Pu",
-          "publisher": "TTXVN",
-          "pub_date": "2026-12-10T11:07:06+00:00"
-        },
-        {
-          "title": "Hạ viện Mỹ thông qua dự luật ngân sách, chính phủ chưa thoát nguy cơ đóng cửa",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzVjTWNnYlR0RGllNjRnVmxxMWZoWjdJMmc2REhIYnQ4bUxyRENsSlFQNElkSVo4angzUmwydVBEYnRWQVNvQjFXb1VsZ25CMVBPRFZGVmREei1xVzJRUDhpajlHR0o0cWVVM19Ld2twZUVzWTRiZVFxUUk1MXdwQ2F3Z0o3WlEtUXp0WGZOamFUUVhlblFlNEozWEVrOHk1OHZkNmdlR0c1VUdZdEFZQ2lmMGVILXVORmc?oc=5",
-          "description": "Hạ viện Mỹ thông qua dự luật ngân sách, chính phủ chưa thoát nguy cơ đóng cửa  Báo Tuổi TrẻHạ viện Mỹ thông qua nghị quyết yêu cầu Tổng thống Trump rút quân khỏi Iran  Báo Tiền PhongUkraine hứng đòn g",
-          "publisher": "Báo Tuổi Trẻ",
-          "pub_date": "2026-12-10T01:09:00+00:00"
-        },
-        {
-          "title": "Nga gây bất ngờ cho Ukraine bằng vũ khí mới uy lực khủng khiếp - Phòng không Ukraine bó tay, cực khó đánh chặn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQlJxdEJPMFQ1Uk5JUDJrR2pRQjAycFMxeGhBU3hMMjRNclFBalFVRDR0RU9Bb1h1dzRmanJhdmhWdmQ3ekNSc3FvLVZ0dl9XT2JKLVVNbE5vd1NQaHJIWG1BY19ZQzRYODlEUFNQNEc2VG1zd0JYSHZxVG1TdGlPc29FUkZiUHV1SVg4NU9hUmdUVjdnLWd1OUtPQzJ2Q1habU9ibWxR?oc=5",
-          "description": "Nga gây bất ngờ cho Ukraine bằng vũ khí mới uy lực khủng khiếp - Phòng không Ukraine bó tay, cực khó đánh chặn  Báo Dân tríVideo UAV Nga truy lùng hàng loạt robot của Ukraine trên tiền tuyến  Báo Viet",
-          "publisher": "Báo Dân trí",
-          "pub_date": "2026-12-11T03:08:00+00:00"
-        },
-        {
-          "title": "Houthi đẩy mạnh bào mòn Ả Rập Xê Út",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTF4c1RSZVczTDEyNzRPRmNseVg0R2F2RGk1QTIybWcwNzkyZFJaaHl5MHB4em5GZV8ybncybWpTWTBiLVd2QlJFWTg1QUlNYVNwTHJ2d08xVGRmejdQSlUxUi1GWE1KMmZWZGhmQ1hoLUZXSVBVRks0UkwzVXRyMGd4ekpFQQ?oc=5",
-          "description": "Houthi đẩy mạnh bào mòn Ả Rập Xê Út  Thanh NiênHouthi leo thang tấn công, Thái tử Ả-rập Xê-út sẽ vắng mặt ở Thượng đỉnh G20  Báo Tiền PhongHouthi tập kích tòa nhà biểu tượng của Arab Saudi  VnExpressS",
-          "publisher": "Thanh Niên",
-          "pub_date": "2026-12-09T23:00:00+00:00"
-        },
-        {
-          "title": "Triều Tiên nghi phóng loạt tên lửa đạn đạo ngay sau tuyên bố phi hạt nhân hóa của Mỹ - Hàn",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVTBxM1ZUZXpGd0JNbFBqN0Z3YXVSTnJ5SDgyeHZZQmlXSmhScGZueDVBX1VOMEJtZ1VUNDhQVHExUkdueVF6c2d6bDRMMHNRUTI4eWdIdFIzMVY5d1BhNkZaRXRJdHota1ktRm5MalltY1MzbXBLVzNNMGdJWnJUWnBvbnE5SzE4RUlSS3hVa3F4aXVLTEliSDF1ZVZlQWJ4Y3pITVhWNGotXzgyVjVVaWw4aURGaUdSaS1VWGtLQ3E2eXBDUnNXMTln?oc=5",
-          "description": "Triều Tiên nghi phóng loạt tên lửa đạn đạo ngay sau tuyên bố phi hạt nhân hóa của Mỹ - Hàn  Báo Tuổi TrẻTriều Tiên: Yêu cầu Bình Nhưỡng bỏ vũ khí hạt nhân là 'hành vi khiêu khích'  Báo Tuổi TrẻTriều T",
-          "publisher": "Báo Tuổi Trẻ",
-          "pub_date": "2026-12-10T10:26:00+00:00"
-        },
-        {
-          "title": "Ông Trump muốn thiếu niên 13 tuổi đánh chết đầu bếp gốc Hoa phải ngồi tù chung thân",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWE0U0hTRC14QTJGZ2ZJWk1BRlc3eU9tQ0F4bUdyenc5YjVTSGI3WHoxWVlHa1VCSzI0VW9lQUVZem5jRnNqOFN1VDN4YTQ0a0RPUGZZN2FpT1VoN1NjOGRYVl9NWXFQVlRCYi11MzE2M2Y1QW8zMjVWMWdFLUFxajBoQzQzZHltSDBSc0QtT3NSMjVXMFoxakNQOGJiWFg1ZjloaTVnNGJDcFlJblllRzFfOWRvRUxGX0E?oc=5",
-          "description": "Ông Trump muốn thiếu niên 13 tuổi đánh chết đầu bếp gốc Hoa phải ngồi tù chung thân  VnExpressCái chết của đầu bếp 42 tuổi gióng lên hồi chuông về an toàn tại hệ thống tàu điện ngầm New York  CafeFDàn",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-11T00:58:20+00:00"
-        },
-        {
-          "title": "Giám đốc FBI bí mật thăm Nga",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80ZU5KR29YcnMteENyQk5HMXBleFNQNHhtX3ZubHN6d01mRWVhbFg2ZDFPNkI4WHpPdlNmbUhVREhtUXF3RmZFVE40WUpEN2dLUVQ3OTl6amRTYjdOYnRsal9jZHZxUzlFYmw0VHBjNTg?oc=5",
-          "description": "Giám đốc FBI bí mật thăm Nga  Báo VietNamNetLãnh đạo CIA, FBI liên tiếp đến Matxcơva, Mỹ gửi thông điệp gì tới Nga?  Báo Tuổi TrẻMỹ tiết lộ mục đích chuyến thăm hiếm hoi tới Mátxcơva của Giám đốc FBI ",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-10T01:43:00+00:00"
-        },
-        {
-          "title": "Hệ thống giúp hạn chế nguy cơ tiêm kích bắn nhầm đồng đội",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaUdqWEV3dk5wUzVOdnNxXzdpdDFoQzRpUWZTd04zV0FEcTQtV1pJRU1uZDY2RXVOV2sxdHl1U2tYZXIwTUxLakhURk5TajRvSXhPcUJQNXdsQVduQUlOLV9uMHMzMGdtUmJGUWw2b0Ryd3VwOWZHc3RNQWpNLWVVMWs4Mk02cm80ZzJrYnJaOE5kTklWNjlv?oc=5",
-          "description": "Hệ thống giúp hạn chế nguy cơ tiêm kích bắn nhầm đồng đội  VnExpressThế giới ngày 7.12: Mỹ công bố nguyên nhân tiêm kích F-16 rơi gần eo biển Hormuz  Laodong.vnTin tức thế giới 7-12: Quân đội Ukraine ",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-10T18:00:00+00:00"
-        },
-        {
-          "title": "Ukraina lỡ cơ hội nhận ngay thêm 70 tỉ euro từ EU",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSWNBNEFTSHdmQzRqTDlSem9SQUlZZnlTWnFnSkRFSnZqZXFfQTkyU05VUjhrekMtZy1vZUdtWlpycTdwRzZfOE1YSV91QjhOSGdwMVN6SEg0UWhpamh3OVp4QmsyZjB3U1R4NnRwVTJTRGJrTWZRb2oxZFgwZnkwNEc4d1ZzOGxtXzllczg0ZktqQms?oc=5",
-          "description": "Ukraina lỡ cơ hội nhận ngay thêm 70 tỉ euro từ EU  Laodong.vnXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
-          "publisher": "Laodong.vn",
-          "pub_date": "2026-12-11T02:00:35+00:00"
-        },
-        {
-          "title": "Ngoại trưởng Mỹ chỉ trích Tổng thống Ukraine 'thiếu lòng biết ơn'",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekRzbWJsdmR5UlhEQU01eHJKaUQzOHJiekk4c3A2aDkycS1hUFRWbGJrcFJwcFJoTVFjNm9tZU10VnZ6d2pQRllJdGw0YkxpV1BwbDNHZDNac0lGNzh3X3NkN09DZnVEdUZPZ2N3R0VXMWp4MXRiSGFRc194ejNldTllQVRLZG9Sb052eWEwa3d2Y05QS1g2a2k3cDllSk5Fdm5FeUlmZmhOLVE?oc=5",
-          "description": "Ngoại trưởng Mỹ chỉ trích Tổng thống Ukraine 'thiếu lòng biết ơn'  Thanh NiênNgoại trưởng Mỹ: Phát ngôn của ông Zelensky 'vô ơn'  VnExpressÔng Rubio: Mỹ không dư tên lửa đánh chặn để gửi Ukraine, chỉ ",
-          "publisher": "Thanh Niên",
-          "pub_date": "2026-12-10T05:40:00+00:00"
-        },
-        {
-          "title": "Cố vấn năng lượng Mỹ khuyên chủ tàu bán lại phương tiện nếu ngại rủi ro ở eo biển Hormuz",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVzMwQ3VqZ01vWjZGcFRpUk1uVlU1ZDlkTXlTTzZNX04xVVlYSFpKTlJsSENZTWdOZmlIQ05LbUZUVGRoQjkxdDUzUmFYZDZNNmstM01TWENtcExHTWFRWk50YjV0RmFrLU5jbTJFZ2E3VEZpb0prZEJRM0RMNTE4cGM3RWZaRnExMlRvSDZzZ05IN3hZcmFHU2ZZRU9ZUzZzWFd0WHAxT05wUGhmYi1yX3ZGaTNBaU1WOGozaUpsd1VMbzB6TGJN?oc=5",
-          "description": "Cố vấn năng lượng Mỹ khuyên chủ tàu bán lại phương tiện nếu ngại rủi ro ở eo biển Hormuz  Laodong.vnIran cảnh báo nguy hiểm tại Hormuz sau 3 vụ việc liên quan tàu chở dầu  VOV.VNNhiều diễn biến đáng c",
-          "publisher": "Laodong.vn",
-          "pub_date": "2026-12-10T14:00:00+00:00"
-        },
-        {
-          "title": "Tổng thống Vladimir Putin so sánh kho hạt nhân của Nga với NATO",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1RIRjBqZWoyTVV0MGNYTnljWkhDQzhhRlZGS3k5T2tNUlAwTXFLMmVWZzRUb3lraXZudjBMd05LMUYtWS02enFZQWlxSkdZQ0o3N05MQ25uOWJlaGQzVklFV1pZOU1IZGFkYnBsRXFIZnpCaTVFQzFGRTd0TGFyVmNpeklYeXVRenJZNVpHQmIyM01hT2o2SVJPN3pNV1NuT1pmanRBMXVpVktfX2FtOElmV0NTQ0E?oc=5",
-          "description": "Tổng thống Vladimir Putin so sánh kho hạt nhân của Nga với NATO  Báo Dân tríÔng Putin so sánh kho vũ khí hạt nhân Nga và NATO  Báo VietNamNetTổng thống Putin tuyên bố sức mạnh hạt nhân vượt trội của N",
-          "publisher": "Báo Dân trí",
-          "pub_date": "2026-12-10T23:27:40+00:00"
-        },
-        {
-          "title": "Quốc hội Mỹ loại bỏ kế hoạch thắt chặt hợp tác quân sự với Israel",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZTBUNWlyUTJ0LTNiZXVnek93R1JCQ3Q3MDdjSlg0aWp0aTJTN2pKc1d1dDhvZXZHek5LdHlxeEFzR3pRekl0UWVyaUpDdm05SVhScDhxc3BiUGdYbUxZbzVMS1ZYT3dUSGdmTUt5RmVUYUMxc3NRS3A0VzhvSk1aZnZiTDVRRU1NOWs2NzVMdUFMNHB0d3lkb1JfcVhJMnZSNGFpTU1Pbl94Zkk?oc=5",
-          "description": "Quốc hội Mỹ loại bỏ kế hoạch thắt chặt hợp tác quân sự với Israel  Báo Tuổi TrẻÝ tưởng đổi tên Bộ Quốc phòng Mỹ thành Bộ Chiến tranh 'chết yểu'  VnExpressQuốc Hội ‘vứt bỏ’ lệnh của Trump đổi Bộ Quốc P",
-          "publisher": "Báo Tuổi Trẻ",
-          "pub_date": "2026-12-10T06:58:00+00:00"
-        },
-        {
-          "title": "Ông Putin tuyên bố tăng cường phòng thủ Kaliningrad trong họp báo cuối năm",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdmhhRndFYTk0eVA4bmtFdUFmOVFWOVppRm1oeElMV3d0bnR0V0lZRTVGZjhKbEJHYWY0MDNtY2p2dVJ0cE14OURtOTYyRFc3aVZnQm4yU28zejVrWTlLeUdqR1FUaWtoampBU05janExam1pRmZvMzVYak1aREsyOXo4Tmo2alVaSjlQaVdFTHVCUjVSdVJwU3JCbGRNQnR0VWRoNk5TeFdYNFNXbkE?oc=5",
-          "description": "Ông Putin tuyên bố tăng cường phòng thủ Kaliningrad trong họp báo cuối năm  VnExpressNATO tăng tốc đóng tàu phá băng, Nga vẫn giữ lợi thế ở Bắc Cực  Laodong.vnNóng thế giới hôm nay 10/12: Litva rút bi",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-10T12:33:36+00:00"
-        }
-      ],
+      "world": [],
       "business": [
         {
-          "title": "Bộ luật Hình sự bãi bỏ tội tổ chức tảo hôn, bổ sung 11 tội danh mới",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPajZWU0xDUVRuMUNpZlYyNlhTSjV2dlVIZVc3NmpvZUpfZWVvZFFqSVcyYTFTM0Z2R0pSWnBYZzJYUFI5OVJMWGdvM2lTTnhjNExkTXl4bkhob3UtMml1UExIbzBNSXZOMGtrNTEyWFQxU0tPc3FxU05fXzVaUjBpa0pUem10TmQ5YXc?oc=5",
-          "description": "Bộ luật Hình sự bãi bỏ tội tổ chức tảo hôn, bổ sung 11 tội danh mới  Báo VietNamNetTội phạm hình sự có thể được hưởng \"cơ chế khoan hồng đặc biệt\"  Báo Dân tríBỏ tử hình với 6 tội danh, sửa quy định v",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-11T03:25:00+00:00"
+          "title": "Nhiều khí tài Quốc tế lần đầu xuất hiện Triển lãm Quốc phòng 2026",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ2dMWVd1Zl9pTlJKbFBiSGl6ZXV4XzhPVWFpRktIWUdncUhPVUlacl9OSnFETGg0VnJJd2NvVHI4eXg2SXpFYng3enVDcVhUbXpNN0pWbU44ZldjblFzd1FBeWlXQXV4TVBQWEJOYnVaNTd4Mkt3bHRZaVlteHpVc1Z3RjhiR1ZzX1kzelN5ZnBhWkp6aDFRSG9RbHlyOGFR?oc=5",
+          "description": "Nhiều khí tài Quốc tế lần đầu xuất hiện Triển lãm Quốc phòng 2026  ZnewsĐại sứ Pháp: Việt Nam đã thành nước có tiềm năng xuất khẩu quốc phòng  VnExpressChiến sĩ đặc công hóa thân Thánh Gióng: Tự hào k",
+          "publisher": "Znews",
+          "pub_date": "2026-12-11T02:08:15+00:00"
         },
         {
           "title": "Cục Thuế trả lời trực tiếp kiều bào về việc bị mạo danh, nợ thuế và hoãn xuất cảnh",
@@ -624,204 +518,98 @@
           "pub_date": "2026-12-10T16:43:00+00:00"
         },
         {
+          "title": "Lần đầu tiên trong lịch sử, miền Bắc Việt Nam đón 2 tàu giá hàng chục triệu USD, dài gần 47 m, cột buồm cao tương đương tòa nhà 5 tầng, cập cảng gần 7.000 tỷ đồng sau hành trình 2.443 km qua Biển Đông",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOSUF5b1l4TEltRUdFbnR5SVpJQ2l1YjBGZHZQaUdpMURRbjhkU3Q0NkhQMC1nbXowSlB3cW1pa2R0eTZGYUowTTdXS1ZIQXI2ZmV4dnkwOXE0NGRfbXY5SmFsSFNPaDJuOGlycnRJU21kV1hwazQ0eFpObVcwN1NOSU5hODdEdjN3NFRUTEFrRzAwRDRyZVdaMjIxYXV5ME5DYnRDRlIyTzRIUWZ1SkdWMUtGLVgwemtaVWREbHZDWGh4MWtTNTZHYkVhM3ctXzV3NmVfWkw1aHJHTlhGVHBOQlJxdVdma1hyWHRqQzNkMEU2SkFPeVc4X0FnRExfY09iQUF4bXFKTW05VF9tSWYxSkd2OWFPVmlTOHRjX3hhRENyY3UwUzB2OXl1TjQ2ZkFxdnJsa01MRWRaSWJERmRSQ1VhSVQ3Zl96d1VTMUVlYjlsU3hE?oc=5",
+          "description": "Lần đầu tiên trong lịch sử, miền Bắc Việt Nam đón 2 tàu giá hàng chục triệu USD, dài gần 47 m, cột buồm cao tương đương tòa nhà 5 tầng, cập cảng gần 7.000 tỷ đồng sau hành trình 2.443 km qua Biển Đông",
+          "publisher": "CafeF",
+          "pub_date": "2026-12-11T01:02:00+00:00"
+        },
+        {
           "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Phó thủ tướng Nga Dmitry Chernyshenko",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWZFR1lDanpYQWJ2MFNOc3pCbTE0cC0tZG5VVEdPRDZYUFl5ODBJYkxRSWpoOGFwcE52M0tlU0phOHllZjN0blBISFY0RDdac3ROQ0FkbXloeDlNRXlKNGNhc28tLVZvYjEyakc0d3EyR1BGc290UGRJbFVPT3BUcjJrd1BqWldlS0tfb0c5Nk5JZlBNa3pFNXpjZGt3ZzJ2UXkybDR2cjhHTV91QVNxSFlQMmVjRVN3R3kw?oc=5",
-          "description": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Phó thủ tướng Nga Dmitry Chernyshenko  Thanh NiênViệt Nam - Nga thúc đẩy các dự án chiến lược về năng lượng, dầu khí  Báo Dân tríNâng cao năng lực khảo sát vùng ",
+          "description": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Phó thủ tướng Nga Dmitry Chernyshenko  Thanh NiênViệt Nam - Nga thúc đẩy các dự án chiến lược về năng lượng, dầu khí  Báo Dân trítăng kim ngạch thương mại  VnEco",
           "publisher": "Thanh Niên",
           "pub_date": "2026-12-10T14:15:00+00:00"
         },
         {
-          "title": "Nhiều khí tài Quốc tế lần đầu xuất hiện Triển lãm Quốc phòng 2026",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ2dMWVd1Zl9pTlJKbFBiSGl6ZXV4XzhPVWFpRktIWUdncUhPVUlacl9OSnFETGg0VnJJd2NvVHI4eXg2SXpFYng3enVDcVhUbXpNN0pWbU44ZldjblFzd1FBeWlXQXV4TVBQWEJOYnVaNTd4Mkt3bHRZaVlteHpVc1Z3RjhiR1ZzX1kzelN5ZnBhWkp6aDFRSG9RbHlyOGFR?oc=5",
-          "description": "Nhiều khí tài Quốc tế lần đầu xuất hiện Triển lãm Quốc phòng 2026  ZnewsĐại sứ Pháp: Việt Nam đã thành nước có tiềm năng xuất khẩu quốc phòng  VnExpressTrung tá đặc công hóa thân Thánh Gióng gây sốt t",
-          "publisher": "Znews",
-          "pub_date": "2026-12-11T02:08:15+00:00"
-        },
-        {
-          "title": "Cập nhật giá vàng sáng 11.12: Sụt giảm mạnh, vàng thế giới gặp lực cản",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlkybHBHMlZ1S1VLZzFhcGl0X0V3OWZ4ZlpwWDZ2c292bVBsNFkyb1BBeW5Pd1l1OVNxaXJNN1lMWF82RXpYT01ZVEhLUVdoUnFpWWRjdnBKQUlJcTJSSnY5aC1ZX08zZGRweVZDVndmUzBLd1Q2a1FxUkpqMGRSLUJUOTRaUUVBdVc3U3ltWUREeG5rOFU1aE8yOTlER1JpS0VIUERmTzFtUjVUbDl6bU9BNA?oc=5",
-          "description": "Cập nhật giá vàng sáng 11.12: Sụt giảm mạnh, vàng thế giới gặp lực cản  Laodong.vnGiá vàng trong nước 'bốc hơi' 1,2 triệu đồng/lượng  Tin tức 24hVàng trong nước, thế giới đồng loạt giảm mạnh  Báo Dân ",
-          "publisher": "Laodong.vn",
-          "pub_date": "2026-12-10T23:27:19+00:00"
-        },
-        {
-          "title": "2.000 cây luồng, 10.000 vỏ bao dựng hang đá cao 30m ở Ninh Bình",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNVlTb3RIVW1uUFhuMFJhSTVJTll3cEFkRWlVaWU2eUpqWWtfQjBrZ3JoUVQybTBlb09vOHpkaDlwb09VLVFNc09sb2RQdjVKb01GSmF6ZV81UEhYdUhvSkU3dzBBQzJCa0l5cWYyeVJ5a242Y0stNG1fZEpxdWZ3TzB5cF9lUTk2TE9TRHF3RWlZNUp6cHlfWlE1Yw?oc=5",
-          "description": "2.000 cây luồng, 10.000 vỏ bao dựng hang đá cao 30m ở Ninh Bình  Báo VietNamNetGiáo dân xã Long Hải tất bật đón Giáng sinh  BÁO SÀI GÒN GIẢI PHÓNGRộn ràng đón mùa Giáng sinh  Vietnam.vnHang đá gia đìn",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-10T23:09:00+00:00"
-        },
-        {
-          "title": "Vỉa hè Hà Nội bị đào xới ngổn ngang",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rMkV5ZTgtWXN3RnM2QVBWY3h2YjFlQV9iXzV5V3NXSVFYb3E0NXpCZnUyQTh5eWx6bjV2VmdINWJ4dERMVzg1R2hfVy0yek41QUtKT3NqM09XaWVVR0Vna25rUGxTLTNFZ05RLXlkOWxZNXFmTWVJMmdR?oc=5",
-          "description": "Vỉa hè Hà Nội bị đào xới ngổn ngang  VnExpressCảnh ngổn ngang trên nhiều tuyến phố Hà Nội khi cải tạo vỉa hè cuối năm  Báo VietNamNetVỉa hè Hà Nội lại bị đào xới ngổn ngang  Tin tức 24hVỉa hè Hà Nội  ",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-10T17:00:00+00:00"
-        },
-        {
-          "title": "Giám đốc Sở Y tế TP.HCM nói về việc triển khai KPI trong bệnh viện",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORHNaYmhlNjJpQnBud0Zwb3dIdWdVUUNjc0NKTzV2Nm9pZDVFdHJTRmdMUjg0YW1IT2NwRVF5RDdzTnV6dTRuR1Y1Uk9LV0pOWG84UFJCcFRZS0MzUFhfYnkxT2dwWGd4aUZrVEpqSjZ1WEl2cHJEVmtxelQ4WWVqeFA0cGIwd3dFMTY4R25sQlFPeldiZmdIcTJXWVZYS1hfeUdmZFJqQlZaZVE?oc=5",
-          "description": "Giám đốc Sở Y tế TP.HCM nói về việc triển khai KPI trong bệnh viện  Báo Tuổi TrẻBác sĩ phải chụp ảnh làm KPI khi cấp cứu: Sở Y tế TP.HCM nói gì?  ZnewsBác sĩ chụp ảnh chứng minh đã cấp cứu bệnh nhân: ",
-          "publisher": "Báo Tuổi Trẻ",
-          "pub_date": "2026-12-11T03:05:00+00:00"
-        },
-        {
-          "title": "Giá xăng dầu hôm nay 11/12: Thế giới trái chiều, dầu diesel dưới 24.000 đồng/lít",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWWJQSnFjWmhVb0g3VEV3M251d2ZmT1dnVm0wQzNmbHdRbDlMYnZJSXA3T25lNjVVTlhSdWtoZHhyUDlZUDg3NUpoRi0xMUNyaXNESUVLU1FvakNma3NIZzl5VFU4TDZPVTJFdi1HTnVhbU1mOW5idnRLWjgzMGYzellWbTZWWkYzRlFpc2MzdXFoY2lXdHpJQng4UXB1MU4tVFdpSEIxc2V3eEdwc3VSemJ5a1Jnd2NtUzNDWXFZUmprc21YSmlSM29Za1NKWU5jNEY5Mg?oc=5",
-          "description": "Giá xăng dầu hôm nay 11/12: Thế giới trái chiều, dầu diesel dưới 24.000 đồng/lít  Tin tức 24hPetrolimex điều chỉnh giá xăng dầu từ 15 giờ 00 phút ngày 10.12.2026  PetrolimexNguyên nhân giá xăng bật tă",
-          "publisher": "Tin tức 24h",
-          "pub_date": "2026-12-11T02:11:00+00:00"
-        },
-        {
-          "title": "Ba anh em Shark Thủy và những lời xin lỗi trước khi tòa nghị án",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdFpSVTFJcmRLSjI1a19iS1ItOWxpalduOGEwbWp3Z3U4bWo0aW1NS2lZNUNpQklBcFczNzFVOGdWNENNOHJ1TGZYc2VIUVhQdExNS0tYXzVJd3FSeEpYTzJ1NEtFaDZQd1hUblZhQVpNVVR1ZUpQWTI2U3R1czlqbjBCSFpPRXB5bEtVM1BiTks2eEFPWm9LWXBNd0RKY29KRTA4QmNTbmx1eFQxTF9PZURWRjE1clVh?oc=5",
-          "description": "Ba anh em Shark Thủy và những lời xin lỗi trước khi tòa nghị án  Báo Dân tríShark Thủy xin kinh doanh trong tù: 'Ảo tưởng' hay chỉ là chiêu xoa dịu bị hại?  Tin tức 24hXét xử vụ án Shark Thủy: Viện Ki",
+          "title": "Vàng trong nước, thế giới đồng loạt giảm mạnh",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1hjZUJyNkdEMGY1VkJPVE1ic284d3ZEWTFYX09ONGxYOGxXenJmQ3lLTnRSTkxWUkdJTnluN25OWUU0bWZHZjBCM1VqQUhVdHdvSGw3QWF0Q3NuZEhYQ2RVMVFESzZPQmo2bUdSRVJxbjZTVFFid0ZYM3VkUV9UNERMdTl1MTV6SFIzbkZWQjJQZGJrUklqVmprSWozdzc2?oc=5",
+          "description": "Vàng trong nước, thế giới đồng loạt giảm mạnh  Báo Dân tríGiá vàng hôm nay ngày 11/12: Vàng, chứng khoán Mỹ cùng bị bán tháo  VnExpressGiá vàng hôm nay 11/12: Liên tục ‘đổ đèo’, giảm cả triệu đồng/lượ",
           "publisher": "Báo Dân trí",
-          "pub_date": "2026-12-10T23:12:00+00:00"
+          "pub_date": "2026-12-11T04:29:03+00:00"
+        },
+        {
+          "title": "Giá xăng dầu bán lẻ hôm nay 11.12",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GcTd0UU9hcE0yZVljQ2xubzJPUkFXQUFqdzVsRGNMc3p6V3ZsSUhrMG9waVY1eGhnbXg4RmN6R1lKUVpUY19hbFNLT05sekNpXzFiZUtsVEZycmVZMlhjb1E1Nk8ycWpyZkRYNUxCdFF5aV9oSjg2dG4zTzBKemc?oc=5",
+          "description": "Giá xăng dầu bán lẻ hôm nay 11.12  Laodong.vnNguyên nhân giá xăng bật tăng lên gần 19.000 đồng/lít  Báo Dân tríPetrolimex điều chỉnh giá xăng dầu từ 15 giờ 00 phút ngày 10.12.2026  PetrolimexGiá xăng ",
+          "publisher": "Laodong.vn",
+          "pub_date": "2026-12-11T03:01:13+00:00"
+        },
+        {
+          "title": "Cảnh ngổn ngang trên nhiều tuyến phố Hà Nội khi cải tạo vỉa hè cuối năm",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObm0xcnFqMDJ3VkpXdW5wR21mRmFtTzAyUXJSVjJYRlhEUG9ReURYWVQzOXJqazFvdW9ESUR4SGNHQVBpeUhvdzlLWEpISVN2R1l2YjJPcEFyMml3YlVfREJpc21MRzJ5YVdobVFzM2diS1VtREk5WlZfVU1vR0pTc1FuRnRTZzZJTklhVnBxZjVMTzFBeU1QaHB6cTY?oc=5",
+          "description": "Cảnh ngổn ngang trên nhiều tuyến phố Hà Nội khi cải tạo vỉa hè cuối năm  Báo VietNamNetVỉa hè Hà Nội  Báo Tiền PhongBản tin sáng 11/12: Cảnh ngổn ngang trên nhiều tuyến phố Hà Nội dịp cuối năm  Báo Vi",
+          "publisher": "Báo VietNamNet",
+          "pub_date": "2026-12-10T22:04:00+00:00"
+        },
+        {
+          "title": "Shark Thủy xin kinh doanh trong tù: 'Ảo tưởng' hay chỉ là chiêu xoa dịu bị hại?",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVhHa2Y1VnR2QXpteDJyYzdWMlhjRk8xUWw0RTlFMXk3U0JuS3E5dmZJRDNJSlcxMTRUYXpzekRwQjR5Uk1nc1NmWjFTbjdNMlMxTF9mUWhuZl9KYWxmelkwMHpwaHZERTlWM3A0T29DWEhjY1lkcTd6WjZXM2FFek9WWmpKVjg0Y2s5LWdnRUFSUkFWUDhEOVVHV2I5dTJhelA5ekUwR3g2TzllRW9oMW5weW9fTk5ucGNWYUVNckpzXzU2Wk5QN0R3?oc=5",
+          "description": "Shark Thủy xin kinh doanh trong tù: 'Ảo tưởng' hay chỉ là chiêu xoa dịu bị hại?  Tin tức 24hXét xử vụ án Shark Thủy: Viện Kiểm sát đề nghị không xử lý hình sự 510 nhân viên kinh doanh  Kenh14.vnMàn né",
+          "publisher": "Tin tức 24h",
+          "pub_date": "2026-12-11T04:05:49+00:00"
+        },
+        {
+          "title": "Sở Y tế TP HCM chấn chỉnh việc chụp ảnh cấp cứu tính vào KPI",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYlRFLUhRVS1ERm5qMFhzT2t6eTVwdVpYeFRpTG1wRUpoeWFJUTdONFM4c1NXNWxSeGExT1ZsMmVMelJHa21NN3VpZnU1ZEhKYW4tVjhtUjNldWlkZ2J4V3ZOa1FnU2lnRk9SRXMyNjYxenB2MTRTQU1adWszQ3ZXbDg3VTE0Rk96QkpSZzF5ZUpNdnpiOEh1WU9Dbw?oc=5",
+          "description": "Sở Y tế TP HCM chấn chỉnh việc chụp ảnh cấp cứu tính vào KPI  VnExpressGiám đốc Sở Y tế TP.HCM nói về việc triển khai KPI trong bệnh viện  Báo Tuổi TrẻSở Y tế TPHCM lên tiếng trước thông tin 'bác sĩ p",
+          "publisher": "VnExpress",
+          "pub_date": "2026-12-11T03:06:43+00:00"
+        },
+        {
+          "title": "Công bố lệnh của Chủ tịch nước về Luật Tổ chức cơ quan điều tra mới, không tổ chức cơ quan điều tra của VKSND tối cao",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZzhjSzB2RzZWR0lFai1vSkRHNjJTdkg3VTlNbFY0YzFtTkllM2Y5TktvLXpDdXY1SjBIaHV1V3k0eUhBYnNIQVRIUGx4WkJaUXlWQkJXZ2RtcndvaWZreVEyNkMtdnI5ampfZVc1dG9CaTBGZjBoajBpeF9EWHVVZ21vQlRvOHNaeHZPalJzeEVNNGtOY3lBdjlkaHM4SEY4NkJEZEU4RkZtVlJLeHI5RVdhWmlmN09DM1ZQT1FRYnlUbUE2WU5LY3JYMU1XT2ZkSFJxc21rckpwOXRNNDRfUGpPWQ?oc=5",
+          "description": "Công bố lệnh của Chủ tịch nước về Luật Tổ chức cơ quan điều tra mới, không tổ chức cơ quan điều tra của VKSND tối cao  Báo Dân ViệtTừ 1-3-2027: Không tổ chức cơ quan điều tra của Viện Kiểm sát nhân dâ",
+          "publisher": "Báo Dân Việt",
+          "pub_date": "2026-12-11T02:16:36+00:00"
         },
         {
           "title": "Sếp CBRE chỉ thẳng nguồn cầu bất động sản vẫn rất mạnh, 3 động lực sẽ mở ra chu kỳ phát triển mới cho thị trường",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQVo4VEQ2LVJlb05NbDJUcXFObEtqWDVlY1EyZ1ZraDlXY0h4T21OZlRlUm1SYjYwOHdSQmtwanpLOWdBa0lYUndLTl9xWDNDcmVqT3JxYzZsQlMxT2pXZTI1T3dabkpqSjYwVGEwLUFDcC1jREhxNWM3cExiLXFiRHNqUENRbnF4S3pXNWNOZTlvWG82ZHFmaVRfMGJ4dW5vVG9LdVZTcW1FQmoxdm14MUJOTFdwai1SdmFkQUtKcldzenhsVXo2a1NUM0NyNTZPbjR1QXlRY1duSUdza1B6Z0hySFpSdw?oc=5",
-          "description": "Sếp CBRE chỉ thẳng nguồn cầu bất động sản vẫn rất mạnh, 3 động lực sẽ mở ra chu kỳ phát triển mới cho thị trường  CafeFNgười mua vẫn khó tiếp cận nhà giá phù hợp vì lãi vay 16-18%  VnExpressThị trường",
+          "description": "Sếp CBRE chỉ thẳng nguồn cầu bất động sản vẫn rất mạnh, 3 động lực sẽ mở ra chu kỳ phát triển mới cho thị trường  CafeFNgười mua vẫn khó tiếp cận nhà giá phù hợp vì lãi vay 16-18%  VnExpressChuyên gia",
           "publisher": "CafeF",
           "pub_date": "2026-12-10T00:18:00+00:00"
         },
         {
-          "title": "Tăng 1,5 lần mức phạt tiền tối đa khi vi phạm hành chính trong 6 lĩnh vực",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb0VmUHpBWWVfenFCQzJXYVFja1VmWHJiZ1JKTXB0cUNLWmZSMlBEU3U1YV9ZMWFISEFPOGxSd3BvaWtndm5GUEktVS02VVdiU3doVGdXa3dQSnZWRG1sSlA3N0VUX19JNE1zRjFUaHBtbEZFQlF6U2FGaDMzQUlfbEJQNHNKVzlNTnN6dnRReENmcFoyRUppb2ZRUlhRMzVBbnhteDZXYTl4WE8yWEdTM2FsSVhlY0pfTmFZaGdMX3ZEUQ?oc=5",
-          "description": "Tăng 1,5 lần mức phạt tiền tối đa khi vi phạm hành chính trong 6 lĩnh vực  Báo Dân tríNâng mức phạt tiền tối đa lên 3 tỷ đồng trong 6 lĩnh vực  Tin tức 24hNâng mức phạt tiền tối đa 1,5 tỉ đồng với cá ",
+          "title": "Hàng loạt dự án mở bán tháng cuối năm, giá căn hộ TPHCM từ 45 triệu/m2",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnVFY0VOZEhjYUVYVmxqTGsxZkJOdTdCMjI5WXZmTHdkR0hRS1lUc2Z0OXhoVnVFNjBwVWlQdjJFMzRtY3ZBU2h2Znl3eU1nTVFENWZGbWszUGRSRDFfbDdPVUJDTVR5VlFpcFhVRUZ5UWdiSXM3Z1A4T19KVmxSR01pUmtlNWJ1MUM1QXhlc2U0ejlWYkpnZ0JqTWJzeE9tYVpwX2NTdnQwTWY3OGlKc0lkZjFuLTE1SlV3Mkc3ZUJkT0k?oc=5",
+          "description": "Hàng loạt dự án mở bán tháng cuối năm, giá căn hộ TPHCM từ 45 triệu/m2  Báo Dân tríNhà phố mặt tiền TP HCM bị 'ép giá' mạnh  VnExpressThấy gì từ việc nhiều dự án nhà ở tại TP Hồ Chí Minh giảm giá bán?",
           "publisher": "Báo Dân trí",
-          "pub_date": "2026-12-11T02:12:00+00:00"
+          "pub_date": "2026-12-10T23:45:59+00:00"
         },
         {
-          "title": "Quá nhanh: Đại công trình 22.000 tỷ đồng của Sun Group tại hòn đảo được mệnh danh đẹp nhất châu Á dần lộ diện, 9.500 tấm kính đã phủ kín 4 mặt, kết cấu mái gần 33.000 tấn thép cũng đang thành hình",
-          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQUjBJb1c3NmJmbVg2MkMwazJSTHkxczU5dUdCX2NTRE1zamVheFNhS2FDUk0waDhSNUZ2LWktN0d5RHRrWXQyTVBMQldqOVkyVTU0em9iSkotWm52aFVYNzk0VDJkOHE1V2t2LXp0d1FGd2s2Sjd6UnZxZ2QyWDhVVmdtUzNrV0RCZjk0dkg0VUZoR0hIb2p6M1d6b1NsSlNvYy03OHVYeTdrX2dzZk1aSGRpYWdmd1dUTkxqNHJNOVUyWGhrSUFnbE1LZzdSMDVrUUxFb0R1YXZQRDZOV0ZYNTA0bnluQW5YQ0dHdHhpU0ZFVlBzV2swV1F2WEpzUFNRaWtvT2ZEMV9STUoxWks3eGpMczM0ZzhHUmc5TzZzSmdXWHYxNW1WTzZzUkFfSUxHVGRaWGNmVWpzX19aTVpwY2RKYk1qcy10SDVCeHh4bw?oc=5",
-          "description": "Quá nhanh: Đại công trình 22.000 tỷ đồng của Sun Group tại hòn đảo được mệnh danh đẹp nhất châu Á dần lộ diện, 9.500 tấm kính đã phủ kín 4 mặt, kết cấu mái gần 33.000 tấn thép cũng đang thành hình  Ca",
-          "publisher": "CafeF",
-          "pub_date": "2026-12-10T17:02:00+00:00"
+          "title": "Lãi suất ngân hàng hôm nay 11.12: Tiếp tục điều chỉnh",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWkZ1azVaQnNDSWtRbmo5Z1ZMdDNmcWhXMmJUTG1YempRejhLdEQ0NXZUdWRNalRnNWpaa1l5TVhfajFaLVNWMXRBRVlUdzVCXzNPZnFOQVVJa0R5TDRoSFhvVFVzUEVtUXp4cTVzZldQaDZBc2E4bVlkU2NjamVCZ2FEaTJWSkQ5endWWjl0Tm96YUxOVE5iaw?oc=5",
+          "description": "Lãi suất ngân hàng hôm nay 11.12: Tiếp tục điều chỉnh  Laodong.vnLãi suất ngân hàng hôm nay 11/12/2026: Thêm ngân hàng giảm lãi suất huy động  Báo VietNamNetNgân hàng thứ ba giảm lãi suất trong hai tu",
+          "publisher": "Laodong.vn",
+          "pub_date": "2026-12-11T00:55:59+00:00"
         },
         {
-          "title": "Chủ tịch Quốc hội bắt đầu thăm Nga",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01eFVyNFg4LTJna1NMV01fSHpEOTJNSnlVSFhuVk1QOHlfOU1QTDJqZGJUMkdWYi15dDBrNG1MY09ZOVRMQ2l6RHBtM1Q1eFhGa2Nob19yYUpuUVM4QWhjWEpVa0x3Mnl0SUZjbjlaa1VrQ1JtaGVQXw?oc=5",
-          "description": "Chủ tịch Quốc hội bắt đầu thăm Nga  VnExpressXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-10T13:01:22+00:00"
+          "title": "Chủ tịch Quốc hội Trần Thanh Mẫn dâng hoa tại Tượng đài Chủ tịch Hồ Chí Minh ở Thủ đô Moskva",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVU5NenpEekJxNVE2clFBbDBNNnhlNmp2emtKa0R5cDVteHlBbWFjeHFZbXJqRWV1M1BKemRFcjJXNl9HZlN4ajlySlN6LTBJZWc4RmVmS0NqU0ZjTy1sMnFjbWNhT1RxSXhBVmZHOVhyekZoRGZsdldyaG5vNUxJeWxLSS1xLUpHWmdmZ3FNWi04N1AwQ3IyVExIdnpxTXVxdGNfa1dWYXVZQlp6cTJUR3hfd2ZMVEhZTE1MSXlUY25LY3FUSTRnVHBhYnZ5M2ZsZ3NOVmRZUFBWSEp5?oc=5",
+          "description": "Chủ tịch Quốc hội Trần Thanh Mẫn dâng hoa tại Tượng đài Chủ tịch Hồ Chí Minh ở Thủ đô Moskva  Báo Dân tríChủ tịch Quốc hội và phu nhân đến Thủ đô Moscow, bắt đầu thăm Nga  Báo VietNamNetThời sự 6h 11/",
+          "publisher": "Báo Dân trí",
+          "pub_date": "2026-12-11T02:08:34+00:00"
         },
         {
-          "title": "Jensen Huang xin lỗi vì ‘đánh giá tệ về an ninh’",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ3hJd0VJRzdSbHFXc3ZGa3B3UnhhNjZTSG1BQk93Y1JfT1owYlpPZFJjeUQzVXZwNjI0ZXFZb2JNOFRvVFZKcC1vX1RYbnhGcVlPUDFaQU8wRFpFN0RUZmNuUm5JLUp0STJ2akNWdjQ1Tms4ZlJhWk1lYzluYTRzdk5XU1QzSlBR?oc=5",
-          "description": "Jensen Huang xin lỗi vì ‘đánh giá tệ về an ninh’  Nguoi Viet OnlineĐội hình cố vấn 'thiện chiến' hậu thuẫn Jensen Huang giữa sức ép điều trần  VnExpressNvidia mất gần 1.000 tỷ USD vốn hóa sau khi CEO ",
-          "publisher": "Nguoi Viet Online",
-          "pub_date": "2026-12-10T23:28:34+00:00"
+          "title": "Nâng mức phạt tiền tối đa 1,5 tỉ đồng với cá nhân trong 6 lĩnh vực",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVnBPR0pLdTRodDdrempsM3I1N0MxN1lVekdGMWZRN3l0U2U0TDlqaXlOWmtmRS1TU211VGdSSGg1d0JYYk5CY3RMOHNZMXR6VFdkTExhZlVTMk9zRk1mOUhNdU9KenF6ZVVOUVJVQWp4dFN1djNXTjBaWnBvUnpfOEZod1JBaURvX2Z2SU1UZjBKYjFQVzFyQkc3bmRjY1lRdVlhcHVBeXNpNFk?oc=5",
+          "description": "Nâng mức phạt tiền tối đa 1,5 tỉ đồng với cá nhân trong 6 lĩnh vực  Báo Tuổi TrẻNâng mức phạt tiền tối đa lên 3 tỷ đồng trong 6 lĩnh vực  Tin tức 24hBổ sung biện pháp 'thực hiện công việc phục vụ cộng",
+          "publisher": "Báo Tuổi Trẻ",
+          "pub_date": "2026-12-11T03:20:00+00:00"
         }
       ],
-      "technology": [
-        {
-          "title": "Tổng thống Pháp tuyên bố thế giới bước vào 'kỷ nguyên chiến tranh thứ 5'",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSEpyWTFIZHhudFJlWDdmb2pOaEU1WVRQNjl5c0NLZEpRLXFuQlZDaHJuX3V3elFnS05ic3JOaTF2YzYxX2FPNi1uM1F3ZElBT3JVUWplb1hvaDhNRnpKVk5zc0wtS21pQlpubFNwWklwc1p4SXgwVjc2TFZ5OUdOS3N4MlRoQmhiQl9RWmpCem9UMk12Mm1oSzZEcWlkRC1tQlV1T3FDT3RJY05fN05URUVTWWdtU2dGdGF5VXlVQ0JfUGNPNXc?oc=5",
-          "description": "Tổng thống Pháp tuyên bố thế giới bước vào 'kỷ nguyên chiến tranh thứ 5'  Tin tức 24h",
-          "publisher": "Tin tức 24h",
-          "pub_date": "2026-12-10T18:00:00+00:00"
-        },
-        {
-          "title": "Nvidia lần đầu tiết lộ số tiền bán chip tại Trung Quốc",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPakp5Q1dnT0twQkNPeTdZbjBNRGxyQUt6OE5RUHhtUkg5YS04SjVWdFJldDk2cHBTRzFGUnpuYWJmQWw4VWNSTy05U3NaRHNQY2lhN0swZmEyUDNzVktjVzBKRjhRR1IzTGpUNU5mNW95OEluR1BxX01NR0pkLXQ1YXBOdy1zOGpfaVlCYXlGVTdld1E?oc=5",
-          "description": "Nvidia lần đầu tiết lộ số tiền bán chip tại Trung Quốc  VnExpress",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-10T03:10:12+00:00"
-        },
-        {
-          "title": "Đội hình cố vấn 'thiện chiến' hậu thuẫn Jensen Huang giữa sức ép điều trần",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcU1SWkkwZEJuLVo0OE1lMHNHX01DdWc3MHBFMERtTHo0cEhVbGdxNDJfbDRqRDlkTG9mNE92S3ZBemh3bkdlemxObk9DU2VkaWpYZkFlLTFxWnAtTENKQVhYVi0wak96cHdVS1BsSlF1ZFlIUUx6cnJIa1ZjVGR2b1B1eXRNTW0zZUpzb1lkaEZQcE9RV1FLR2hWd19EM1JXSDZWQWpaMUlMTzg?oc=5",
-          "description": "Đội hình cố vấn 'thiện chiến' hậu thuẫn Jensen Huang giữa sức ép điều trần  VnExpress",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-10T11:59:45+00:00"
-        },
-        {
-          "title": "Sinh viên IT mới ra trường hẹp cửa xin việc, lương lùi về 8-14 triệu đồng",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN3M4cGY4QWR3bU03SEpqbXBESUdqN3BoZlNBXzFxbkVkaGtwWnJnVjBpb2dmY244ZjlIdjZMeVRvaElSRUZkU3RWSDBreVJXeXZWdThJSmVkeUw1YW5OYU9nUWRFdHBHeUVrNFp5aFZUcW1HVHZVMzVnSUNKRC1IMFZTZ0dDcGRLSkRPS25JN2FKTnFWNzNTQmJUWnpnVnBlbWJVWUZOSEdUV00?oc=5",
-          "description": "Sinh viên IT mới ra trường hẹp cửa xin việc, lương lùi về 8-14 triệu đồng  VnExpress",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-10T22:51:00+00:00"
-        },
-        {
-          "title": "Kho tiền 50 tỷ USD của cha đẻ Bitcoin trước nguy cơ bị hack",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMDlsTDBlUTB5UUFYUDA5S3gyemFQX05kRGJTQ2hHUURwZzRIeUNOSHJlU0Nhby1NamVyaFdMb1c0R0JMWElvVkltZm1WdUNORXE5ZjNVNXVXUFNXU3duOFl5dk5tbE5qdmM5T2ZTdllwVjBsOHBjc3FFWWk4ZTVObXJTMVdFUU82UGNIcnhzZ3E5dWdMUXpkdHRB?oc=5",
-          "description": "Kho tiền 50 tỷ USD của cha đẻ Bitcoin trước nguy cơ bị hack  VnExpress",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-11T03:10:13+00:00"
-        },
-        {
-          "title": "Ấn tượng màn trình diễn trực thăng và UAV trên bầu trời Hà Nội",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1h2TUpvVGh4UXMxT0p0TVRBRmtJVG9HNEd4REItd0lVX0R0YmlGMTNGT2ZhSzhXQW1jc3dDenI4M1pwX3A4RUM3akdESFNtdlJLRjN3MjNUOFFoVGNjR01kWEZaUnZYejVqblVEOGM4c0lfUU1qYm5ZTzgyanJBMVJheHBubk51a2dHZWZVUDF0bVMzQkgyaVpGb2lKR003WGlnWS1wWjdiWFBYZVhxcGFNWVcxMUJWal9CM0Vn?oc=5",
-          "description": "Ấn tượng màn trình diễn trực thăng và UAV trên bầu trời Hà Nội  Tin tức 24h",
-          "publisher": "Tin tức 24h",
-          "pub_date": "2026-12-10T06:42:07+00:00"
-        },
-        {
-          "title": "Điều kiện để khóa Bitcoin có thể bị bẻ trong 21 giây",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUpabHVyV3BiT1ptaU00QkhrRHdGd1pSeFFTdUR6aEJTR0owdWhHSHh2c2g5SWFHX3ZLMkw1VDZZMzRxZkpTM0kwZW1FeURKWGVoaFFDVGVRQkhWdmRyVkplTEVzc0tFN3g0cnJxQVdxeHhCYU5Razd5eUsyUlEtaXd2MmlFUEZkWW9UaW9pQWI?oc=5",
-          "description": "Điều kiện để khóa Bitcoin có thể bị bẻ trong 21 giây  VnExpress",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-10T11:32:13+00:00"
-        },
-        {
-          "title": "Siêu tên lửa Trung Quốc có khả năng tái sử dụng hoàn toàn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ29yenNBTDF5M0NSd3N5NmRuNlVNN2kxaVB6eVZSM3hUbzRJUHE5OWZUOWlKbUxVNWJ4Vm5RNkRrLVMxeWdqRk9KWjJpeVhNc0xvYzd6czc4amh2eDJPc3BOYlN0bkFlTzlad1pncDA4SlpYRGdSN3A2VDFTVjZhUUVDUjVFd2N4a2RSODZOT19mRWIxSF9R?oc=5",
-          "description": "Siêu tên lửa Trung Quốc có khả năng tái sử dụng hoàn toàn  VnExpress",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-10T07:06:24+00:00"
-        },
-        {
-          "title": "Bắt chước con người - hướng phát triển robot sai lầm?",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN1I3NGZIWHRoSXFUUmY5aW53VWRrc2JtdXp4VFRzWUc5WUpiQUlBbGJSVnlIN2djRlFCSXBYc185WFdJc1otNWtTNkdzR1I1MjhyVmxPdFU2R1B3SW9oU0RPcnVnU0lmaDFHYUN1NnNXZU9UcnFxUm4xcldvWHZLYVFPdi1BZFVQRVJCeHRR?oc=5",
-          "description": "Bắt chước con người - hướng phát triển robot sai lầm?  VnExpress",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-11T00:00:00+00:00"
-        },
-        {
-          "title": "Ông chủ AI Claude được Time chọn là Nhân vật của năm",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSHh1VUR0NzVBZE5yQ1V5M3ZvVXVqSHc1UW9tTTBqVlo2Mmx0UlhsMGJSYXJkTVRCYTlWbGF2Q1JaQmVacnRBeGo2RmdUMmtrWGVYTlppSktNRDcyaFRGai1FR0RrYm1HbjlUWG9ZM0VoRms3U1JJR0p4VmxzNnlRcUpSX3JqQXZJWTJNUjMtODQ?oc=5",
-          "description": "Ông chủ AI Claude được Time chọn là Nhân vật của năm  VnExpress",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-10T14:53:10+00:00"
-        },
-        {
-          "title": "Ông trùm ngành chip hoảng loạn",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CQ0JhXzAzZ3J6QTVXWjFtX0dzc01MTUtDbGltUzZobGhSdTFxSmNJUmNFcHBlRGZqWERxeUxNdWc5OFJJZEZ6STVvS19hWjVTNjdMNTRzc3dqdElrSUhnSHB2dTdPTjBFdXVsN3l4TmdHQQ?oc=5",
-          "description": "Ông trùm ngành chip hoảng loạn  Znews",
-          "publisher": "Znews",
-          "pub_date": "2026-12-10T23:18:09+00:00"
-        },
-        {
-          "title": "iPhone 20 sẽ không giống bất cứ chiếc điện thoại nào từng có",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmlmOXRXVkhkbUVRX1lqbG1kUUJkNEJibGtHaXE5bUZxa3F3eVAxN2hyRjVTdV81UkdFOTlvS21VVlhVb0xVRHE3MkJ3STBsZUFxQ3JnQ0tIVW8wd2w3M2c5OVQ4djFGV3BEaVFUU1htMUUxZjkxeGFiN1U3aEVKTDlGeURxYXZKS1plOVRLT1RDbHkyMGU5TW5n?oc=5",
-          "description": "iPhone 20 sẽ không giống bất cứ chiếc điện thoại nào từng có  Znews",
-          "publisher": "Znews",
-          "pub_date": "2026-12-11T00:30:20+00:00"
-        },
-        {
-          "title": "Musk: SI, robot sẽ giúp con người 'sống tốt hơn tỷ phú ngày nay'",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQXJQN210Z2UyODNJcXRSRFV0ZXNwV05uSWpiQWYweUFacUJXa2VjZnJfZzU5NVg0enFnQ3VBYWlXb0FET21EcENoMmFIR3NwOFc1NFJSSGFqZS01OUJteGJJVFhlNTFUZ3JjWVNvMEZfeEwydDBnZ1NhTG95RzYzQkVoc1ZLUkVtdkRlMmg5VkJVbC1aNDd2SzBYTQ?oc=5",
-          "description": "Musk: SI, robot sẽ giúp con người 'sống tốt hơn tỷ phú ngày nay'  VnExpress",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-10T05:00:00+00:00"
-        },
-        {
-          "title": "Mỹ, Pháp, Anh sẵn sàng hợp tác với Việt Nam nâng cao năng lực quốc phòng",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMjl5cVd6YzEyMzhDbjI5Yk1KbEVWZDRHUnJPNERmMHhXUHpNQ0x2MDc3QURYS2o3LXVHQ1FXWXA3Vlp0ZWI1M2o3YjE5WUdxZjVWRlBnTDBNNHNMck9UY1JNaTJpUU8xYkJuOUppd0pUZzFxMjZXbm53UnVsclg4LVdtc3hBWnVwMTlfZ0tET2tNZGhZWTR3a095cU0?oc=5",
-          "description": "Mỹ, Pháp, Anh sẵn sàng hợp tác với Việt Nam nâng cao năng lực quốc phòng  Báo VietNamNet",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-10T22:37:00+00:00"
-        },
-        {
-          "title": "Robot hình người tỷ thí tại cơ sở SpaceX",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQkZoLXhDVWpXcE1nTnVPWmxoX0NqV3VnWHFIQURZLUFNMjVZd2FvZWJBeWhmbUNHeldlbHRrZzJLMzVtWUJQcVM2THEta1B2NmY4bUdLRVRoX2JxTTliVDVkeGpGMGpFZDNKQmJ3bjVNZ0EtTlhYMHcxV2Y0elFmcA?oc=5",
-          "description": "Robot hình người tỷ thí tại cơ sở SpaceX  VnExpress",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-11T03:00:00+00:00"
-        }
-      ],
+      "technology": [],
       "entertainment": [
         {
           "title": "Khả Như: U40 sắp đón con đầu lòng, viên mãn bên bạn trai kém 5 tuổi",
@@ -831,39 +619,39 @@
           "pub_date": "2026-12-10T22:35:00+00:00"
         },
         {
-          "title": "Song Hye Kyo công khai khen một người đàn ông: \"Anh ấy thực sự rất chính trực và có trái tim ấm áp\"",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWNURzMwVEFNeXRqaVhHcUlmUjBKQ1Rqckp2M3E5a3lZXzFwbWFhQy1QZWJhMWFNS0xpYXVUNWdXZ0VONW0wd0Zfd0czRlRqS2dJSGtTR3ZnUmM5Rlh0TkJoenlJNk1Eb0lkd2pLOVc4d3NLUDIzRnlNcXhhVlNXUFVUTkk2MU9Vd1dIc0o2VU11QTRIYWJZLXFiRTRBdXdpaElpel80MlRnUS1hZnZhUFF1LTNZaWJhbDU0SElkREZsSEdNWHJUWWdrTUVHTWFfTEhR?oc=5",
-          "description": "Song Hye Kyo công khai khen một người đàn ông: \"Anh ấy thực sự rất chính trực và có trái tim ấm áp\"  Kenh14.vnXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
+          "title": "Mỹ nhân tự nhận đẹp hơn Song Hye Kyo bại lộ nhan sắc thật",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeVRxUFQwMUJsRUZxeTk4VHRvVi00RVpibHZ0dTNwNUdzUUpackh6NmVGcXVuQ1BMU2JXMzE0aEdQdkgzRmI0VnFPQXdSRE5jX2FQQ2VUV1FwcWVYNUV3R05UVDUzRVV4NkRIOUswZEVEZUE4UGlZWGVFTnN0a3J2bFl0d2x2ckdfWEhGcjRmX0RVQ1dmN1FhaEh4ckFrN1k?oc=5",
+          "description": "Mỹ nhân tự nhận đẹp hơn Song Hye Kyo bại lộ nhan sắc thật  Kenh14.vnNhìn Kim Hee Sun leo núi, \"tắm rừng\", ôm cây giữa mùa đông mới thấy: Đôi khi muốn khỏe đẹp, hãy bước ra khỏi nhà  SOHA",
           "publisher": "Kenh14.vn",
-          "pub_date": "2026-12-11T02:24:00+00:00"
+          "pub_date": "2026-12-11T04:39:00+00:00"
         },
         {
           "title": "Vợ tỷ phú Mark Zuckerberg mang thai con thứ tư",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2NBSzFDWDVNTTZONU01YVB5eUJxSlB2MTFuSWIzZ3dHbnpKRHJGZElnTXRydE4zdXlZMDRpTUFCTzd6Nklydmo2WHZyNW1IY2JJREdiY2Y4TDg2Ym9XQ2JLUkVTcXVVcm9YVUdyZ2J5eGpKZjhZeG1PRWZ5WDlWekNuc1JLeHc?oc=5",
-          "description": "Vợ tỷ phú Mark Zuckerberg mang thai con thứ tư  ZnewsVợ chồng tỷ phú Mark Zuckerberg sắp đón con thứ tư ở tuổi ngoài 40  Báo Dân tríThủ khoa tốt nghiệp Harvard, nữ bác sĩ nhi khoa “tóm trọn” trái tim ",
+          "description": "Vợ tỷ phú Mark Zuckerberg mang thai con thứ tư  ZnewsVợ chồng tỷ phú Mark Zuckerberg sắp đón con thứ tư ở tuổi ngoài 40  Báo Dân tríTỷ phú Mark Zuckerberg sắp lên chức bố lần thứ 4: Bà xã mang thai ở ",
           "publisher": "Znews",
           "pub_date": "2026-12-11T01:55:54+00:00"
         },
         {
           "title": "'Xóm nhỏ' tập 33: Mẹ Trâm lộ đuôi cáo, bà Phẩm dằn mặt kẻ tống tiền",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGZYb2hMTDRjMk01ZVJ0M0RER1RCNDEwcHFrY1JyM0FHaWloQmhWOFN4aTU1QzFjUDNhSGV3dWVhbHN0dzlYMXNXYndXT0xpNW96WGNnQVhJLS05RWMySmJqY2N1dl8wMWVJZU1XeVI3c2QwRi1HLWI4ZnNGUVYwUnJJLTZUTHRvdDc5Rk1QQ2ZXQzVlUDZFWXlsb1ZoVEU?oc=5",
-          "description": "'Xóm nhỏ' tập 33: Mẹ Trâm lộ đuôi cáo, bà Phẩm dằn mặt kẻ tống tiền  Báo VietNamNet'Xóm nhỏ' tập 32: Ông Đô quyết giữ bí mật, bà Phẩm bật khóc đề nghị chia tay  Tin tức 24hXóm nhỏ tập 33: Bà Phẩm ra m",
+          "description": "'Xóm nhỏ' tập 33: Mẹ Trâm lộ đuôi cáo, bà Phẩm dằn mặt kẻ tống tiền  Báo VietNamNetXóm nhỏ tập 33: Bà Phẩm ra mặt bảo vệ ông Đô  Laodong.vn'Xóm nhỏ' tập 32: Ông Đô quyết giữ bí mật, bà Phẩm bật khóc đ",
           "publisher": "Báo VietNamNet",
           "pub_date": "2026-12-11T02:12:00+00:00"
         },
         {
-          "title": "Tình hình Hoa hậu Mai Phương khi sang Mỹ",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVDd5NjhZby1BX3AxNXBxQjAxTEZVeFBlcm1XUzlBZVZzWkppeF9acGlfSnNyRkU5T0FIRWxsa1hIbS1kMFN2emxXR0VLSVgyS2VlV3NHcUtpRk83aUYwSG9xU1JGbzVudUNfOVJRRDZNNTVINEJJaW9uZW1yeFQ4cFJWeFRETGJf?oc=5",
-          "description": "Tình hình Hoa hậu Mai Phương khi sang Mỹ  Kenh14.vnXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
+          "title": "Mẹ đơn thân U50 là nghệ sĩ, Phó Viện trưởng cảnh báo bạn trai đại gia miền Tây:",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMDhLaFZhYlluVzJwZjIxakhqbEdRbUNCbG1vY05zbDZ2V1EwVUlHUmFxWnA4VGhJUGRFZElDT0xiMHJuTFdfWTVzSWJSRDNFSnlCN2RFckNfU0dRc0tnRFBQNkhYc1ZRSllaZDBsV0N6N1NLeVBXamlPdmI3WTlVejFvbTBCamlOaXVzOTExb0F2ZU5hbi04QVAwTUFqTEt2Q0hGQ1ZzeEFvbndvdjQ0dXlpMm8xWXkyaEE?oc=5",
+          "description": "Mẹ đơn thân U50 là nghệ sĩ, Phó Viện trưởng cảnh báo bạn trai đại gia miền Tây:  Kenh14.vn",
           "publisher": "Kenh14.vn",
-          "pub_date": "2026-12-11T02:05:00+00:00"
+          "pub_date": "2026-12-11T03:56:00+00:00"
         },
         {
-          "title": "Sáng nay, khai mạc Ngày hội sáng tạo nội dung số Việt Nam",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcU8xdEdpeEV6YzQzU2JWdWx1NFVuc3BNdnFpYVpWdE9xbXVFbWE3eUVZNV8tM3BhQUZJeVd5WFZ0ZGIyT2s5RWlsTHdMZ2RFa09IbHM1S2ZBdEpCbEVXUlBlTGJ1WERwSTA1Rms1U3huQ1o1MTd3akxQeUc4ZTRmRWcyMkFqdDJLejBoRkdyaXZ0eDAyT0E?oc=5",
-          "description": "Sáng nay, khai mạc Ngày hội sáng tạo nội dung số Việt Nam  VnExpress'Gala Vietnam iContent Awards tôn vinh giá trị nội dung số'  VnExpressHồ Ngọc Hà và Hoàng Thùy Linh lần đầu trình diễn live hai ca k",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-11T00:30:00+00:00"
+          "title": "Đạo diễn Đỗ Thanh Hải và MC Diệp Chi lần đầu tiên cùng xuất hiện sau khi trở thành Giám đốc tại Sun Group",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMWxUNVFaSm1hc0RZX0lnV1c4RGwyaUxiQVl1eXl3QUhoeU1EWXZnZGRYTzFNQW5tUVQxSURXNC0wNzFMMmZnd2l0aHExZjk4VzRHdkNvVFotdW00bUxreHExR1RZZ0tQSFNQZHI5RzF5eVhQYy1uVmowUkhSd1ExMVdINlVxdkQ0VXFlRGthYTZsMTVRaXpNZy1CYzBhYWJsaUxiVHhheWFySDNmUEJfWTJtVFpuOUE0RXAta2xUYkhIOF9tQ0pzMTA0OV9qdlp5MFNONmNGWkhNb0hja3c?oc=5",
+          "description": "Đạo diễn Đỗ Thanh Hải và MC Diệp Chi lần đầu tiên cùng xuất hiện sau khi trở thành Giám đốc tại Sun Group  CafeFĐạo diễn Đỗ Thanh Hải lần đầu công bố vai trò mới  Báo Dân tríĐạo diễn Đỗ Thanh Hải công",
+          "publisher": "CafeF",
+          "pub_date": "2026-12-11T02:54:00+00:00"
         },
         {
           "title": "NSND Phạm Phương Thảo hát 'Cô Đôi Thượng Ngàn' với dàn nhạc giao hưởng",
@@ -873,46 +661,53 @@
           "pub_date": "2026-12-11T00:51:00+00:00"
         },
         {
-          "title": "Đạo diễn Đỗ Thanh Hải và MC Diệp Chi lần đầu tiên cùng xuất hiện sau khi trở thành Giám đốc tại Sun Group",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMWxUNVFaSm1hc0RZX0lnV1c4RGwyaUxiQVl1eXl3QUhoeU1EWXZnZGRYTzFNQW5tUVQxSURXNC0wNzFMMmZnd2l0aHExZjk4VzRHdkNvVFotdW00bUxreHExR1RZZ0tQSFNQZHI5RzF5eVhQYy1uVmowUkhSd1ExMVdINlVxdkQ0VXFlRGthYTZsMTVRaXpNZy1CYzBhYWJsaUxiVHhheWFySDNmUEJfWTJtVFpuOUE0RXAta2xUYkhIOF9tQ0pzMTA0OV9qdlp5MFNONmNGWkhNb0hja3c?oc=5",
-          "description": "Đạo diễn Đỗ Thanh Hải và MC Diệp Chi lần đầu tiên cùng xuất hiện sau khi trở thành Giám đốc tại Sun Group  CafeFĐạo diễn Đỗ Thanh Hải lần đầu chia sẻ về vai trò mới  Báo Dân tríĐầu tư vào 'sức mạnh mề",
-          "publisher": "CafeF",
-          "pub_date": "2026-12-11T02:54:00+00:00"
-        },
-        {
-          "title": "Hậu Hoàng khoe diện mạo tươi tắn, hài hước tạo dáng trước ngày bước vào phòng vô trùng điều trị",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdTY4STk4RFNORmlaSE00czlPdElvRHFPOGpuSUotb3loVU5lMkxKUjF1dS1xZnYxajdWVjQyUHpESVFZZGFfTzU2czRZVnJVUkNyd3FVTXUyYXhmYXVSZFk5eER5ODZvX3d4YXhoTFZaaGctVmVXTGtxNTBWd3FzN3N5VUM2SmRUSmpHTm9oVUJkb3k1eHQ0OWM3enR3UVZOOVBkZG11YVREbVV2cUpjODNJRjg5bjNlaHIydmJkOENrUUJZQnprNHpLNmV1WXI2b1E?oc=5",
-          "description": "Hậu Hoàng khoe diện mạo tươi tắn, hài hước tạo dáng trước ngày bước vào phòng vô trùng điều trị  Docnhanh.vnTình hình Hậu Hoàng khi điều trị ung thư máu tuổi 31, xúc động nhắc về mẹ  Báo Dân tríHậu Ho",
-          "publisher": "Docnhanh.vn",
-          "pub_date": "2026-12-11T01:10:00+00:00"
-        },
-        {
-          "title": "Ban tổ chức V Concert chia sẻ chuyện cát-xê khi mời HIEUTHUHAI, Hồ Ngọc Hà, Phương Mỹ Chi",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNy02MWFLaVRpQ3MydjhoUkpoY29EQUd6Y3VKbGVYVndlOExtUTBHeTFMQTFqeXVUVmNrMlBXNVRUaGd5RkJNR2RtVlNXMWk1c0E1dG1YZWdHQVBvbjFTbVYxbEZDQjl4YUpUalFxZ21Ndzl1WmpJZ2RwaE82OGx4QWNvQlV5cWwyMDMybWFmeE5pZV81aFRvMU91OW9CM0JpWTVkWVZkNDNZcTc2R2FIT09iUHpGeWpYRDBKQ0FVRzJOVGk4TzFDczF5ampHUG5R?oc=5",
-          "description": "Ban tổ chức V Concert chia sẻ chuyện cát-xê khi mời HIEUTHUHAI, Hồ Ngọc Hà, Phương Mỹ Chi  Laodong.vnConcert miễn phí quy mô 30.000 người lần đầu tổ chức tại Vũng Tàu  VnExpressVTV nói về cát-xê Hồ Ng",
-          "publisher": "Laodong.vn",
-          "pub_date": "2026-12-10T07:10:06+00:00"
+          "title": "Tình hình Hoa hậu Mai Phương khi sang Mỹ",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVDd5NjhZby1BX3AxNXBxQjAxTEZVeFBlcm1XUzlBZVZzWkppeF9acGlfSnNyRkU5T0FIRWxsa1hIbS1kMFN2emxXR0VLSVgyS2VlV3NHcUtpRk83aUYwSG9xU1JGbzVudUNfOVJRRDZNNTVINEJJaW9uZW1yeFQ4cFJWeFRETGJf?oc=5",
+          "description": "Tình hình Hoa hậu Mai Phương khi sang Mỹ  Kenh14.vnXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
+          "publisher": "Kenh14.vn",
+          "pub_date": "2026-12-11T02:05:00+00:00"
         },
         {
           "title": "Ngôi sao quốc tế đình đám một thời xác nhận tham gia concert Sao nhập ngũ",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ2xoM2hYekpPSDVkczlSenFlcWFJeDh6d2FWUHhCbkhZbnZUTmtBTUpKSmkyV29xLXRwMGZ4ZzBSaGV6dG8zcUFDelF0Wk9FWTZfZGFsanplM25hWjRlWGloRUlaRklhNWdCck9VRnkyeUNlc3dBeVo2SHZBOU9wUEhLV0RkdE9jOHFGQmRTcG53NWw3UEp1UUJXZVFFdWZBSktNRnBuMktPTURBTDhaOFpBT2Nwd3ZQdTB2dmhoWjA?oc=5",
-          "description": "Ngôi sao quốc tế đình đám một thời xác nhận tham gia concert Sao nhập ngũ  Tin tức 24h\"Hoàng tử tình ca\" Shayne Ward trở lại Việt Nam, góp mặt tại Sao Nhập Ngũ Concert Day 3  Hoa học tròShayne Ward - ",
+          "description": "Ngôi sao quốc tế đình đám một thời xác nhận tham gia concert Sao nhập ngũ  Tin tức 24h'Hoàng tử ballad' Shayne Ward hội ngộ khán giả Việt tại Sao nhập ngũ concert  Báo Tuổi Trẻ\"Hoàng tử tình ca\" Shayn",
           "publisher": "Tin tức 24h",
           "pub_date": "2026-12-11T02:26:00+00:00"
         },
         {
-          "title": "Chấn động phòng vé Việt: Avengers: Doomsday chưa chiếu đã kiếm 1 tỷ/tiếng, không ai cản bước nổi",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUF9hMFFRLVhjUVlpRFozTkdvbGhkdXRjSDVZWVc5N2RrcXk0aWNmZGZrVlpsZGt4VjhUdUkzUXQ3Wnh5dUFJM0RacWRhOGE2NmpOOUdmSUY5MjdoS1k0V0hKalZKVnR1VkMtekRKem53eDFJS1pUQ0w3SHAyTW1hYi1kRlhCcy1vTlVKUHlPMl96Z0JtaTdXUHpKQWdNazFtN2U0NHlic2FQRGc4VlhocDFERUhQN2dkUmExdmpTVVFCaEQ3X2IyZlJFMVRiYTQ?oc=5",
-          "description": "Chấn động phòng vé Việt: Avengers: Doomsday chưa chiếu đã kiếm 1 tỷ/tiếng, không ai cản bước nổi  Kenh14.vn5 điều nên biết trước khi xem 'Avengers: Doomsday'  VnExpressSức nóng khủng khiếp của biệt độ",
-          "publisher": "Kenh14.vn",
-          "pub_date": "2026-12-11T02:23:00+00:00"
+          "title": "5 điều nên biết trước khi xem 'Avengers: Doomsday'",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPam41bm5wa1ZJdkQ3N25lSG43QWZyZEllWFhINHAxd3hRbmJmV1JHYlNCRERnWWdKUTFhbTU3LXFVOUxUZVVxalY3bXJwM2pnV0Z4LUxEOEpLWDJ1ZEUyRXhLU01ZSGJfWW5BZVV1Wkl1Y2xMeWRrT1UxeFdIdTRGZVVuSjdHcXc1aWc?oc=5",
+          "description": "5 điều nên biết trước khi xem 'Avengers: Doomsday'  VnExpressSức nóng khủng khiếp của biệt đội siêu anh hùng, 6 phim Việt trước nguy cơ bị hất văng  Báo Tiền Phong'Thần sấm' Thor làm MC thời tiết?  Tu",
+          "publisher": "VnExpress",
+          "pub_date": "2026-12-11T03:38:12+00:00"
         },
         {
-          "title": "Thí sinh Miss Grand All Stars nói 'tổn thương' khi nhận điểm liệt",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd3BHYUVuVm1mVTV5TjZHWDE5V19ZVmdTOTg0bWZoenBkbzRsZUdTdE1sMUx0dy1RdlRWaVlZMlNGbjEweDdLbllnWnE0SEFnZmx4cEJWZkkyR01XYV9xbzFubE15RE04d21VaTRsdTlHa2thUjdjZHQxUzNVUlNod0VrUldNVzNxR2thU21CZlhaVF9uQlIyanc1NC1waWc?oc=5",
-          "description": "Thí sinh Miss Grand All Stars nói 'tổn thương' khi nhận điểm liệt  VnExpressThí sinh Miss Grand: 'Tôi tổn thương'  VnExpressLý do giám khảo MGI All Stars chấm điểm 10 cho người đẹp Thái Lan  Tin tức 2",
+          "title": "Ban tổ chức V Concert chia sẻ chuyện cát-xê khi mời HIEUTHUHAI, Hồ Ngọc Hà, Phương Mỹ Chi",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNy02MWFLaVRpQ3MydjhoUkpoY29EQUd6Y3VKbGVYVndlOExtUTBHeTFMQTFqeXVUVmNrMlBXNVRUaGd5RkJNR2RtVlNXMWk1c0E1dG1YZWdHQVBvbjFTbVYxbEZDQjl4YUpUalFxZ21Ndzl1WmpJZ2RwaE82OGx4QWNvQlV5cWwyMDMybWFmeE5pZV81aFRvMU91OW9CM0JpWTVkWVZkNDNZcTc2R2FIT09iUHpGeWpYRDBKQ0FVRzJOVGk4TzFDczF5ampHUG5R?oc=5",
+          "description": "Ban tổ chức V Concert chia sẻ chuyện cát-xê khi mời HIEUTHUHAI, Hồ Ngọc Hà, Phương Mỹ Chi  Laodong.vnConcert miễn phí quy mô 30.000 người lần đầu tổ chức tại Vũng Tàu  VnExpressV Concert 2026 lần đầu ",
+          "publisher": "Laodong.vn",
+          "pub_date": "2026-12-10T07:10:06+00:00"
+        },
+        {
+          "title": "Tài tử Huỳnh Trường Hưng dự show thời trang cùng sao Việt",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekI2SHAtLXJlWVc3YjFEeElRWVpKN2Rod1lXMDdrZkRQWkM2SFdQVlp5XzZoTVdBNFBLREQxUHVhUUk3M1lydWtFYUp3QU15TTRIMmJJNEd1OVVyY3hlV0hQcTg4N3I0STltVi1iVXpHUC1tdEdMaFM4czBVVXJKOXM4enZUZ00tenptTGlJOUdwcHRtSklj?oc=5",
+          "description": "Tài tử Huỳnh Trường Hưng dự show thời trang cùng sao Việt  VnExpressDàn người mẫu quốc tế trình diễn 48 thiết kế Việt  Báo Tiền PhongNhan sắc Hoa hậu Giáng My trên sàn diễn quốc tế  Thanh NiênBất ngờ ",
           "publisher": "VnExpress",
-          "pub_date": "2026-12-10T06:50:13+00:00"
+          "pub_date": "2026-12-11T04:44:53+00:00"
+        },
+        {
+          "title": "Lý do giám khảo MGI All Stars chấm điểm 10 cho người đẹp Thái Lan",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT0JFdlJIbHBObV9ESlREUkZrQ083OUVUdF9SY01vb0RicWFwWUtjc2Rucm1PajZldTMwN01uSkFjdlJHMlVQWmQwV0ZqNkNZdEdqQ0NKMzU2cV9QYUdiT2JRSFVzRkJXSDFPWFNLSTk1ZEVQTTcxNVBkWEhNSHRkZkllWmdDcTZ2Vlo4X2VSUVkzTmNSQUxLQzNnVjA3Y1lXcEZPX051T3J4eW1VbEE?oc=5",
+          "description": "Lý do giám khảo MGI All Stars chấm điểm 10 cho người đẹp Thái Lan  Tin tức 24hThí sinh Miss Grand: 'Tôi tổn thương'  VnExpressSo kè thành tích Hà Tâm Như, Bùi Lý Thiên Hương trước chung kết MGI All St",
+          "publisher": "Tin tức 24h",
+          "pub_date": "2026-12-11T01:01:00+00:00"
+        },
+        {
+          "title": "Phan Minh Huyền tiết lộ hậu trường đóng phim cùng Duy Hưng trong Căn nhà không có mái che",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2d3VkpkVWo2ODhnOFB3TVloQjA2V0trcnR4YXp5dHBRUVBUdjNqOWIzQVhVQmY3WUFzVTQ3dW5feldpZXhKSDRlVGxhREh6U1dVaXRHa0NMeHlLUjdyd3pGOHZwN0dmSnZ2bm9SRXlFOENETVkwZGpTWl9BU3VuY1dwMEgyZTdtZEpwaEUxUkVzcTktTUo1enZWVFFpTUttNTVYNGgtdGEzTGN5RGtYWWlXWm9qNS1FVnBMbzJBMm9uRWU5MkxPYmVzX2E0SDdWVFZQaHln?oc=5",
+          "description": "Phan Minh Huyền tiết lộ hậu trường đóng phim cùng Duy Hưng trong Căn nhà không có mái che  Tin tức 24hXem phim 'Căn nhà không mái che', ngẫm chuyện xưng hô của người Việt  Báo Tuổi TrẻHuyền Lizzie kể ",
+          "publisher": "Tin tức 24h",
+          "pub_date": "2026-12-10T01:07:17+00:00"
         },
         {
           "title": "Trung tá công an Hoàng Công trở lại phim VTV đóng trưởng phòng cảnh sát",
@@ -920,127 +715,14 @@
           "description": "Trung tá công an Hoàng Công trở lại phim VTV đóng trưởng phòng cảnh sát  Báo VietNamNetDàn diễn viên giờ vàng lênh đênh trên biển  CafeF'Mặt trời không lặn', 'Tình khúc bản Gió' có chiến sĩ đặc công, ",
           "publisher": "Báo VietNamNet",
           "pub_date": "2026-12-10T22:38:00+00:00"
-        },
-        {
-          "title": "Những quán phở 100.000 đồng hút khách ở Hà Nội",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVGF5YUU3X3hGSGpOeUFVdGlUa1RxQVlEMXVlUzdQNExDNnVkTUM5ckotcU1KQ2UyMk9rOHlidDkwQ0toQkYwWGVZREc3akNza3FiRzJ4Zlp5ajlOWlpHNGo0SkJDSE5jdHV3Uzl2TjB3TFFaOTNTNEprZ09qZFQ2Sl9CU3BXVzBS?oc=5",
-          "description": "Những quán phở 100.000 đồng hút khách ở Hà Nội  VnExpressQuán phở đông khách nhờ món bò viên trứng muối và ông chủ vui tính  VnExpress5 quán phở đông khách nhất nhì Hà Nội: Có quán xếp hàng từ 4h sáng",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-11T01:14:27+00:00"
         }
       ],
-      "sports": [
-        {
-          "title": "Đá hơn người suốt 70 phút, CLB CAHN vẫn không thắng được đại diện Campuchia",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTkphWmJVTjJaTnRTY1J4MXdrSk9hUzlQYTdCWmV3RjVFYVZJeWVlTFRvanNQRkZHZUJVM0hqRGp5d2t1b2prYWRqNEw5RWdsMFV0YTM4V29uVjZ6X1h3MHlQSXlPanEzTWpXZy16UFg5WlZnZHNrM2FfRnJpdmZOdldBUU5BOXpOOU8wTFZHek9lR2gzWGt5alg2aVg4Y0hTTGlxUEJEaWNrYXdlNFFUeENIdGZpbW1FZmc?oc=5",
-          "description": "Đá hơn người suốt 70 phút, CLB CAHN vẫn không thắng được đại diện Campuchia  Thanh NiênĐội mạnh nhất Việt Nam suýt thua 10 cầu thủ CLB Campuchia  ZnewsHLV Polking chia sẻ sau trận hòa Svay Rieng: 'Như",
-          "publisher": "Thanh Niên",
-          "pub_date": "2026-12-11T04:10:35+00:00"
-        },
-        {
-          "title": "Lịch trực tiếp vòng 11 V-League: Nóng ở Hàng Đẫy",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjktSVNuTlBRY3F3TjBVbDlKVWwyZzczMThmU2NUR1lHN0o0N3JyTXFBV1BfYU5KN3ZmWFN4OEhhWWZpQlJFYnZYTTN3ZW5rU1g0Q0VTdDBxRnVOZHA1ZDZvR1RHR0dxLWF3Y05BQzlDcmFqZWZhSkFacXpBY1RDejVzRTNUUzhQVUVrT1dkaEhvekE?oc=5",
-          "description": "Lịch trực tiếp vòng 11 V-League: Nóng ở Hàng Đẫy  Báo Tuổi TrẻNhận định Thể Công Viettel vs Hà Nội FC, 19h15 ngày 11/12: Tình cảnh đối nghịch  Báo Tiền PhongLịch thi đấu bóng đá mới nhất hôm nay ngày ",
-          "publisher": "Báo Tuổi Trẻ",
-          "pub_date": "2026-12-10T23:00:00+00:00"
-        },
-        {
-          "title": "U17 World Cup lần đầu chứng kiến điều đặc biệt trong lịch sử",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWHhWdmFLbmxscUFkbTh0QUhYTkRUSnJVRE50YUZKczRGQXdRR2ZBaXdTWHBWX3hSRDhHNEh4dm96NGNSWlNzeno4ZDZFTmVYWkRRdzdSZlZkM3gxaUtRODIxTWdMTjk0QlZiTHhIbER5dE1WZGU1aVhBVndmRXpRTFJaMDVUdVlIR1ZfaDFXV25FQWg4cjBKb2JOMlRIYVBwXzAzSEV1WndkNHVPUEZDQ0l2UQ?oc=5",
-          "description": "U17 World Cup lần đầu chứng kiến điều đặc biệt trong lịch sử  Báo Dân tríU17 World Cup sắp có tân vương  VnExpressU.17 Ý thắng đậm Pháp, lần đầu vào chung kết U.17 World Cup: Đấu Tây Ban Nha  Thanh Ni",
-          "publisher": "Báo Dân trí",
-          "pub_date": "2026-12-11T03:13:00+00:00"
-        },
-        {
-          "title": "Tin bóng đá Arsenal",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSm1CTXViWVFyOUFpT05XOXBNb3hTOFlTMllDbkRrZTY5NWsydGdHZ2VocmhTUmp0TGVQTVhUc1RSTmxndkdFZFlnaXRyV0oydDh1bW1pOFNRYjhzTVIwZjVyak5kWXd4dEFLWDdzV0dLeHdVR1N5UDVZbUtqbTNtRmNqRUNpamRIUDZ6NVFR?oc=5",
-          "description": "Tin bóng đá Arsenal  Báo VietNamNetRicharlison muốn gia nhập MU để cứu Pochettino  ZnewsPochettino cân nhắc đưa Richarlison về Man United  Laodong.vnTottenham tranh tiền đạo 84 triệu bảng với MU của P",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-10T23:31:00+00:00"
-        },
-        {
-          "title": "Bảng xếp hạng huy chương Đại hội Thể thao toàn quốc ngày 10-12: Đoàn TP.HCM băng băng về đích",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSmc1Xy14VVZkZlMwZy1oMXB6WkhnZDVncWFiajNwWndqekVhbzBLR1NsUmxOSE5qZjcyRXNlWXpZZ05CbzRpdXF3WUlWTGNwWlQxamYwT1YxeW1MQzk4RTl4TXczX2NSb2ZNSmhBcFJuekMwX1EtU1NvVGFWNFNTMVFFeW9aclhzMXZXdHc1b0hZZzJwLS1KdTk2T0FGdGJqVE1sNmdpWUZLVzRHdlR3bm85SlNFcGRGRGVhWmdkeGp4NThuVVl4Rmd3bEg?oc=5",
-          "description": "Bảng xếp hạng huy chương Đại hội Thể thao toàn quốc ngày 10-12: Đoàn TP.HCM băng băng về đích  Báo Tuổi TrẻTalkshow Đại hội Thể thao toàn quốc 2026: TP.HCM để lại nhiều dấu ấn tích cực  Báo Tuổi TrẻTu",
-          "publisher": "Báo Tuổi Trẻ",
-          "pub_date": "2026-12-10T22:00:00+00:00"
-        },
-        {
-          "title": "MU: Công cuộc tìm kiếm ‘kiến trúc sư trưởng’ bắt đầu!",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN2NFTHM0c0xTQU5wTnJWSGVYenA5RjlVaGYtWXJKeWoySVgyZFVSalQxM3VKcnBBWGJYN1JyeEtXQWlRZF9ZVUIzZFBaV3Vpb0ZlakJZaWhxaTdna0k2SGkyTS1RWkUxM2YzZXFIRERFN0hidEV4bnVsWDVBN19QZGJaLTZrRWxGTUNRLVFMdE45UDY1ZGFNX2J6TXVMRk55cnI2Rg?oc=5",
-          "description": "MU: Công cuộc tìm kiếm ‘kiến trúc sư trưởng’ bắt đầu!  Tạp chí Bóng đáMU muốn người quen của Pochettino thay Wilcox, tái hiện thời hoàng kim của Tottenham  Tin tức 24hMU khó trao ghế giám đốc bóng đá ",
-          "publisher": "Tạp chí Bóng đá",
-          "pub_date": "2026-12-11T00:35:16+00:00"
-        },
-        {
-          "title": "'Độc lạ' Olaha Mạnh Đức, cầu thủ nhập tịch... cầu xin để được ra sân",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdmRwUGx0NUlwWm03eVpKbzdMRjRCUnRuV21TOXVYRThXSW9vd2tBbkplLUtya2puY2dka0hTaGJvYW5jdTNxekVKLU9DYklXcE04bXN3RElqdHE4dk1XTDdZY1k2RDVKMUppajcxUmR1TmkwenQtZWprZlZLbHd6d2FxLUo4UUJVTzFPR0E3UE05OGtVN045ZzVYYzVKOUxJeW92TXIyVjh1R3FTVlE?oc=5",
-          "description": "'Độc lạ' Olaha Mạnh Đức, cầu thủ nhập tịch... cầu xin để được ra sân  Tạp chí Bóng đá",
-          "publisher": "Tạp chí Bóng đá",
-          "pub_date": "2026-12-11T03:29:11+00:00"
-        },
-        {
-          "title": "Việt Nam nhận suất đặc cách tại cúp châu Á: Tấm vé được quyết định ra sao?",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjZMUXRMN1A1VkVzV190SWhRQ0ZNa2ZKSUVDbk05aWE2c2pkWnFBSDJuWWNyQTRNTHJaZklvc0w2SE04LVlhd2RCODJucjJBdVFyZFNlOFBRa3RxVjV2dkFvRmFXUWV3UHZqVkhVWkFocVFOX3BDM3JjdklzdUZRcTNQMlhGQmJJY3I5UHk2LTZBem4wUlphN0kxY21oazhhRV91OTRZdUZ1bVQ3bVM3OXpfcw?oc=5",
-          "description": "Việt Nam nhận suất đặc cách tại cúp châu Á: Tấm vé được quyết định ra sao?  Kenh14.vn",
-          "publisher": "Kenh14.vn",
-          "pub_date": "2026-12-11T01:02:00+00:00"
-        },
-        {
-          "title": "Arsenal sa sút toàn diện, HLV Arteta trăm mối tơ vò",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGlIbXBKV0VVVl83WVgtZy13WVNCZTJlSVJYQUxRaVZCLXVPMlRhS2wwcFB4ZlZYVmt3TDU0ZHVtS252R0Y3TmNJSUFQN0F6bXBYaVQyS0hyRDJYTFJUd3ZNdjZ2Vy1VWjZjSUR2bC1LZHVhNTdFaldfb1ZmOFJBRE9vS09QUkdGeklvclRHVjJ4cFlna0xlQ2RIaXNyWWM?oc=5",
-          "description": "Arsenal sa sút toàn diện, HLV Arteta trăm mối tơ vò  Tin tức 24hMbappe phá kỷ lục của cả Messi lẫn Ronaldo  VnExpressMourinho nói gì với cầu thủ Real Madrid sau 45 phút hủy diệt Arsenal?  ZnewsBí mật ",
-          "publisher": "Tin tức 24h",
-          "pub_date": "2026-12-11T03:06:23+00:00"
-        },
-        {
-          "title": "Dàn hotgirl bóng chuyền hội tụ ở chung kết Hà Nội vs Quân đội",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcnRmYU5vaVNIelFlMkVqcmw2azg5OXI5ZWp4Zzg2U2lGT19nQ2dOc1hTcDZBdjZrWTFueTNNX2ZHTS1xeGVlMXpaVGF6ZFVDdW5OcV8tSHZXNTJETU9vOWc2Y3dtQ3g2X2hWSHQ2Z1dYWmxCVmZvVk5HQS1lUVQxRm5UQ1NVWmVBUlgxY3BESFZWVEhTbGV3dVJoWlE?oc=5",
-          "description": "Dàn hotgirl bóng chuyền hội tụ ở chung kết Hà Nội vs Quân đội  Báo VietNamNetXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-11T01:29:00+00:00"
-        },
-        {
-          "title": "Trần Quyết Chiến tung nước rút ngoạn mục, vẫn thua tiếc nuối trước số 1 thế giới Cho Myung-woo",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVG04YllnYjU3dXFCZUI1XzAwdnJNdmowU005Zm9YajJaV3FKYTF3SWR6TFprSVBXNmh3S0wzQWxBcHpqVTctS1kyRzR4ZWNNQ21ibENHWXMyQjZtX3M4NW5GY3FIdUtMOVBWV21OaTJBWnBVOE1nQnpoZllFZzJ0ZUZVRUxCOFZQT18zS1NHR29LcGJ5ekRIOVFWSVZaak5ndzVyVUU0Nm9VRkJsZlVzSXFjNGtJM3M0dHNKZUM4OXp4Y0NYMmg1bVdvWUhNNTZSbGc?oc=5",
-          "description": "Trần Quyết Chiến tung nước rút ngoạn mục, vẫn thua tiếc nuối trước số 1 thế giới Cho Myung-woo  Thanh NiênTrần Quyết Chiến ngược dòng thắng kịch tính tại World Cup Hurghada 2026  Laodong.vnHồng Thái v",
-          "publisher": "Thanh Niên",
-          "pub_date": "2026-12-10T14:04:00+00:00"
-        },
-        {
-          "title": "Vua cờ Sindarov và giấc mơ dang dở của em trai",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdjhmbDBhMFh0c2t0SFo4aHpkM3dKMkxKVWdJdlJGTHZiOWl6d2YwbFlOREdqNVY1aW1aZnF2elBkYWtKeS1NN01GdEFxa0cxUV9uc1JWSVB5bUNDWVhWLWxSZ1ZTU0tSM25MaXNvVnIxMmR4UnB1MnBPbi1XZ0w5bW01ei0xbHl0?oc=5",
-          "description": "Vua cờ Sindarov và giấc mơ dang dở của em trai  VnExpressWorld Chess Championship 2026: Quà sinh nhật trước ngưỡng lịch sử của Javokhir Sindarov  thethaovanhoa.vnJavokhir Sindarov đăng quang ngôi vô đ",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-11T04:11:45+00:00"
-        },
-        {
-          "title": "Chuyến tàu mang tên Arsenal đã lỡ hẹn với Vinicius",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVmFRMXRHZmlPQlp6cHQ3amZ2dXBWb01RYWg1R3FaN3lGZ3BjcmoxVVFkYlotUUtiVzV5X3N6WnRUa1NjY0tBdmpIVnpjR084T3J1bnNtTGlMcXhvVWl4cnhud0daeE9yOG10eXlKT0dpTTlxYWN3Mm1ra2dpX3NmYVhNVjRjUVlEdkRNQXFR?oc=5",
-          "description": "Chuyến tàu mang tên Arsenal đã lỡ hẹn với Vinicius  bongda.com.vnReal định đoạt tương lai Vinicius  ZnewsKhi HLV Mourinho 'thoát khỏi' Vinicius, Real Madrid được giải phóng  Báo Tuổi TrẻReal Madrid bá",
-          "publisher": "bongda.com.vn",
-          "pub_date": "2026-12-11T00:21:39+00:00"
-        },
-        {
-          "title": "Đội mạnh nhất Việt Nam suýt thua 10 cầu thủ Campuchia",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFpad2pLZUdNdjR6Ulpmb3NLaEx2VEtxNWRjWjNKajF3aUlCRFdPMktJdnNfQXQ0c2tjSkV6bTA4Unp5YXZTVU5xM192R0NxNTBXVmNfdnlUMC1XR1VtMXVFalNHWE80azFFekQ2bmc2Z0VDZ2ZSUkVDYjZoV2h6eVk3ZmstVWVHdmlnVUtaX1o?oc=5",
-          "description": "Đội mạnh nhất Việt Nam suýt thua 10 cầu thủ Campuchia  Znewslịch thi đấu bóng đá sea games việt nam vs campuchia - Ứng dụng trên Google Play  BenhVien108trận bóng đá giao hữu việt nam hôm nay  BenhVie",
-          "publisher": "Znews",
-          "pub_date": "2026-12-10T23:54:13+00:00"
-        },
-        {
-          "title": "PSG và MU đến Việt Nam: Đừng chỉ nhìn vào một trận cầu triệu đô!",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcjZZc0R0YmFOVV9NWVkySFdRVUQ4dU55OUdQQnhQa0FQRm00aEpEakZGbVJKcjNZNlc5MkhqbGZwNHd6Y2k5VGZsU1Y4UDRYeGZscno1Y05QUXdsOXVseWVabDRXSTQ5UE5acy1uN1RMdzZ4alBHUVlVOFVZM0pDbUl0UG9WVjhTQXdnaDZTZVhUWHNuMk5HMmZuclkwYTE5WmxpR1NrSDlMNU10YnRtZnBsMXBISVo3?oc=5",
-          "description": "PSG và MU đến Việt Nam: Đừng chỉ nhìn vào một trận cầu triệu đô!  Tạp chí Bóng đáBáo Anh: Man Utd đồng ý sang Việt Nam thi đấu hè 2027  VnExpressTruyền thông thế giới phản ứng khi MU sang Việt Nam  Zn",
-          "publisher": "Tạp chí Bóng đá",
-          "pub_date": "2026-12-11T00:57:15+00:00"
-        }
-      ],
+      "sports": [],
       "health": [
         {
           "title": "Giun phổi chuột xâm nhập não bé trai",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ONk9UeFpGeHlvcFFMMmZhak1HYlhjbk9rUUZwSmx4cGtqbFdnSllvM3NodWpDMXVucm5RcVRkbkFzdHY4NXJKUHZfc0lHc3VXVk12UkJkQUx0bm1jeWpPNU1NOUNxaXFKazFGV25Mc21vT2Z5eUpVbW1rQQ?oc=5",
-          "description": "Giun phổi chuột xâm nhập não bé trai  VnExpressBé trai nguy kịch sau 1 tuần ho, khò khè  ZnewsNguy hiểm: Trẻ bị viêm não, màng não do ký sinh trùng từ chuột  VTV.vnBé trai suy hô hấp nặng, thủ phạm là",
+          "description": "Giun phổi chuột xâm nhập não bé trai  VnExpressNguy hiểm: Trẻ bị viêm não, màng não do ký sinh trùng từ chuột  VTV.vnBé trai nguy kịch sau 1 tuần ho, khò khè  ZnewsBé trai suy hô hấp nặng, thủ phạm là",
           "publisher": "VnExpress",
           "pub_date": "2026-12-11T00:12:21+00:00"
         },
@@ -1052,18 +734,18 @@
           "pub_date": "2026-12-11T01:30:34+00:00"
         },
         {
+          "title": "Bé trai hơn 6kg chào đời tại Bệnh viện Đa khoa Bình Dương",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYmJNeHpTSS1kVTIwVW8zQWJyUFUtQ0dQenotQ1czT0xBc1JWSmJTTVlNZ2JuRU8xQ3IzbWM0NXJ0UE5VOTZlM2tDRkYzTU00RU9mQ091SFV4bm1xOFVuRjZ4X0k1Q1NTUXNfR24yN0kyUVhKbXVlT3BON1B5dUc3dG51dEcwdVFBLU52WFE5X3JqVzNjSzlSY1FZckhnSFZn?oc=5",
+          "description": "Bé trai hơn 6kg chào đời tại Bệnh viện Đa khoa Bình Dương  Báo Tuổi TrẻBé trai ở TP.HCM chào đời nặng 6,15 kg  ZnewsSản phụ béo phì, đái tháo đường sinh con nặng hơn 5 kg  VnExpressBé trai nặng 6,15kg",
+          "publisher": "Báo Tuổi Trẻ",
+          "pub_date": "2026-12-11T02:49:00+00:00"
+        },
+        {
           "title": "Tay chân biến dạng sau 10 năm uống thuốc gout gia truyền mua trên mạng",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN01PMEl3LXAyV05BOWp3Z1RhYjhmbmxHVlVQRnUzSGZrYmRMZ1NxaWhaLURRcDNINnU1RXFmTVlOUGdYWnZ3dkdPSU5LbFdsTXJReUI0VDR3LUZjME5oSEd1S1IxZXRsT2QzbjhTYjdZbUVSUEdraUxYODl3Rkd2dUpHaFlMMkgtUjF1QmZVTzRHTWkybnhFS3hXQ0lKM043QUZmSGF6M3pCWWN3NlRDSw?oc=5",
           "description": "Tay chân biến dạng sau 10 năm uống thuốc gout gia truyền mua trên mạng  Kenh14.vnTự ý dùng thuốc nam, nhiều người phải nhập viện vì ngộ độc  VTV.vnSuy thận nặng vì tự uống rễ cây  VOHCảnh giác với thủ",
           "publisher": "Kenh14.vn",
           "pub_date": "2026-12-11T02:30:00+00:00"
-        },
-        {
-          "title": "Bé trai hơn 6kg chào đời tại Bệnh viện Đa khoa Bình Dương",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYmJNeHpTSS1kVTIwVW8zQWJyUFUtQ0dQenotQ1czT0xBc1JWSmJTTVlNZ2JuRU8xQ3IzbWM0NXJ0UE5VOTZlM2tDRkYzTU00RU9mQ091SFV4bm1xOFVuRjZ4X0k1Q1NTUXNfR24yN0kyUVhKbXVlT3BON1B5dUc3dG51dEcwdVFBLU52WFE5X3JqVzNjSzlSY1FZckhnSFZn?oc=5",
-          "description": "Bé trai hơn 6kg chào đời tại Bệnh viện Đa khoa Bình Dương  Báo Tuổi TrẻXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
-          "publisher": "Báo Tuổi Trẻ",
-          "pub_date": "2026-12-11T02:49:00+00:00"
         },
         {
           "title": "Mức tăng chiều cao chuẩn của trẻ theo từng độ tuổi cha mẹ cần nắm rõ",
@@ -1101,13 +783,6 @@
           "pub_date": "2026-12-10T23:02:00+00:00"
         },
         {
-          "title": "Uống thuốc huyết áp: 4 lầm tưởng nguy hiểm",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU3djeU9IUUZ5MFAyWG5ZN0l5cVhmZm5faWtlN2RYWGxiVV9MSWFLQk5LekdURHNBNllrRy1EbUJGRnVES25rY0FXWmwzVjc2Snlkb0dQWThhaFlIMWpUOXE3b1VCS0FDbkJOeklhNDZBZFNRYmZiT1VBaDZoSlN6UFlKT1JCaXF5NWEwdURR?oc=5",
-          "description": "Uống thuốc huyết áp: 4 lầm tưởng nguy hiểm  Thanh NiênXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
-          "publisher": "Thanh Niên",
-          "pub_date": "2026-12-09T09:35:00+00:00"
-        },
-        {
           "title": "Thực trạng bệnh nhân HIV giấu thuốc, bỏ tái khám vì sợ bị kỳ thị, mất việc",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWERpTzFyX3h1UVZCZ3ZQRHdYRXdFeW5PaXlHSDdFanNkczdxVUEwRm1MWmZxYU13SkpOelozVl9mbFdfUWpZb2FiZTBaanR4QUpKbFpscTRZM2lFdXd3WGM5UEQwdXc4QlRIdTRXWTEzQ2pORXBZanlTbTNSejB1cHcyRDYzQ1NMc0ZhaGdoSXNncEUxRjdQMGhmdVlKcnNOVkNmZlRkUUY1N1dBZm12MzN1blhRY0Jvd0ZJbm9iSVdmU1U?oc=5",
           "description": "Thực trạng bệnh nhân HIV giấu thuốc, bỏ tái khám vì sợ bị kỳ thị, mất việc  Báo Dân trí“HEART ON - BRAIN ON”: Nâng cao nhận thức phòng, chống HIV/AIDS từ góc nhìn văn minh của người trẻ  Giải Trí Văn ",
@@ -1115,18 +790,11 @@
           "pub_date": "2026-12-11T00:24:32+00:00"
         },
         {
-          "title": "Nhiều người trẻ đột quỵ nhập viện, bác sĩ cảnh báo nguy cơ khi trời chuyển lạnh",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjZxdXVPNUd2NzNwdFROYUw0MHdZaFNhdXVNektVYmtIRGM2MU1NTnFMOWNyTTJvODJpSW8zbmFQNmdvSFl4NzQteS1pZTh1WXlvS0dsSXNLeXVxdHUyWFRSb3luSjlsWl8tTENBR0M1MlAwT2tuTWZ0SndqaGtJNW1lTkZoZ2pDN18tejdmemNlS3VDTngwWXQ3Mk9uVXZZOHd5UDFiVWRTdVdPeHFlVXRkNU9FamlYT0tSMkhvaGZfNWxSWWc?oc=5",
-          "description": "Nhiều người trẻ đột quỵ nhập viện, bác sĩ cảnh báo nguy cơ khi trời chuyển lạnh  Tin tức 24hTin mới y tế ngày 11/12: Cảnh giác với nguy cơ đột quỵ do tăng huyết áp trong mùa lạnh  Baodautu.vnBác sĩ ch",
-          "publisher": "Tin tức 24h",
-          "pub_date": "2026-12-10T03:01:46+00:00"
-        },
-        {
-          "title": "Vợ chồng lần lượt mắc ung thư trong 6 tháng, bác sĩ lưu ý 1 thói quen",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVG14MmVrZDZUelJpSHNKdlhsZUJzR05IdHN2UkR4M0E4TEZGWFdId3ZjSE1pRkRSckhtM3JVMzN4SktVbV9xb0F4U1dEVWt6cXB4dzN2VzhHRXFKMi1SYkxmNGt6S20ydXBQTEZFSTNmT21rWWNXbHlRQnI1aVFkOUZuMUIxTmtyaEZFVkdERDVlSTVyUVZYWVVrUTJXWGRsX1JDMA?oc=5",
-          "description": "Vợ chồng lần lượt mắc ung thư trong 6 tháng, bác sĩ lưu ý 1 thói quen  Znews",
-          "publisher": "Znews",
-          "pub_date": "2026-12-10T23:00:19+00:00"
+          "title": "Bác sĩ chỉ cách phòng ngừa đột quỵ cho người tăng huyết áp mùa lạnh",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdHlDZTlraWYtSllFd1phRjJXSm1ITlU5Sk5CQXRLVlRaNmpVUXlfM0xBT204emVNMmZpXzA3ZmNDYmNtZWY4eVFVWlk1dWdQSXliQ21jUXFhR1dzWFNDdG9acUxIenBZS3VudkMtMEt5TjJkMWJnSGlRY2FNX3NxekhPM3M2ZzNObXF6bWJncmtXeFo1Rjl6Yjh6UlozUWQ3SWhteUZnZ3lLcEU?oc=5",
+          "description": "Bác sĩ chỉ cách phòng ngừa đột quỵ cho người tăng huyết áp mùa lạnh  Laodong.vnTin mới y tế ngày 11/12: Cảnh giác với nguy cơ đột quỵ do tăng huyết áp trong mùa lạnh  Baodautu.vnGiảm đột ngột 10 độ C,",
+          "publisher": "Laodong.vn",
+          "pub_date": "2026-12-10T09:17:16+00:00"
         },
         {
           "title": "Coi thường vết chuột cắn, thanh niên bị vi khuẩn ăn sâu vào cơ thể",
@@ -1136,11 +804,25 @@
           "pub_date": "2026-12-09T06:42:36+00:00"
         },
         {
+          "title": "Vợ chồng lần lượt mắc ung thư trong 6 tháng, bác sĩ lưu ý 1 thói quen",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVG14MmVrZDZUelJpSHNKdlhsZUJzR05IdHN2UkR4M0E4TEZGWFdId3ZjSE1pRkRSckhtM3JVMzN4SktVbV9xb0F4U1dEVWt6cXB4dzN2VzhHRXFKMi1SYkxmNGt6S20ydXBQTEZFSTNmT21rWWNXbHlRQnI1aVFkOUZuMUIxTmtyaEZFVkdERDVlSTVyUVZYWVVrUTJXWGRsX1JDMA?oc=5",
+          "description": "Vợ chồng lần lượt mắc ung thư trong 6 tháng, bác sĩ lưu ý 1 thói quen  Znews",
+          "publisher": "Znews",
+          "pub_date": "2026-12-10T23:00:19+00:00"
+        },
+        {
           "title": "Giám đốc Bệnh viện K chỉ rõ 3 lý do khiến số ca ung thư gia tăng",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTE1MUXFMaU9jRFIxeE53Um1lS2paUHhvV3hteEl6ZmtOYWNfTV81UXQ1UHhMdXhJUGRFM3U0akZTVEZuRHdsdFh4eGljczk3NVp6QmlBTHFONE5KUUFXdnd6cnJMYnY4cHVSMnVzazUxTWRuMDFoTk9hbmhGSWtBV3dLWVZQVWRkQWpCeDJSVlE2S0pSYW5PNVFPOWdFOHlFcWFIVnVMbUdRTnc?oc=5",
           "description": "Giám đốc Bệnh viện K chỉ rõ 3 lý do khiến số ca ung thư gia tăng  Docnhanh.vnXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
           "publisher": "Docnhanh.vn",
           "pub_date": "2026-12-10T00:36:00+00:00"
+        },
+        {
+          "title": "Nhóm máu dễ bị ký sinh trùng tấn công",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGOEJ2emZKbzA2ajZCbm9HQWNFUjF3eGNDYUQ5aWFSSDNXMlktU1I2cER0bVp3Rkt1RlpIUGVtTVVqRzFiUTlQVHAydm9saTkwMWRxZXRocGdFUzdjZWhndDFGemFvT0FoSU5pZ2JGRDM0TS1SYjlYMlhhOA?oc=5",
+          "description": "Nhóm máu dễ bị ký sinh trùng tấn công  Znews",
+          "publisher": "Znews",
+          "pub_date": "2026-12-11T01:00:50+00:00"
         }
       ]
     },
