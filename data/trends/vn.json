@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T05:01:39.093049+00:00",
+  "fetched_at": "2026-12-13T06:01:34.965250+00:00",
   "data": {
     "country_code": "vn",
     "country_name": "베트남",
@@ -7,8 +7,31 @@
     "google_trends": [
       {
         "rank": 1,
+        "keyword": "quốc cường",
+        "traffic": "100+",
+        "pub_date": "2026-12-13T05:30:00+00:00",
+        "articles": [
+          {
+            "title": "Quốc Cường: Tôi không bỏ vai là nhờ Tăng Thanh Hà",
+            "url": "https://thanhnien.vn/quoc-cuong-toi-khong-bo-vai-la-nho-tang-thanh-ha-185261212201033162.htm",
+            "source": "Thanh Niên"
+          },
+          {
+            "title": "Mỹ nam 7X xuất hiện với bộ dạng lạ lẫm, tiết lộ cuộc gọi từ Tăng Thanh Hà",
+            "url": "https://vietnamnet.vn/my-nam-7x-xuat-hien-voi-bo-dang-la-lam-tiet-lo-cuoc-goi-tu-tang-thanh-ha-2584629.html",
+            "source": "Báo VietNamNet"
+          },
+          {
+            "title": "Diễn viên Quốc Cường từng tắt điện thoại 10 ngày, xin bỏ vai \"Một Giữa Vạn Người\"",
+            "url": "https://hoahoctro.tienphong.vn/dien-vien-quoc-cuong-tung-tat-dien-thoai-10-ngay-xin-bo-vai-mot-giua-van-nguoi-post1902547.tpo",
+            "source": "Hoa học trò"
+          }
+        ]
+      },
+      {
+        "rank": 2,
         "keyword": "nội bài",
-        "traffic": "500+",
+        "traffic": "2000+",
         "pub_date": "2026-12-13T04:30:00+00:00",
         "articles": [
           {
@@ -29,7 +52,14 @@
         ]
       },
       {
-        "rank": 2,
+        "rank": 3,
+        "keyword": "kelsey grammer",
+        "traffic": "500+",
+        "pub_date": "2026-12-13T04:30:00+00:00",
+        "articles": []
+      },
+      {
+        "rank": 4,
         "keyword": "câu lạc bộ bóng đá brentford",
         "traffic": "5000+",
         "pub_date": "2026-12-13T04:30:00+00:00",
@@ -40,8 +70,8 @@
             "source": "Znews"
           },
           {
-            "title": "Brentford bám đuổi nhóm đầu, Fulham chênh vênh ở vị trí thứ 16",
-            "url": "https://baonghean.vn/brentford-bam-duoi-nhom-dau-fulham-chenh-venh-o-vi-tri-thu-16-10357817.html",
+            "title": "Trực tiếp Fulham vs Brentford: Đội hình xuất phát",
+            "url": "https://baonghean.vn/truc-tiep-fulham-vs-brentford-doi-hinh-xuat-phat-10357817.html",
             "source": "Báo Nghệ An"
           },
           {
@@ -52,23 +82,9 @@
         ]
       },
       {
-        "rank": 3,
-        "keyword": "kelsey grammer",
-        "traffic": "100+",
-        "pub_date": "2026-12-13T04:30:00+00:00",
-        "articles": []
-      },
-      {
-        "rank": 4,
-        "keyword": "charles oliveira",
-        "traffic": "100+",
-        "pub_date": "2026-12-13T04:20:00+00:00",
-        "articles": []
-      },
-      {
         "rank": 5,
         "keyword": "marinos đấu với v-varen nagasaki",
-        "traffic": "100+",
+        "traffic": "200+",
         "pub_date": "2026-12-13T04:20:00+00:00",
         "articles": [
           {
@@ -90,8 +106,45 @@
       },
       {
         "rank": 6,
-        "keyword": "vân sơ lênh",
+        "keyword": "alex pereira",
+        "traffic": "200+",
+        "pub_date": "2026-12-13T04:10:00+00:00",
+        "articles": []
+      },
+      {
+        "rank": 7,
+        "keyword": "dmitry anatolyevich medvedev",
         "traffic": "100+",
+        "pub_date": "2026-12-13T04:10:00+00:00",
+        "articles": [
+          {
+            "title": "Ông Medvedev khen ngợi Tổng thống Trump 'có mong muốn giải quyết xung đột Nga - Ukraine'",
+            "url": "https://tuoitre.vn/ong-medvedev-khen-ngoi-tong-thong-trump-co-mong-muon-giai-quyet-xung-dot-nga-ukraine-100261212081435856.htm",
+            "source": "Báo Tuổi Trẻ"
+          },
+          {
+            "title": "Ukraine, Mỹ và châu Âu thống nhất lập trường đàm phán, Nga lên tiếng",
+            "url": "https://dantri.com.vn/the-gioi/ukraine-my-va-chau-au-thong-nhat-lap-truong-dam-phan-nga-len-tieng-20261210061216214.htm",
+            "source": "Báo Dân trí"
+          },
+          {
+            "title": "Ông Medvedev tiết lộ điều kiện nối lại quan hệ Nga - EU",
+            "url": "https://vov.vn/the-gioi/ong-medvedev-tiet-lo-dieu-kien-noi-lai-quan-he-nga-eu-post1357918.vov",
+            "source": "VOV.VN"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "keyword": "cuba",
+        "traffic": "100+",
+        "pub_date": "2026-12-13T04:10:00+00:00",
+        "articles": []
+      },
+      {
+        "rank": 9,
+        "keyword": "vân sơ lênh",
+        "traffic": "200+",
         "pub_date": "2026-12-13T04:00:00+00:00",
         "articles": [
           {
@@ -112,9 +165,9 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 10,
         "keyword": "vietlott",
-        "traffic": "200+",
+        "traffic": "500+",
         "pub_date": "2026-12-13T03:50:00+00:00",
         "articles": [
           {
@@ -128,51 +181,8 @@
             "source": "CafeF"
           },
           {
-            "title": "Kết quả xổ số Vietlott ngày 12/12/2026",
-            "url": "https://antt.nguoiduatin.vn/ket-qua-xo-so-vietlott-ngay-12-12-2026-205261212110023724.htm",
-            "source": "An ninh Tiền tệ"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "keyword": "gsw",
-        "traffic": "100+",
-        "pub_date": "2026-12-13T03:50:00+00:00",
-        "articles": []
-      },
-      {
-        "rank": 9,
-        "keyword": "phạm nhật vượng",
-        "traffic": "500+",
-        "pub_date": "2026-12-13T03:40:00+00:00",
-        "articles": [
-          {
-            "title": "Diễn biến mới về cơ cấu cổ đông tại GSM VN Holding",
-            "url": "https://tuoitre.vn/dien-bien-moi-ve-co-cau-co-dong-tai-gsm-vn-holding-10026121111062323.htm",
-            "source": "Báo Tuổi Trẻ"
-          },
-          {
-            "title": "Công ty ở Hong Kong sở hữu 45% GSM VN Holding",
-            "url": "https://www.bbc.com/vietnamese/articles/cm742yg1zp49o",
-            "source": "BBC"
-          },
-          {
-            "title": "GSM VN Holding và VinEnergo Holding cùng ghi nhận 45% vốn ngoại từ hai pháp nhân Hồng Kông",
-            "url": "https://doanhnhan.baophapluat.vn/gsm-vn-holding-va-vinenergo-holding-cung-ghi-nhan-45-von-ngoai-tu-hai-phap-nhan-hong-kong.html",
-            "source": "Báo Pháp Luật Việt Nam"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "keyword": "hứa minh đạt",
-        "traffic": "200+",
-        "pub_date": "2026-12-13T03:40:00+00:00",
-        "articles": [
-          {
-            "title": "Hứa Minh Đạt ở tuổi 44",
-            "url": "https://thanhnien.vn/hua-minh-dat-o-tuoi-44-185261212212421486.htm",
+            "title": "Kết quả xổ số Vietlott Mega 6/45 tối 9.12, giải độc đắc cộng dồn 41,5 tỉ đồng",
+            "url": "https://thanhnien.vn/ket-qua-xo-so-vietlott-mega-6-45-toi-912-giai-doc-dac-cong-don-415-ti-dong-185261209191459017.htm",
             "source": "Thanh Niên"
           }
         ]
@@ -186,8 +196,8 @@
         "channel": "Sơn Tùng M-TP Official",
         "thumbnail": "https://i.ytimg.com/vi/KIvToUOc2Tc/mqdefault.jpg",
         "published_at": "2026-12-03T13:00:06Z",
-        "view_count": 9908737,
-        "like_count": 306921
+        "view_count": 9927263,
+        "like_count": 307021
       },
       {
         "rank": 2,
@@ -196,8 +206,8 @@
         "channel": "Xin Chào Thứ Bảy",
         "thumbnail": "https://i.ytimg.com/vi/QhbL5TwhEPI/mqdefault.jpg",
         "published_at": "2026-12-08T10:08:40Z",
-        "view_count": 607319,
-        "like_count": 2888
+        "view_count": 610886,
+        "like_count": 2889
       },
       {
         "rank": 3,
@@ -206,8 +216,8 @@
         "channel": "Liên Quân Mobile eSports-Garena",
         "thumbnail": "https://i.ytimg.com/vi/T5d0iZmLVhU/mqdefault.jpg",
         "published_at": "2026-12-10T18:17:32Z",
-        "view_count": 2204384,
-        "like_count": 5165
+        "view_count": 2204734,
+        "like_count": 5166
       },
       {
         "rank": 4,
@@ -216,8 +226,8 @@
         "channel": "Ca- Nhạc sĩ Ánh Như",
         "thumbnail": "https://i.ytimg.com/vi/FgVyF-OdZVg/mqdefault.jpg",
         "published_at": "2026-12-02T11:30:09Z",
-        "view_count": 2439131,
-        "like_count": 873
+        "view_count": 2469347,
+        "like_count": 876
       },
       {
         "rank": 5,
@@ -226,8 +236,8 @@
         "channel": "Toga TV",
         "thumbnail": "https://i.ytimg.com/vi/_cnhfqfjrl0/mqdefault.jpg",
         "published_at": "2026-12-08T10:30:11Z",
-        "view_count": 1162815,
-        "like_count": 4847
+        "view_count": 1173379,
+        "like_count": 4874
       },
       {
         "rank": 6,
@@ -236,8 +246,8 @@
         "channel": "Ness Remix",
         "thumbnail": "https://i.ytimg.com/vi/VVXMWvwnN9o/mqdefault.jpg",
         "published_at": "2026-12-11T00:00:37Z",
-        "view_count": 545624,
-        "like_count": 1403
+        "view_count": 566841,
+        "like_count": 1428
       },
       {
         "rank": 7,
@@ -246,8 +256,8 @@
         "channel": "MixiGaming",
         "thumbnail": "https://i.ytimg.com/vi/92P891H8ikc/mqdefault.jpg",
         "published_at": "2026-12-09T13:00:33Z",
-        "view_count": 634805,
-        "like_count": 4316
+        "view_count": 638998,
+        "like_count": 4356
       },
       {
         "rank": 8,
@@ -256,8 +266,8 @@
         "channel": "Quốc Thiên Official",
         "thumbnail": "https://i.ytimg.com/vi/v3U6zKeRJf8/mqdefault.jpg",
         "published_at": "2026-12-04T13:00:00Z",
-        "view_count": 1517974,
-        "like_count": 3981
+        "view_count": 1542103,
+        "like_count": 3991
       },
       {
         "rank": 9,
@@ -266,8 +276,8 @@
         "channel": "MrBeast Gaming",
         "thumbnail": "https://i.ytimg.com/vi/YJ6MBae2ODE/mqdefault.jpg",
         "published_at": "2026-12-05T17:00:06Z",
-        "view_count": 61748878,
-        "like_count": 569660
+        "view_count": 61809905,
+        "like_count": 570062
       },
       {
         "rank": 10,
@@ -276,8 +286,8 @@
         "channel": "PHỐ NHẠC VIỆT",
         "thumbnail": "https://i.ytimg.com/vi/IhB4fnGXyvQ/mqdefault.jpg",
         "published_at": "2026-11-30T11:30:02Z",
-        "view_count": 1884422,
-        "like_count": 1629
+        "view_count": 1898086,
+        "like_count": 1632
       },
       {
         "rank": 11,
@@ -286,8 +296,8 @@
         "channel": "bqThanh",
         "thumbnail": "https://i.ytimg.com/vi/B_xL8plmXAs/mqdefault.jpg",
         "published_at": "2026-12-10T10:00:29Z",
-        "view_count": 623824,
-        "like_count": 1837
+        "view_count": 635430,
+        "like_count": 1851
       },
       {
         "rank": 12,
@@ -296,8 +306,8 @@
         "channel": "SS Remix",
         "thumbnail": "https://i.ytimg.com/vi/3FInwxrVlhM/mqdefault.jpg",
         "published_at": "2026-11-28T04:00:21Z",
-        "view_count": 1292237,
-        "like_count": 1005
+        "view_count": 1305426,
+        "like_count": 1020
       },
       {
         "rank": 13,
@@ -306,8 +316,8 @@
         "channel": "BLV Thanh Tùng",
         "thumbnail": "https://i.ytimg.com/vi/281YBS8TXUA/mqdefault.jpg",
         "published_at": "2026-12-12T16:14:21Z",
-        "view_count": 385776,
-        "like_count": 1830
+        "view_count": 386805,
+        "like_count": 1832
       },
       {
         "rank": 14,
@@ -316,8 +326,8 @@
         "channel": "BIGDADDY x EMILY",
         "thumbnail": "https://i.ytimg.com/vi/ye-ZQR_yt-0/mqdefault.jpg",
         "published_at": "2026-12-10T11:58:10Z",
-        "view_count": 593941,
-        "like_count": 9873
+        "view_count": 600443,
+        "like_count": 9902
       },
       {
         "rank": 15,
@@ -326,8 +336,8 @@
         "channel": "Trực Tiếp Game",
         "thumbnail": "https://i.ytimg.com/vi/XjDHd9UwkP4/mqdefault.jpg",
         "published_at": "2026-12-11T04:27:49Z",
-        "view_count": 537492,
-        "like_count": 8083
+        "view_count": 539226,
+        "like_count": 8097
       },
       {
         "rank": 16,
@@ -336,18 +346,18 @@
         "channel": "ANH BA TRỨNG",
         "thumbnail": "https://i.ytimg.com/vi/ETNCSy03aAQ/mqdefault.jpg",
         "published_at": "2026-12-03T12:30:08Z",
-        "view_count": 580391,
-        "like_count": 192
+        "view_count": 595820,
+        "like_count": 194
       },
       {
         "rank": 17,
-        "video_id": "u65hW-c7gt0",
-        "title": "ĐỨA EM TÔI GIẤU THỨ NÀY TRONG TỦ QUẦN ÁO !! | The Hob Roblox",
-        "channel": "Hat Snow Player",
-        "thumbnail": "https://i.ytimg.com/vi/u65hW-c7gt0/mqdefault.jpg",
-        "published_at": "2026-12-08T12:13:35Z",
-        "view_count": 779137,
-        "like_count": 5988
+        "video_id": "RNUBbFmLnXY",
+        "title": "Trọn bộ phá đảo GTA 6!",
+        "channel": "Cá Khô",
+        "thumbnail": "https://i.ytimg.com/vi/RNUBbFmLnXY/mqdefault.jpg",
+        "published_at": "2026-12-12T12:00:08Z",
+        "view_count": 261407,
+        "like_count": 6290
       },
       {
         "rank": 18,
@@ -356,28 +366,28 @@
         "channel": "Hà Nhi Official",
         "thumbnail": "https://i.ytimg.com/vi/ChDu3TJ3Fxw/mqdefault.jpg",
         "published_at": "2026-12-04T12:30:41Z",
-        "view_count": 772932,
-        "like_count": 1156
+        "view_count": 782955,
+        "like_count": 1158
       },
       {
         "rank": 19,
-        "video_id": "0gTrdTMnews",
-        "title": "CUỐI CÙNG ĐÃ PHÁ ĐƯỢC QUẢ TRỨNG KHỔNG LỒ NÀY",
-        "channel": "Bi Huỳnh Gaming",
-        "thumbnail": "https://i.ytimg.com/vi/0gTrdTMnews/mqdefault.jpg",
-        "published_at": "2026-12-09T10:09:14Z",
-        "view_count": 747470,
-        "like_count": 4237
+        "video_id": "u65hW-c7gt0",
+        "title": "ĐỨA EM TÔI GIẤU THỨ NÀY TRONG TỦ QUẦN ÁO !! | The Hob Roblox",
+        "channel": "Hat Snow Player",
+        "thumbnail": "https://i.ytimg.com/vi/u65hW-c7gt0/mqdefault.jpg",
+        "published_at": "2026-12-08T12:13:35Z",
+        "view_count": 791465,
+        "like_count": 6040
       },
       {
         "rank": 20,
-        "video_id": "L9Z1-yEQIGY",
-        "title": "E Là Không Thể x Anh Đã Lừa Dối Em Rồi (Mashup 2n1) | Nhạc Trẻ Remix TikTok Hot Nhất 2026",
-        "channel": "Orinn Mix",
-        "thumbnail": "https://i.ytimg.com/vi/L9Z1-yEQIGY/mqdefault.jpg",
-        "published_at": "2026-11-23T11:12:53Z",
-        "view_count": 1237311,
-        "like_count": 555
+        "video_id": "z_E6_YzivHc",
+        "title": "Chữ Tình Chữ Yêu Remix (Bản TikTok) - Hương Ly x Phương Anh Remix | Nghĩ Thôi Cũng Thấy Nhức Đầu...",
+        "channel": "Phương Anh Remix",
+        "thumbnail": "https://i.ytimg.com/vi/z_E6_YzivHc/mqdefault.jpg",
+        "published_at": "2026-12-04T00:00:18Z",
+        "view_count": 321957,
+        "like_count": 1085
       },
       {
         "rank": 21,
@@ -386,38 +396,38 @@
         "channel": "JayGrayVN",
         "thumbnail": "https://i.ytimg.com/vi/ITRoxHbBKAo/mqdefault.jpg",
         "published_at": "2026-12-09T12:27:02Z",
-        "view_count": 556864,
-        "like_count": 5157
+        "view_count": 564311,
+        "like_count": 5186
       },
       {
         "rank": 22,
-        "video_id": "z_E6_YzivHc",
-        "title": "Chữ Tình Chữ Yêu Remix (Bản TikTok) - Hương Ly x Phương Anh Remix | Nghĩ Thôi Cũng Thấy Nhức Đầu...",
-        "channel": "Phương Anh Remix",
-        "thumbnail": "https://i.ytimg.com/vi/z_E6_YzivHc/mqdefault.jpg",
-        "published_at": "2026-12-04T00:00:18Z",
-        "view_count": 312427,
-        "like_count": 1081
+        "video_id": "L9Z1-yEQIGY",
+        "title": "E Là Không Thể x Anh Đã Lừa Dối Em Rồi (Mashup 2n1) | Nhạc Trẻ Remix TikTok Hot Nhất 2026",
+        "channel": "Orinn Mix",
+        "thumbnail": "https://i.ytimg.com/vi/L9Z1-yEQIGY/mqdefault.jpg",
+        "published_at": "2026-11-23T11:12:53Z",
+        "view_count": 1251504,
+        "like_count": 559
       },
       {
         "rank": 23,
-        "video_id": "RNUBbFmLnXY",
-        "title": "Trọn bộ phá đảo GTA 6!",
-        "channel": "Cá Khô",
-        "thumbnail": "https://i.ytimg.com/vi/RNUBbFmLnXY/mqdefault.jpg",
-        "published_at": "2026-12-12T12:00:08Z",
-        "view_count": 239308,
-        "like_count": 5987
+        "video_id": "0gTrdTMnews",
+        "title": "CUỐI CÙNG ĐÃ PHÁ ĐƯỢC QUẢ TRỨNG KHỔNG LỒ NÀY",
+        "channel": "Bi Huỳnh Gaming",
+        "thumbnail": "https://i.ytimg.com/vi/0gTrdTMnews/mqdefault.jpg",
+        "published_at": "2026-12-09T10:09:14Z",
+        "view_count": 750215,
+        "like_count": 4241
       },
       {
         "rank": 24,
-        "video_id": "XgHPl2tq-h8",
-        "title": "Hãy Buông Tay Em (R&B Synth-pop version) - QuanFM x MiAn x KAi | Nhạc Hot 8x9x đời đầu",
-        "channel": "QuanFM",
-        "thumbnail": "https://i.ytimg.com/vi/XgHPl2tq-h8/mqdefault.jpg",
-        "published_at": "2026-12-01T12:19:54Z",
-        "view_count": 361009,
-        "like_count": 234
+        "video_id": "X--eU6QOguQ",
+        "title": "HẠNH PHÚC NÀO CŨNG ĐẸP - TRỊNH ĐÌNH QUANG | Lead By Le Cuong ACV , 89G Team | Official MV Lyrics",
+        "channel": "Trịnh Đình Quang Official",
+        "thumbnail": "https://i.ytimg.com/vi/X--eU6QOguQ/mqdefault.jpg",
+        "published_at": "2026-12-10T12:55:09Z",
+        "view_count": 415282,
+        "like_count": 3557
       },
       {
         "rank": 25,
@@ -426,128 +436,22 @@
         "channel": "YUMMIE TV",
         "thumbnail": "https://i.ytimg.com/vi/qQ4nrY4rRyI/mqdefault.jpg",
         "published_at": "2026-12-12T11:00:29Z",
-        "view_count": 286333,
-        "like_count": 2974
+        "view_count": 310401,
+        "like_count": 3061
       }
     ],
     "google_news": {
       "top": [],
-      "nation": [
-        {
-          "title": "Người nước ngoài ấn tượng với Triển lãm Quốc phòng Việt Nam",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdHVPbkhVODVzZjFlaDcxN1R4VHlGU1QzWm1KaXRPUFRGdGJiZzhaMWNSUFIwZzNqMzdTVE95OHRvOXZhV2hnZ2FnMkFzR1FmWXZEM29Hdk1zT3dkLXVlZ1lld3NQWUV0ek80M1lDNUFIVDYyM0RLMDBmbHVhNGFfS1lFY2RoeWdJck13M2ZhVDUyZVNvZ1gyU3VR?oc=5",
-          "description": "Người nước ngoài ấn tượng với Triển lãm Quốc phòng Việt Nam  VnExpressĐối tác nước ngoài sẵn sàng mua sản phẩm quốc phòng Việt Nam  Tin tức 24hNgười dân, du khách chen chân tại chợ Giáng sinh châu Âu ",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-12T23:00:00+00:00"
-        },
-        {
-          "title": "Những điểm mới về lương hưu, trợ cấp bảo hiểm xã hội từ ngày 1/3/2027",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3dCRHpWU3RBOFhxTGpQRGFKcHk5OUE2TmVkdkdRbkJNMDVmRG1ZaHZscEhIUnkyOEJSM2ZhMF84cHhLYUQtREFjaWtXM0kwRlJfY0gwZzdidWwtTGlGM3ptSmV4RmpmQzNBZmNpZ1R4a3AzenkzSVBKNGhOT25XeExkUzg3OGhuUWdaTURhU1FwcF9CUldnamVIaXJsOGIyUG5zYWdSNHdxTGEwSHNKTGVQYkoyWkFf?oc=5",
-          "description": "Những điểm mới về lương hưu, trợ cấp bảo hiểm xã hội từ ngày 1/3/2027  Báo Dân tríLịch chi trả lương hưu, trợ cấp BHXH tháng 1.2027 trên cả nước  Laodong.vnTất cả người dân có Bảo hiểm xã hội trên cả ",
-          "publisher": "Báo Dân trí",
-          "pub_date": "2026-12-13T03:26:00+00:00"
-        },
-        {
-          "title": "Ông Tô Lâm đi dự G20: Việt Nam và Mỹ sẽ công bố thỏa thuận thuế quan mới?",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtQ0tZNGVudVZpNm5Bc2tIdlJKaGJUNWpMNmxwWUM1Z3NCakowLUlwYTBMS0U5OHM3ZTVRT3JKeFV3T2k3dWtFMEdNYngtWDlyX2tVWGZfamlfLVNHT2g3bVZMc9IBaEFVX3lxTE1aZEZlZUZNMDlxenpTY1RfcDliQ3pPbElWSF9uMTF5aUphWl90OFNMYXdJWUZjcG9ES3ZsZ3Vla1JyMklRb0lKRVRMcGprZmtQRUFNbXRabXp4UHBHdlRGcUI5SkNJZG1F?oc=5",
-          "description": "Ông Tô Lâm đi dự G20: Việt Nam và Mỹ sẽ công bố thỏa thuận thuế quan mới?  BBCTổng Bí thư, Chủ tịch nước bắt đầu chuyến công tác ở Mỹ  VnExpressViệt Nam tham dự Hội nghị Quan chức cao cấp G20  VTV.vnT",
-          "publisher": "BBC",
-          "pub_date": "2026-12-12T08:42:19+00:00"
-        },
-        {
-          "title": "Dự báo thời tiết hôm nay 13.12: Miền Bắc có nắng trước đợt không khí lạnh",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT2pNSzFfSFpBcndJNlR6Yk5TYjhTVWNHV0wwWGxFR3ZWQVRscG9ScjNha2dQQTJ3SHljc19QVUNTbWRDUmM5d2ZoX01YQlAzbk1IakJuR1dsaVpPRmItQ0hmT1ptMkpZa19jcjJUMXJ3STA5elM2VXVjOHF4a1NzSVdvejA3TFFOREYyaXppOXZfMnJlcEpZeHBoclNQZ1g0N3lEVFc1aGJoUlBkc1pWeGlrNk1Bcy11ZXptRVJn?oc=5",
-          "description": "Dự báo thời tiết hôm nay 13.12: Miền Bắc có nắng trước đợt không khí lạnh  Laodong.vnKhông khí lạnh tăng cường từ gần sáng 14/12, Bắc Bộ chuyển rét  Tin tức 24hThời tiết hôm nay 13-12: Cả nước chủ đạo",
-          "publisher": "Laodong.vn",
-          "pub_date": "2026-12-12T21:00:00+00:00"
-        },
-        {
-          "title": "Quay về làng sau 25 năm sống biệt lập giữa núi rừng: ‘Ở mô mà đừng tách nhau là được!'",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRkxYS29pTjRsZHBpamJJN2MzdERleUV1eHdUMWEzdmlwVWJkOE1RMy02bnFjanY2emduY2M0dFBCdXFDNGc4aHJGOUFwSnZLS25pU1BCY1JKWnZHdUREbE5lQnpOa0w2MlVZdVVTbjhMQ2xMODU3VnZaYmdMcF94cU1ZRFRnZkhya0xFYzhuaWliM1paSFhJSWJyQmp6MWdnNHNRYl8zdWhPOGxnVGJIV0ozdjUxRTBPX0pJSEROVjQxLTdx?oc=5",
-          "description": "Quay về làng sau 25 năm sống biệt lập giữa núi rừng: ‘Ở mô mà đừng tách nhau là được!'  Thanh NiênXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
-          "publisher": "Thanh Niên",
-          "pub_date": "2026-12-12T03:22:00+00:00"
-        },
-        {
-          "title": "Công an xuyên đêm xử lý hàng rong, chụp ảnh dạo quanh Nhà thờ Đức Bà",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcVNONGc4N25lNWl4Wmd2bDdzLXRPdW1lMEFjNC1PVXNGUE1KSWV0eXBnOWxJV01rcWZYelhQNGtiQzZjTUdTWHo5YXhOdERjY0p6RVJwd3V6WlMxa0VlOEVQV1JGc2hQY2s0TWpVbGNqZDJaMzA4d0gxQWZTQ0xRNy04MlFBOGZhSWtWNTRwWW9qRlRjeU5qV0N5NHF1THpQTlA3VVdiVnJsbUQ0aUtYSkJtdjVtOVVNRnRr?oc=5",
-          "description": "Công an xuyên đêm xử lý hàng rong, chụp ảnh dạo quanh Nhà thờ Đức Bà  Báo Dân tríThích mê với 3 điểm check-in ngắm nhà thờ Đức Bà lên đèn  Báo Tuổi TrẻCó một không gian 'tuyết rơi' thu hút người trẻ đ",
-          "publisher": "Báo Dân trí",
-          "pub_date": "2026-12-13T03:26:07+00:00"
-        },
-        {
-          "title": "Chuyện ít biết về hai cha con vào vai vua Hùng ở Phú Thọ",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0VhVnF3MEJvMl9DYi13YUtFM0ZPZGdESVpNUUFVYzFINGR4NHBzamJ0U1ZWTU5YbVZIMmQydloza2VtczdETWtyN0k0ZFF1WjlYTFRWazM0dzlBRGFTZlJ1YkxKTW9nV3ViaUZDaDNmdWhUNGVuUmxnZWwtdUdON0h5Um1RT1ZfcG1KMVZaNXdOb0pLVGc?oc=5",
-          "description": "Chuyện ít biết về hai cha con vào vai vua Hùng ở Phú Thọ  Báo VietNamNet",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-12T23:08:00+00:00"
-        },
-        {
-          "title": "Ngày nóng nhất tháng 12 ở TP.HCM và Nam bộ nhiệt độ trên 36 độ C",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbnJfT2pEbDJ1SHh0R3dELXlKMk95a2JZeEZxVU9kTW4zZ1p4TEF5ZHRhdWR4MGNlNENJQ05QTHctWmd4NmJidlNPa1ZuakpRdGVIcWt1QXUyUm0zODQyR0k3Smg0QkhPMmlkRE5Kd2ZSUmk1VUxPTU1KX1o4T0FiaDk4dGRSTWNOdXA4Q3pFdmZTVGtleVdyUkl5TTBNamVkNldqZ2VHcU85YkljM01j?oc=5",
-          "description": "Ngày nóng nhất tháng 12 ở TP.HCM và Nam bộ nhiệt độ trên 36 độ C  Thanh NiênTPHCM và Nam Bộ nắng nóng mạnh đầu mùa khô, nhiệt độ cao hơn cùng kỳ tới 4 độ  Báo VietNamNetDự báo khu vực sắp mưa dông từ ",
-          "publisher": "Thanh Niên",
-          "pub_date": "2026-12-12T02:09:00+00:00"
-        },
-        {
-          "title": "Lên kế hoạch kỹ để cướp giật tiệm vàng, trốn 500 km vẫn bị bắt",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaFhRN1RxUHBnRVFFblBWV0FGUGxXRHhkQkJkODNuTEtGREZoUmZVbkd6R2JHTlYtb2RSYXBNSTRsWGY4bmY3czRFVklkbXJUUm91MWZYR0RqUE5xMFFMRUJsZ0VrYWJFeXB4WDFoVzdFZlF4MTJ1ejBaY1lEM3hhODA4Z1Z2c1lmelJZUGVyU25RdjIxVzRlaVNRZDY?oc=5",
-          "description": "Lên kế hoạch kỹ để cướp giật tiệm vàng, trốn 500 km vẫn bị bắt  VnExpressXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-12T06:57:55+00:00"
-        },
-        {
-          "title": "Tiền đạo Nguyễn Đình Bắc nhận nhiệm vụ đặc biệt",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMEMxbnRMNkNqZDRlQ1R6ZTd5OEdzeHU0UWRVZ3Z3RzEybUh2Vm13dUthVjZwTENCQjRJZ2FmdEVEX2xiMEwtT2RSdjRHcXF2ejRCNTBUV25LeXF3TXVCS0NHRHFfTnc0XzhDRTdtNVRoQ3JuSVNRRDZRdWlfNHQ0SHFZLVc5R3FwaTBudzFaVXVVN2ItT0hMT0ZEMk9LZlJ6WGVhbEhoYTZ3OWdmc0lDb1BiREZTMVRZWEVJ?oc=5",
-          "description": "Tiền đạo Nguyễn Đình Bắc nhận nhiệm vụ đặc biệt  Thể Thao 247Human Act Prize 2026: Chấm vòng chung khảo, nhân rộng sáng kiến vì cộng đồng  Báo Tin tức và Dân tộc - TTXVNDự án \"Về làng\" gây chú ý tại G",
-          "publisher": "Thể Thao 247",
-          "pub_date": "2026-12-12T18:03:49+00:00"
-        },
-        {
-          "title": "Tháo gỡ vướng mắc, định hướng nhiệm vụ trọng tâm cho Bộ đội Biên phòng tỉnh Gia Lai",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdnBLV0dmNlBjbWFKYWU2djZOSWFmV1VRcjhJREJjQ2VXRHlJeGRVUWVrTlAtSGtjRDAxMWZGclFQQWhadGFDZFl6c0R4WVhwdzFsOHk2cFhvR0xzMGpYY0RxdjdvMGpZTE12OENsWmQ3MlN3QWc4b0RqNlN0NTBfSXFQWDJnT05iWTFOcmF0bE9kMEJCUXVLQTlfbnpQX2UyUGlRem1OSmR5V3Rtbk1jSG5tR0JIdVlpS0hhX1JlZkJWMThTLWc?oc=5",
-          "description": "Tháo gỡ vướng mắc, định hướng nhiệm vụ trọng tâm cho Bộ đội Biên phòng tỉnh Gia Lai  Báo Biên phòngHuế khánh thành tượng đài Bác Hồ với chiến sĩ Biên phòng  Báo Tiền PhongTrao tặng hàng trăm suất quà,",
-          "publisher": "Báo Biên phòng",
-          "pub_date": "2026-12-11T23:14:00+00:00"
-        },
-        {
-          "title": "Động thái mới sau vụ ô tô drift, phá nát đồi cỏ gần cây thông cô đơn ở Đà Lạt",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYnBMZ0ZnQW9xWDRTWHJXS0s1UmJrQTZjaXM5ekFwdVFXNENYRVo3RzlmSlV5YzloT05PX3V5U2lXX0VnOEpnaEdFcFlmbGREVmJIQk1zYlFkQ1pGcXF1cjJ5MFNMTHZ3WmVPeWpqeDBpenF3QVVlUHNwLVRCRGc4czliS0RZRDA?oc=5",
-          "description": "Động thái mới sau vụ ô tô drift, phá nát đồi cỏ gần cây thông cô đơn ở Đà Lạt  Báo VietNamNetPhát hiện khoảng 8 gốc thông ở Đà Lạt bị đào trộm  Laodong.vnCấm xâm nhập rừng sau vụ ô tô cày nát bãi cỏ g",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-12T10:23:00+00:00"
-        },
-        {
-          "title": "Thanh Hóa khánh thành khu di tích nơi Bác Hồ về thăm năm 1961",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeXVyZlNCeGluWl90a0FhX0lySU9uTHk0cUtPcGRVcElGRS12TnFRQ0lyeHk5Sjcyak5wUXR2REZfVDdaOFhIWF9WbmNHVzZsMXJvTFlMUHVmNzFySlY4RHFBQkI4d010V1BhODdJTlRnck5PY0JmN2RYTHczMkdkaVpUcWtEZkxubHpmV2ZnSTZRMmRnaTl2Z1BXSlg1WjJBSE41VW54QjBlcFBnREE?oc=5",
-          "description": "Thanh Hóa khánh thành khu di tích nơi Bác Hồ về thăm năm 1961  Laodong.vn65 năm Ngày Bác Hồ về thăm: Gắn giáo dục truyền thống với phát triển du lịch, văn hóa  chinhsachcuocsong.vnanet.vnKhắc ghi lời ",
-          "publisher": "Laodong.vn",
-          "pub_date": "2026-12-11T12:17:27+00:00"
-        },
-        {
-          "title": "Hòa thượng Thích Huệ Thông: Mọi đổi mới của Giáo hội luôn đặt trên nền tảng của kỷ cương",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0xTdERrUzI5OFllU1F1VTgwcEJQUkFsRFFndWpQa3l4Vkd2d2ljLXUwLVRndXNPQUloU1JTdlNneHJ5RktaYnl4ZEVhdlpVYTZGVXdIMmYyNUZDYnpjUEx1b2tabXliUC1kX2dCMURac2R6ZlN0OGNadGRxRU9OYnVTNGFOYWM0WXk4azZJaEtyZ1gxOG5KTERZUDJzMUtMbW9XdGh1dnk4MlBBUVZJenFEMFBnNTBlX3VISi13?oc=5",
-          "description": "Hòa thượng Thích Huệ Thông: Mọi đổi mới của Giáo hội luôn đặt trên nền tảng của kỷ cương  Giác Ngộ OnlineHòa thượng Thích Lệ Trang: Nghi lễ phải hợp với không gian và thời gian của sự kiện, tránh hành",
-          "publisher": "Giác Ngộ Online",
-          "pub_date": "2026-12-12T08:15:53+00:00"
-        },
-        {
-          "title": "TP.HCM tìm nhân chứng về mộ liệt sĩ Mậu Thân ở khu vực Chợ Lớn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmRnOHdDZmd4cFF3TDdxdGdTN2pGNkMwbm5TZVc4SHRrVkNfMUhtMDBUOUxLa1d4RFVzZ0N2Z3VlUVNaQzA4a001c00zZDV5aGxFeG1fTS0xTklPaVBTenZiQ2ZUakxJa1RWcWFmbGUxV2tZangwOS1MRld3aFU3NVpBczRGQktEdTdZWHd5bldUQV9VWUotY2VRY2hOR0hqQS1ILVNxelI?oc=5",
-          "description": "TP.HCM tìm nhân chứng về mộ liệt sĩ Mậu Thân ở khu vực Chợ Lớn  Thanh NiênTìm hài cốt liệt sĩ hy sinh trong chiến dịch Mậu Thân 1968 tại TPHCM  Báo VietNamNetQuân khu 7 kêu gọi cung cấp thông tin tìm ",
-          "publisher": "Thanh Niên",
-          "pub_date": "2026-12-12T06:38:00+00:00"
-        }
-      ],
+      "nation": [],
       "world": [],
       "business": [],
       "technology": [
         {
-          "title": "Không phải AI, đây mới là 10 nghề có thêm nhiều việc làm nhất 5 năm tới",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFJBSzlDWjR6a045YklKT19fNV84RzNRNWlLcUxkM1RwbV9BUzlqZVNjUlVsOG94cXBfT2JINTNyTDloVk9yd2VPOWs3NDhnY1RwbGxhWUFNYUY0TVBGQnJxVWJOWEtTcXRZdWhVWDF6dWZmQlhpejN3VWdScV9kb1lMRWctWFNkTEE2T0hyODh6SXEwNzhQb1NDMkFqQTBTNGxVRFBkMFhSOEZsN3BBRQ?oc=5",
-          "description": "Không phải AI, đây mới là 10 nghề có thêm nhiều việc làm nhất 5 năm tới  Kenh14.vn",
-          "publisher": "Kenh14.vn",
-          "pub_date": "2026-12-11T23:13:00+00:00"
+          "title": "Đối tác nước ngoài sẵn sàng mua sản phẩm quốc phòng Việt Nam",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa1g3UXFUWlR3dzllMThGYjYxX1FTY3R0OVJqajdfYXF0MmJOVTAzaTRRc2tZREJENUtkUGdjT1BiQnk3bHdKeGItS1dGTkQ0d0ctNUJoZFc5UlRickVidmw4VzhFOS01dEU4WVgzeDRlbzB6a1pQbXN0X211dnl6Ml9wOEZrcjNEaktua19KQzlNcS1sRm1MY25oVDJTQkNMSnprS1BiQjNGWmpoMXdYeUxRcURBd05fT3Vn?oc=5",
+          "description": "Đối tác nước ngoài sẵn sàng mua sản phẩm quốc phòng Việt Nam  Tin tức 24h",
+          "publisher": "Tin tức 24h",
+          "pub_date": "2026-12-13T03:53:27+00:00"
         },
         {
           "title": "Tàu Voyager 1 nối lại liên lạc với Trái Đất sau 4 tuần im lặng",
@@ -562,13 +466,6 @@
           "description": "Bill Gates cảnh báo kịch bản tồi tệ khi hacker tận dụng AI  VnExpress",
           "publisher": "VnExpress",
           "pub_date": "2026-12-12T11:00:00+00:00"
-        },
-        {
-          "title": "Đối tác nước ngoài sẵn sàng mua sản phẩm quốc phòng Việt Nam",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa1g3UXFUWlR3dzllMThGYjYxX1FTY3R0OVJqajdfYXF0MmJOVTAzaTRRc2tZREJENUtkUGdjT1BiQnk3bHdKeGItS1dGTkQ0d0ctNUJoZFc5UlRickVidmw4VzhFOS01dEU4WVgzeDRlbzB6a1pQbXN0X211dnl6Ml9wOEZrcjNEaktua19KQzlNcS1sRm1MY25oVDJTQkNMSnprS1BiQjNGWmpoMXdYeUxRcURBd05fT3Vn?oc=5",
-          "description": "Đối tác nước ngoài sẵn sàng mua sản phẩm quốc phòng Việt Nam  Tin tức 24h",
-          "publisher": "Tin tức 24h",
-          "pub_date": "2026-12-13T03:53:27+00:00"
         },
         {
           "title": "Apple có thể ra bốn phiên bản iPhone Pro 2027",
@@ -620,13 +517,6 @@
           "pub_date": "2026-12-13T03:31:06+00:00"
         },
         {
-          "title": "Smartphone siêu mỏng chỉ 6.6 mm nhưng có pin 7.000 mAh và màn hình 2K",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYzdVdlpCVGo1ZW05T3dtbkdxZ3dMV0ZYTzlZU1FERm5YM1BXN25PWjlWWTJRcmJBMG1OSTFwX0N2a0h2VjNVeERYbjB1dXZ6VjFNU2xwUDRHd09NazRkd205cmxZMWdpbWJ2ZHp1YVRtYXZwOTIyd0NKSFE0QWpDNkxnN1JoZ0dJM1BGanpkVGw5NTRsVHdiRGx1eWIwaUwydURadXpnSGFFOXNLNjNuYWpkYlFWNUM1U3MwQjdKT0ZXdEVmcGc?oc=5",
-          "description": "Smartphone siêu mỏng chỉ 6.6 mm nhưng có pin 7.000 mAh và màn hình 2K  Tin tức 24h",
-          "publisher": "Tin tức 24h",
-          "pub_date": "2026-12-12T08:00:00+00:00"
-        },
-        {
           "title": "Tỷ phú Trần Đình Long hợp tác với đơn vị thuộc Bộ Quốc phòng làm chủ công nghệ sản xuất ray đường sắt tốc độ cao",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQekpaalNMUnVwSUxFMEItamRaVU96NVVvcUVrZ0lyZENUQ3A1Q0NxUjQ5SUFSbHpoSnNndVdVclNHNHZyM25RZEVmbVgtbmlYZVhxSEJVV0FUZENJMUctYjhLMDVUc2dVTEZlMTVqa1hTcGR0a3EzOGs5aXRwanFqVTVMNTBtcExJUEVfUU1oSnc5cEVpaGRMdExRYVhxTGFzNjF0R2V3dFZjMkNTNkxfWGZIR2hnYXFqWTdXLUxObnJnZi1KSThMbi1TSnJWeXJkdlFUTXZjNU5MRlNaaXJiUW5Uekk4LXM?oc=5",
           "description": "Tỷ phú Trần Đình Long hợp tác với đơn vị thuộc Bộ Quốc phòng làm chủ công nghệ sản xuất ray đường sắt tốc độ cao  CafeF",
@@ -634,11 +524,25 @@
           "pub_date": "2026-12-11T17:01:00+00:00"
         },
         {
+          "title": "Smartphone siêu mỏng chỉ 6.6 mm nhưng có pin 7.000 mAh và màn hình 2K",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYzdVdlpCVGo1ZW05T3dtbkdxZ3dMV0ZYTzlZU1FERm5YM1BXN25PWjlWWTJRcmJBMG1OSTFwX0N2a0h2VjNVeERYbjB1dXZ6VjFNU2xwUDRHd09NazRkd205cmxZMWdpbWJ2ZHp1YVRtYXZwOTIyd0NKSFE0QWpDNkxnN1JoZ0dJM1BGanpkVGw5NTRsVHdiRGx1eWIwaUwydURadXpnSGFFOXNLNjNuYWpkYlFWNUM1U3MwQjdKT0ZXdEVmcGc?oc=5",
+          "description": "Smartphone siêu mỏng chỉ 6.6 mm nhưng có pin 7.000 mAh và màn hình 2K  Tin tức 24h",
+          "publisher": "Tin tức 24h",
+          "pub_date": "2026-12-12T08:00:00+00:00"
+        },
+        {
           "title": "Bộ trưởng khuyên sinh viên nuôi khát vọng lớn từ nghiên cứu khoa học",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGF0M2dQQkJiblp5UlJEWHplVlhscVNHMEM3by1ncWtkN2VvUHd3YnJmSVNTS09zMFdXTVR2MHJCSEF5ZHhCRVNWQ3JYY041RS00d3J2Ukkzc0o0THFlNjkxY2otVndKQkhtMWk5Q0FHWHZzb2JpWmpqLUhWcl9FX3FVcExVVENGTkJhVm5WYmYwMXFSZlFwY3ZpVFF4eHBkWEwzVnZB?oc=5",
           "description": "Bộ trưởng khuyên sinh viên nuôi khát vọng lớn từ nghiên cứu khoa học  VnExpress",
           "publisher": "VnExpress",
           "pub_date": "2026-12-12T12:32:32+00:00"
+        },
+        {
+          "title": "Những cục pin khổng lồ lưu trữ hơn 1 triệu kWh điện, giảm tải giờ cao điểm",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYTh6LXZ4bVRZR3MydzhBbEd4VEpJbW02NlFxOVBiVHA3SW9Dcm0td214RGY2QzhGYkRCRERwZENuZTBqZFRlYTk0ZG5qVWRkeDNCaVN5dGhfN0R4MjNNRGdoRjJqemhxNnJ5RHVvUm5rQlJHY0Z1XzBpSGt4X0VkbGo1VlE0eFN6eENEUy1DcjVtcFBpbWtOblRmUUJJeEQ5VU1jbkpFZ1dtOW9XOVI5QXprRzIzQQ?oc=5",
+          "description": "Những cục pin khổng lồ lưu trữ hơn 1 triệu kWh điện, giảm tải giờ cao điểm  Laodong.vn",
+          "publisher": "Laodong.vn",
+          "pub_date": "2026-12-11T08:37:46+00:00"
         },
         {
           "title": "'Công chúa Samsung' gia nhập Google tại Mỹ",
@@ -652,44 +556,30 @@
         {
           "title": "Bích Phương - Tăng Duy Tân: Mối tình lệch 6 tuổi, 2 năm yêu kín tiếng",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeUk2aFRmdlA0c2dNYmZPcFVfLXBCX2hTUDBWSHpLNGU0REllN0Z4QWtzbk5kLW1wem5pRUNMVjlpOXZpV0d3d2YyVFJIV185WndBWTZSSDVZT1Yyb0FKTEVEV2xFLW9ZX2V0OWgwUUZ4YVA4TEJ2MjluZUpsUFZ3MnhhZlRXR25LTHhGQXE0YTFiUTJERkt0UzZKQ3h2NmtoQndQSm1GM2Z1SlNDVlBiN25UdXRjekVsaGc?oc=5",
-          "description": "Bích Phương - Tăng Duy Tân: Mối tình lệch 6 tuổi, 2 năm yêu kín tiếng  Báo Dân tríTăng Duy Tân cầu hôn Bích Phương  VnExpressShowbiz Việt sắp có thêm cặp vợ chồng quyền lực  Báo Tiền PhongTăng Duy Tân",
+          "description": "Bích Phương - Tăng Duy Tân: Mối tình lệch 6 tuổi, 2 năm yêu kín tiếng  Báo Dân tríTăng Duy Tân cầu hôn Bích Phương: 'Sau bao ngày cố gắng đã có danh phận'  Báo Tuổi TrẻShowbiz Việt sắp có thêm cặp vợ ",
           "publisher": "Báo Dân trí",
           "pub_date": "2026-12-13T00:11:17+00:00"
         },
         {
-          "title": "SOOBIN và Touliver mang xe sang lên sân khấu, song ca \"Vài lần đón đưa\"",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVU9uaUNHLUs0Q3BVOS15eE4tOHVsM2ZxLXY4cGRBck82ZFRDVnlWbGpGbE9xVTQ4X0VIamNGMXNlcnI4a0xHaUEtampsY1RQUUVjT2QyV2l5WnBlQWRHTUkyenViLW0zZFViSHdMNzU3NVdKdmRqRFAtZ2JNZHJZUHlpQnVNTFc2SndocTdqTzNhN3A0eXNsOTJoZ3Y0UDVfNkJXQ2Z2VVpCc0lxOVZVY2RlYVp5SjBpVDRVSklB?oc=5",
-          "description": "SOOBIN và Touliver mang xe sang lên sân khấu, song ca \"Vài lần đón đưa\"  Báo Dân tríDòng người đổ về Đông Anh  Báo Tiền PhongSoobin cùng SpaceSpeakers mang dàn xế hộp vào sân khấu  Thanh NiênGiám đốc ",
-          "publisher": "Báo Dân trí",
-          "pub_date": "2026-12-13T02:17:21+00:00"
+          "title": "Concert 15 năm của SpaceSpeakers: “Bữa tiệc” thịnh soạn nhưng chưa đủ chiều lòng những vị khách cũ",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd3h6OHNyZ2dGZ3ZoZFJVZ2RKWm1NSGpEZW1IdGJ1MXJ6THNRci1HcmhUZE9leTlwdldJd3BsWWRLdm54MG5pY1RPYkNNNzhZejZsUUFRd250blRFWWtvcnVkTFpnOXg4NTIyMEViX1hfLWtfejdoYVlXUkkyNXRnT3F6Rk83UEJwM1lZOE1iaUZpXzlxVWh4UHI4UnN1VUtKVW00WGh5dkUxd1Rkd29SUHhMXzAxVmxkWVNMWWlMRWNEZGdFVTdpZ293RlVaM2pkZ1E?oc=5",
+          "description": "Concert 15 năm của SpaceSpeakers: “Bữa tiệc” thịnh soạn nhưng chưa đủ chiều lòng những vị khách cũ  Kenh14.vnSOOBIN - Binz lần đầu diễn ca khúc ẩn ý chuyện tình Tóc Tiên - Touliver  Tin tức 24hDòng ng",
+          "publisher": "Kenh14.vn",
+          "pub_date": "2026-12-13T03:30:00+00:00"
         },
         {
           "title": "Võ Hạ Trâm bị loại ở Ca sĩ mặt nạ",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pSjI5ZXBYazNETWZRdUNGOFpkWEFYSHBkYnlqUlNTRm5WYWxSNGpvYUNsNWphcUwtS2ZucHQxOU5CWWlObjZ2T1M4cWJCZDZ1dkkzc2ltUm05Zy1HeU5OZmswVVBZR3ZkbGFSWTJDVy1ZbF82SHc?oc=5",
-          "description": "Võ Hạ Trâm bị loại ở Ca sĩ mặt nạ  ZnewsCa sĩ mặt nạ: Võ Hạ Trâm lộ diện là Cô Sao, Báo Berry giữ phong độ  Báo VietNamNetVõ Hạ Trâm lộ diện tại Ca sĩ mặt nạ, tiết lộ về người cha đã xuất gia  Laodong",
+          "description": "Võ Hạ Trâm bị loại ở Ca sĩ mặt nạ  ZnewsCa sĩ mặt nạ: Võ Hạ Trâm lộ diện là Cô Sao, Báo Berry giữ phong độ  Báo VietNamNetVõ Hạ Trâm bị loại  Báo Tiền PhongVõ Hạ Trâm rời 'The Masked Singer'  Tin tức ",
           "publisher": "Znews",
           "pub_date": "2026-12-12T21:52:40+00:00"
         },
         {
-          "title": "Ngọc nữ Running Man cưới vũ công điển trai: Chú rể xúc động bật khóc, hôn lễ như concert thu nhỏ!",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdXRCejFGLXdCVUx3WDFFRjI4c29KSWg0TkV2ZXFzOXlLVElGV0NOUTU0SnV6OE9fNDZZMjREWVNKdGg5a2lRcThiVklucC1xSXF2NU5kT3ZBNTB2RllFSVJlenRSMEFhUTFnS3hyUmVrcFNvSzlpSkEydTZ2R1NwSUgybGlGempwOFJYR0JKWjdqYWozSlB3dnBGb2paY2dzN2l0TDdRVC1XWUE2Uzh6NG5NVDh4MVVXbW0xV0dWaGI1RkFlQWE4elk2alB1cE5y?oc=5",
-          "description": "Ngọc nữ Running Man cưới vũ công điển trai: Chú rể xúc động bật khóc, hôn lễ như concert thu nhỏ!  Kenh14.vnXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
-          "publisher": "Kenh14.vn",
-          "pub_date": "2026-12-13T03:38:00+00:00"
-        },
-        {
-          "title": "Hàng nghìn fan cùng Bức Tường hát mừng sinh nhật Trần Lập",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEpHYkUxeFZJSVNFaVphYmRhMk1rQUczazJWYWpaNnliVEVrMkFvd2VIUWplX2Z4UjRMeVJ2ZFVOX25YYXc5Rk56Z0VmUkpoaDhyUlBCaG9uUzE0dzlTcXhpUlFvS0hodFNid2NsVHpKRHdrcWFYMXYwYURfTHQwaWdqV19FY0dsSHJnSllTSWFObTJXNHBj?oc=5",
-          "description": "Hàng nghìn fan cùng Bức Tường hát mừng sinh nhật Trần Lập  VnExpressHơn 3.000 khán giả hoà giọng cùng MC Anh Tuấn và Bức Tường  Báo Dân tríCả ngàn khán giả hát mừng sinh nhật Trần Lập  Báo Tuổi TrẻHơn",
+          "title": "Mỹ nhân Colombia lần thứ hai đăng quang Miss Grand All Stars",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSG1zQVpGYWkwdFRiNWFZVlNIQi1fNkdPSzNsa0doWEtUeUNnZGczbmV6dE1rb3RxNVMtN19DeGVCNDhxVUY3a3JodDVnOU5VLUNLajBFRHVWc0xYWjJKOWJFNEVqM3RtTHdCcHE1MUh1aEJoWi1QWlROY0lrWFBpVTRRTFJXY0JKSEVmVWFfNTMtdERlbGx6cVpMcw?oc=5",
+          "description": "Mỹ nhân Colombia lần thứ hai đăng quang Miss Grand All Stars  VnExpressKết quả chung kết không như mong đợi của Thiên Hương, Hà Tâm Như tại MGI All Stars  Laodong.vnChân dung người đẹp 2 lần đăng quan",
           "publisher": "VnExpress",
-          "pub_date": "2026-12-13T02:59:48+00:00"
-        },
-        {
-          "title": "Miss Grand All Stars mùa 2: Hoa hậu Colombia đăng quang, Hà Tâm Như vào Top 10",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSnY1M2NhYk9RM2hNS21FVWEtVWE3ZzVsYUd6SGNIb2QxemFZNFl0aHZXWGJ4WG5FOVN0YWNlcENrNFNpMFdHZDVJdnRfVER0VG45ZWlWNWhSZlREWU5ZNkswM0p0WXlpd2QtanViTnE1eGVCNDJJdmFiUWpnbHVaMlZSYl9EckJPT1dZdjRPQWlwLS1uM2xrM0JqZlhhekxwLUcxVDN4SWdBZkhsaXk4VQ?oc=5",
-          "description": "Miss Grand All Stars mùa 2: Hoa hậu Colombia đăng quang, Hà Tâm Như vào Top 10  Báo VietNamNetNgười đẹp Colombia đăng quang MGI All Stars lần thứ hai  Tin tức 24hẢnh đời thường của người đẹp 2 lần đăn",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-12T17:00:00+00:00"
+          "pub_date": "2026-12-12T23:35:30+00:00"
         },
         {
           "title": "Vân Trang: 'Vợ chồng tôi dạy các con sống bình dân'",
@@ -699,11 +589,11 @@
           "pub_date": "2026-12-12T17:00:00+00:00"
         },
         {
-          "title": "Đây mà là chồng cũ Goo Hye Sun à?",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoc3hOdVlFZGo1OGhBaDhGRHdxMzNlY3VTUnJpeEMyY2F5by1jMVNQcUFlNTFzQzFKaFBwbFg3WG1oeC1OalBpbUpwdlhOTXF5dWpZR0Y5Uk5sMldvZExjWlFqQXA2LWsyU2RGTUx0Wk9STnFGSkJBZTZnbWUxQQ?oc=5",
-          "description": "Đây mà là chồng cũ Goo Hye Sun à?  Kenh14.vn",
-          "publisher": "Kenh14.vn",
-          "pub_date": "2026-12-13T01:59:00+00:00"
+          "title": "Hơn 3.000 khán giả hòa giọng cùng MC Anh Tuấn và Bức Tường",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ3h1cXNFaUtIUEl1enI4NzZYaWpmNXJ1WkRTcFJ1aWl4aUIwTlFPY2lka1NOLWNqekpWVXFkOE1fZmxmdWp3aFNKMXVIUzZ3bmFHU1hOZ2lfallaZDhZRXNlWVRSSGZXWWpoeWhwSnhIaEpxenVEb0VmX2ROd1hObmNMeUJyUWVNbFlOSlpGVGJodmE5bjJHMkFzeVJtdGRWck12MmdMcGxpc0ZMdjVz?oc=5",
+          "description": "Hơn 3.000 khán giả hòa giọng cùng MC Anh Tuấn và Bức Tường  Báo Dân tríHàng nghìn fan cùng Bức Tường hát mừng sinh nhật Trần Lập  VnExpressHơn 3.000 khán giả bùng nổ cảm xúc cùng Bức Tường và MC Anh T",
+          "publisher": "Báo Dân trí",
+          "pub_date": "2026-12-13T03:52:55+00:00"
         },
         {
           "title": "'Avengers: Doomsday' xô đổ kỷ lục phim Trấn Thành",
@@ -713,11 +603,18 @@
           "pub_date": "2026-12-13T01:59:39+00:00"
         },
         {
-          "title": "Nam NSND học chuyên Toán đỗ 4 trường đại học, giữ chức Giám đốc quyền lực có Huân chương Lao động, cưới vợ Thạc sĩ",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMWZralpnLWp1OS1wV3A3WjhkdkJmT0YtY2MtdDdBWFo5c0JGZWpta2s1UVZ4RVdWbmJrS2t4TVZXZkV5cHV4Q3BpYldFWm5QMUVmZHNERGR6Q0JLWDFhOU1qYm5ibGRUWWJqZEJpT1pYSDlnR0xGa3dYa3lkcHBpdU1sRFdlWWFFQ1VqQktOU0d0elEzLVFWVklucGRWbFpmV3pER3ZhdHMzdFYxNTBZTkFyTWpaSHphOXUyX3psWWJ2QjVySkNsNl80V0ZBTkFacU5MQ1MxVGtxT1p4QlFadmJLVk9wbVE?oc=5",
-          "description": "Nam NSND học chuyên Toán đỗ 4 trường đại học, giữ chức Giám đốc quyền lực có Huân chương Lao động, cưới vợ Thạc sĩ  Eva.vnNam NSƯT 7 lần liên tiếp thắng giải Mai Vàng, là thần đồng lập kỷ lục Việt Nam",
-          "publisher": "Eva.vn",
-          "pub_date": "2026-12-10T17:01:00+00:00"
+          "title": "Thói quen giúp Ha Ji Won 48 tuổi được khen trẻ như 24",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2QtYzhhRk1JbW1Qb2RkLVZ0NUVrdnFYZWFvTDMxMDl1TFVNOWE4UFBqdzhxeFZZZ3I0cDJtbmlhTDhXSkhkZXBpMDlaSTFGZXVYcmtycU1aR282Zi14dzkyeDg2MGxtdmMzNnpfTDgzbm0xcVFoWjVIcktybVd2SUt1RXFnY2ZJVW1raVo2RVI3XzVlbjhibnR6bHQ?oc=5",
+          "description": "Thói quen giúp Ha Ji Won 48 tuổi được khen trẻ như 24  VnExpress",
+          "publisher": "VnExpress",
+          "pub_date": "2026-12-11T08:45:41+00:00"
+        },
+        {
+          "title": "Đây mà là chồng cũ Goo Hye Sun à?",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoc3hOdVlFZGo1OGhBaDhGRHdxMzNlY3VTUnJpeEMyY2F5by1jMVNQcUFlNTFzQzFKaFBwbFg3WG1oeC1OalBpbUpwdlhOTXF5dWpZR0Y5Uk5sMldvZExjWlFqQXA2LWsyU2RGTUx0Wk9STnFGSkJBZTZnbWUxQQ?oc=5",
+          "description": "Đây mà là chồng cũ Goo Hye Sun à?  Kenh14.vn",
+          "publisher": "Kenh14.vn",
+          "pub_date": "2026-12-13T01:59:00+00:00"
         },
         {
           "title": "\"Diễn viên phim giờ vàng\" Quang Sự tái xuất, không ngại đóng vai phụ",
@@ -727,20 +624,6 @@
           "pub_date": "2026-12-12T06:27:00+00:00"
         },
         {
-          "title": "'Giọng opera số 1 Việt Nam' Đào Tố Loan cùng NSƯT Lan Anh thăng hoa trong đêm nhạc Huy Du",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHFFZW1qdFlZNi1SMEExNmprbFh3cTFEQ3p1ZEUwaldUX1JGcWs5dFluWFF2Sm5PSTBPaGlDQWVsa2RISU1HREtFUmRvQmdGRXA1a3k4U1J5azM4QlpRcDhpeUFDV0ROcUlOUlBLMGJhbXJUYTRRbjZFV1psamx2MnRkZ0RoZ3VMQWlsb1p6bU1jZFlkR2pKV0pBUExMdENLMUkzTHd2LW5lTVdzS1Y0?oc=5",
-          "description": "'Giọng opera số 1 Việt Nam' Đào Tố Loan cùng NSƯT Lan Anh thăng hoa trong đêm nhạc Huy Du  Báo VietNamNetHào hùng và xúc động đêm nhạc 100 năm ngày sinh nhạc sĩ Huy Du  Báo Dân tríĐêm nhạc Huy Du: Hào",
-          "publisher": "Báo VietNamNet",
-          "pub_date": "2026-12-12T01:57:00+00:00"
-        },
-        {
-          "title": "Lễ cưới 'không phô trương' của 'Đát Kỷ' gốc Nga và chồng đại gia",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYnNQWHQ5eWlDazluYUhoTnNWZlZ6eWpyQVpia1otTEVrQkwtSl9CUnp4R3Nzd0daZ3pycnFDS2tlTXMzSHNidjNaXzhTRzFtTzdxQVJyQVpHLUI5dHM3YzYxeHR6VmFQU0luNWM2NWtvTjZlMkFXODVRM2tjTTc1UXV1WDVZRE5mUmVVZlpkLXY2a1AxSVJ2eUk4TDFKXzBPQm1qNmIwOExOUWYyLXFJ?oc=5",
-          "description": "Lễ cưới 'không phô trương' của 'Đát Kỷ' gốc Nga và chồng đại gia  Tin tức 24hHôn lễ 'Đát Kỷ đẹp nhất màn ảnh' và đại gia Hong Kong  VnExpressLễ cưới của 'Đát Kỷ đẹp nhất' và doanh nhân hơn 14 tuổi  Zn",
-          "publisher": "Tin tức 24h",
-          "pub_date": "2026-12-13T02:19:50+00:00"
-        },
-        {
           "title": "Những quán phở 100.000 đồng hút khách ở Hà Nội",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRDlOM1BXVks4QTFCcjRGVFcyTloxRFk5NFR5RWt4UlFFNXZyWnMxMXJ6bkRlM3ZDRUt2ZzhkX2xsck1OMEw3SmxfbVBIZy12SmFJNDVYX210NGlwM0ctbU5ET2JRUHpOdHQtZzYtaVhXdmxTLWU3Y3ZnVzh2T1gtVDREcVVHNC1nOGpUSDZ0THQzMV9tSm81aA?oc=5",
           "description": "Những quán phở 100.000 đồng hút khách ở Hà Nội  Tin tức 24hXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
@@ -748,62 +631,76 @@
           "pub_date": "2026-12-12T22:00:00+00:00"
         },
         {
+          "title": "'Giọng opera số 1 Việt Nam' Đào Tố Loan cùng NSƯT Lan Anh thăng hoa trong đêm nhạc Huy Du",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHFFZW1qdFlZNi1SMEExNmprbFh3cTFEQ3p1ZEUwaldUX1JGcWs5dFluWFF2Sm5PSTBPaGlDQWVsa2RISU1HREtFUmRvQmdGRXA1a3k4U1J5azM4QlpRcDhpeUFDV0ROcUlOUlBLMGJhbXJUYTRRbjZFV1psamx2MnRkZ0RoZ3VMQWlsb1p6bU1jZFlkR2pKV0pBUExMdENLMUkzTHd2LW5lTVdzS1Y0?oc=5",
+          "description": "'Giọng opera số 1 Việt Nam' Đào Tố Loan cùng NSƯT Lan Anh thăng hoa trong đêm nhạc Huy Du  Báo VietNamNetHào hùng và xúc động đêm nhạc 100 năm ngày sinh nhạc sĩ Huy Du  Báo Dân tríĐêm nhạc Huy Du: Hào",
+          "publisher": "Báo VietNamNet",
+          "pub_date": "2026-12-12T01:57:00+00:00"
+        },
+        {
+          "title": "Đám cưới của ngọc nữ showbiz và thiếu gia tập đoàn BĐS: 100 khách mời toàn sao và đại gia đổ bộ, trước cổng mở tiệc bánh dát vàng",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdTdocjJLcURnZzl3ZF8yb3hNTHM5THJIeWt6VFQ1WXdEX1lzZXFNYUFYS0dwTThVNTdxYmZ1c0FUNzdoc2hBWHNUbWoyQjZCUU15cVhFWFlEUUlhamd6ak9ReldhUmgwWmJUN2FnVHl1X1dKME5VY0psaERGbkQtQTQ5OFdfVjdiMTMxVUdWMVZab1VCZGFsTVN5akNUajMxMFJfNl9ZREtDV2dJTmtlTjVOM2Q1UndlVlozT2VsZTdpY25WdmQtYUVua09zTkFSUFB4bndueF9MU2FybmFhQkpqeXpUQ19iZXMwN3Y4S1RQRG9vbzNOcGZVSQ?oc=5",
+          "description": "Đám cưới của ngọc nữ showbiz và thiếu gia tập đoàn BĐS: 100 khách mời toàn sao và đại gia đổ bộ, trước cổng mở tiệc bánh dát vàng  CafeFHôn lễ 'Đát Kỷ đẹp nhất màn ảnh' và đại gia Hong Kong  VnExpress",
+          "publisher": "CafeF",
+          "pub_date": "2026-12-12T14:34:00+00:00"
+        },
+        {
           "title": "Bản làng cách Hà Nội hơn 250km, khách mê mâm cơm đặc sản giá 130.000 đồng/người",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHd5bGVVR29wY1lKaWljby0wYXVtWVhjRGFXTmxlcG42TGVRU3pfNmNrME54V29naXJqakFhSVVKVEZWVTZod2JMQXJta3JDSGtTMVAwNjFJMHh5VWYzaTJ2bXpZbFdlaEtkTUptWWtXZUo4OVVzVXhHMzNoOFJqS0oyOXVHZkl2NHJ1aWhHR195elp6RVFfdGFTSFJqcmRzdnhYZTNGQVlabm5kY3ZvRWhwWXRuVVZCcXlRMnJQWlhlTmc?oc=5",
-          "description": "Bản làng cách Hà Nội hơn 250km, khách mê mâm cơm đặc sản giá 130.000 đồng/người  Tin tức 24hQuán nhà Haha gắn kết người hâm mộ với trải nghiệm ẩm thực  VTV.vnKhám phá \"kho báu\" văn hóa người Dao Tiền:",
-          "publisher": "Tin tức 24h",
-          "pub_date": "2026-12-12T05:00:00+00:00"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQk10cWQ1VEg2OHZ2cU1mdnVlUno2NVdhSDRmZE94LU5ubktMSk1qRmEwNXlzUkMxTlJnaGJtR01RTXpkaWdBUUFEazRtUVlqV0ZhX05iMU5URUE5ZGNXaGlVdDMtQmd6cm1WNzZNTE9UUTQ2d0pEWFdCYUFtZ0M5SllQWDJYOGd5R1FvQXYzQkVDZDVJWng0aFpqQ1AwLUNySG13?oc=5",
+          "description": "Bản làng cách Hà Nội hơn 250km, khách mê mâm cơm đặc sản giá 130.000 đồng/người  Báo VietNamNetQuán nhà Haha gắn kết người hâm mộ với trải nghiệm ẩm thực  VTV.vnKhám phá \"kho báu\" văn hóa người Dao Ti",
+          "publisher": "Báo VietNamNet",
+          "pub_date": "2026-12-11T23:30:00+00:00"
+        },
+        {
+          "title": "Con số may mắn hôm nay 13/12 - số cát lành - số tài lộc 12 con giáp",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY1poWmMtU0ZhY0ZNajY0bVVQN21nWG12NzJOX1BjUW9uMVJRU0VwaE5hMTRCZ0lyTWgtYVk4QVJWUFJrWFlGbEcwLVpnNzBTNVBaYVdVeGF1Z3hNZzVFcHpGNUtIUnpMY3dqcVljaUg1ODZmU2VkMGdSR1VkUFJRR1pkd09La3YxbzBMeGdISGl1eEwyZERWRjNZM2pDVDlmci1UNmJOUG51TUFid3gyaEVB?oc=5",
+          "description": "Con số may mắn hôm nay 13/12 - số cát lành - số tài lộc 12 con giáp  Báo Sức khỏe & Đời sốngTử vi 12 con giáp hôm nay 13/12: Sửu suôn sẻ, Mão tiền bạc dư dả  Tin tức 24hTử vi ngày 13 tháng 12: Những c",
+          "publisher": "Báo Sức khỏe & Đời sống",
+          "pub_date": "2026-12-12T10:09:00+00:00"
         }
       ],
       "sports": [
         {
           "title": "Công nghệ VAR gây bức xúc, biến đại chiến Man City và Chelsea thành trò hề",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY2tOMGptUnBndmNEaG5na2FHZ2FteEg3d2gtTXBsSjhLRm96c1RwWEt5NzVMZjlkTGNGT3NyX1FWSndaVWxfMmtZUEhfM1NENWktYkhJallHMUwzbzJRY0NQRmUyc3h6bGloRDVTODFVekRlV2xObllxdkxNSF9URDh2ekNhZWhzT0MtQzVDODd6XzFvZ0xDaGpOYV9ReWZJODE3UGdDV2pWd0tGbk9uZC1ZMlFIcTFscXoybDJsbnItUnVI?oc=5",
-          "description": "Công nghệ VAR gây bức xúc, biến đại chiến Man City và Chelsea thành trò hề  Báo Dân tríCAY ĐẮNG: Donnarumma bị chính CĐV Man City mỉa mai  Thể Thao 247Chấm điểm Chelsea: Dấu ấn của Rogers - Palmer  bo",
+          "description": "Công nghệ VAR gây bức xúc, biến đại chiến Man City và Chelsea thành trò hề  Báo Dân tríRogers bất ngờ khi Haaland sắm vai... người hùng của Chelsea  Tạp chí Bóng đáMan City hòa Chelsea 3-3 trong ngày ",
           "publisher": "Báo Dân trí",
           "pub_date": "2026-12-13T03:34:00+00:00"
         },
         {
-          "title": "Chung kết U17 World Cup 2026 tối nay: Ai sẽ lên ngôi?",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUZ2R0Z4Y2c2SzBYRFMwR1Y3NmZQUDRMdk1LVXBBbXF3bnpObHV4dzY4VzdDN2p5OTlsUGZUU1g0NXpfNVpyVTZOZUhGUktGODcwbFptSmJiY0lET21YYnJScEctMDNYTVROOVY1SFRmRjBsNnRwd0Rpd0QwdExPTklfQUhtZ2dQYlUyOWxDeFBWaEZrZGl3SjhlVUZxRi1DcjRYc1Jjbw?oc=5",
-          "description": "Chung kết U17 World Cup 2026 tối nay: Ai sẽ lên ngôi?  Báo Dân tríLịch trực tiếp chung kết U17 World Cup: Tây Ban Nha quyết đấu Ý  Báo Tuổi TrẻLịch thi đấu bóng đá hôm nay 13/12: Chung kết U17 World C",
-          "publisher": "Báo Dân trí",
-          "pub_date": "2026-12-13T00:00:00+00:00"
-        },
-        {
           "title": "HLV Kim Sang-sik và công cuộc tái cấu trúc đội tuyển Việt Nam",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORTBKVXdmR3hISWZ0ajg0S3lSS0x3S1F0MExJX0NzcUNvMlFEQTNHd0lCMVF6M1hnWnlUTGFkSTNrVXpHaXRfUnRnaTNfZG5uVjUxdUhYSGEwdTRaX0s4TjJrNVF5d3pPQTc5ZnVYZXhmTHd1NWRWWjh4d0M4d21DRnBfWXBnbmI5SVY5dFg4c1ZDNkRYeC1qMEV2bWdjWjFLNC1aN3diVHQ?oc=5",
-          "description": "HLV Kim Sang-sik và công cuộc tái cấu trúc đội tuyển Việt Nam  Thanh NiênThực hư về thu nhập của HLV Kim Sang-sik  Laodong.vnVFF \"chấm” HLV Cristiano Roland dẫn dắt U23 Việt Nam?  Tin tức 24hBáo Indon",
+          "description": "HLV Kim Sang-sik và công cuộc tái cấu trúc đội tuyển Việt Nam  Thanh NiênThực hư về thu nhập của HLV Kim Sang-sik  Laodong.vnHLV Kim Sang-sik gia hạn với VFF, báo Hàn mong ĐTVN làm nên chuyện ở vòng l",
           "publisher": "Thanh Niên",
           "pub_date": "2026-12-12T17:49:00+00:00"
         },
         {
-          "title": "Ronaldo chế giễu đối thủ từng khiến anh nhận thẻ đỏ ở Saudi Pro League",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnZaVkVMNVRqdUVST21WanZsNDV1LXBYLUcxTWFoUjVZT2FHY05zbUc1eTFVbzllMVBvUzBCTjBITlowTTg4M3NHRVdPUklIVHFWUnluVWkycWw3eV9OQVhsVVJmN3NwbnlER2lTSmhQLUpRbUdhR3dCdWpwVHNQUTlab0hWZ2g1V1FiaUZabGhNYWhTVFFSRFpRcGl2VzBEbmlJT0NsVlE?oc=5",
-          "description": "Ronaldo chế giễu đối thủ từng khiến anh nhận thẻ đỏ ở Saudi Pro League  VnExpressRonaldo ghi danh lịch sử cùng Al Nassr, thoát thẻ đỏ gây tranh cãi  Tin tức 24hNhận định bóng đá Al Nassr vs Al Shabab,",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-13T03:07:24+00:00"
-        },
-        {
-          "title": "Crystal Palace - Man Utd: Cuộc trốn chạy ở Ngoại hạng Anh",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1VwcGpLUm5hTnJ0dlBiUDNTV0IzeE51SFNxdVphZGd6Smx1a0ZWWU5YbndCdUxtVmhtS19HajNtUWFYMmlKUXFpNDZBNWtJUUtPbGIyRHRGTFUyWkNybHM5eHpYd0hycUlIdUxKSnBCc3JUM1dZS3hhZ2VXTHpYMlVsX25vRTY0OUhfMHJ1ajZLSms?oc=5",
-          "description": "Crystal Palace - Man Utd: Cuộc trốn chạy ở Ngoại hạng Anh  VnExpressCơ hội vàng để MU thoát nhóm 'cầm đèn đỏ'  ZnewsĐiềm lành cho Man United từ thống kê ấn tượng của Pochettino  BÁO SÀI GÒN GIẢI PHÓNG",
-          "publisher": "VnExpress",
-          "pub_date": "2026-12-13T03:00:00+00:00"
-        },
-        {
           "title": "Barca lập kỳ tích 134 năm với trận thắng Malaga 6-0",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdmNBU19XUExXazVIR2tETktDVDNJVXJ5czVZSko0N3Y1ZjhZVVh4X1k4X0lnTkNhZWJNaU9zS0xscm9YUno2ZFBrV1lWYnUyaVB6TWs3YWgxekk3VDB2aW9BdUQ4YUxTU1FramsybzF6TF94UjRjUFFxTnlBVDRVR0Y0eTBrUm5f?oc=5",
-          "description": "Barca lập kỳ tích 134 năm với trận thắng Malaga 6-0  Báo VietNamNetFlick giúp Barca phá kỷ lục tồn tại 134 năm  Tạp chí Bóng đáBarca tiếp tục nghiền nát La Liga  VnExpressBarcelona thắng 6-0 đội cuối ",
+          "description": "Barca lập kỳ tích 134 năm với trận thắng Malaga 6-0  Báo VietNamNetBarca tiếp tục nghiền nát La Liga  VnExpressBarcelona thắng 6-0 đội cuối bảng, đẩy Real Madrid vào thế tuyệt vọng  Báo Dân tríSố 9 ẩn",
           "publisher": "Báo VietNamNet",
           "pub_date": "2026-12-12T23:28:00+00:00"
         },
         {
-          "title": "Soi trận Arsenal vs Bournemouth: Pháo thủ tìm lại chiến thắng",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaXo0dHlZN3F2VHlQRlBSMGNFWk5DdTlmUml2RmZPb3pUYXBvMXNJTHR0TVd0YWtoaW94Ykc2VW9uZm5waWRoclhiMEtRNExSeWdXTkhPcGJ5bnJyM1hqZ3BkLTZLa0tXVTVuQ0hnbVNvQllKRHV3YlRUMy1zUndpdXA1RTM3Q01DOS1PeVNkYXlWOGROcmFkUWV4WQ?oc=5",
-          "description": "Soi trận Arsenal vs Bournemouth: Pháo thủ tìm lại chiến thắng  bongda.com.vnNhận định Arsenal vs Bournemouth: Không dễ chấm dứt chuỗi không thắng, 21h00 ngày 13/12/2026  Thể Thao 247HLV Arteta báo tin",
-          "publisher": "bongda.com.vn",
-          "pub_date": "2026-12-12T14:14:00+00:00"
+          "title": "Chung kết U17 World Cup 2026 tối nay: Ai sẽ lên ngôi?",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUZ2R0Z4Y2c2SzBYRFMwR1Y3NmZQUDRMdk1LVXBBbXF3bnpObHV4dzY4VzdDN2p5OTlsUGZUU1g0NXpfNVpyVTZOZUhGUktGODcwbFptSmJiY0lET21YYnJScEctMDNYTVROOVY1SFRmRjBsNnRwd0Rpd0QwdExPTklfQUhtZ2dQYlUyOWxDeFBWaEZrZGl3SjhlVUZxRi1DcjRYc1Jjbw?oc=5",
+          "description": "Chung kết U17 World Cup 2026 tối nay: Ai sẽ lên ngôi?  Báo Dân tríLịch thi đấu bóng đá hôm nay 13/12: Chung kết U17 World Cup  Báo VietNamNetU17 Italy đối đầu U17 Tây Ban Nha ở chung kết U17 World Cup",
+          "publisher": "Báo Dân trí",
+          "pub_date": "2026-12-13T00:00:00+00:00"
+        },
+        {
+          "title": "Ronaldo chế giễu đối thủ từng khiến anh nhận thẻ đỏ ở Saudi Pro League",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnZaVkVMNVRqdUVST21WanZsNDV1LXBYLUcxTWFoUjVZT2FHY05zbUc1eTFVbzllMVBvUzBCTjBITlowTTg4M3NHRVdPUklIVHFWUnluVWkycWw3eV9OQVhsVVJmN3NwbnlER2lTSmhQLUpRbUdhR3dCdWpwVHNQUTlab0hWZ2g1V1FiaUZabGhNYWhTVFFSRFpRcGl2VzBEbmlJT0NsVlE?oc=5",
+          "description": "Ronaldo chế giễu đối thủ từng khiến anh nhận thẻ đỏ ở Saudi Pro League  VnExpressRonaldo ghi danh lịch sử cùng Al Nassr, thoát thẻ đỏ gây tranh cãi  Tin tức 24hKết quả bóng đá Al Nassr vs Al Shabab: R",
+          "publisher": "VnExpress",
+          "pub_date": "2026-12-13T03:07:24+00:00"
+        },
+        {
+          "title": "HLV Lee Young Jin giúp 10 người Đà Nẵng cầm hòa Hà Tĩnh",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkw0N2REaUpXNEY2SnNDT0poVC1GT21Mem9FdUd5cHNGendxZVg4X3dTekFoNFFwTkl6SUpiT1EtSzNHN3FyYVdBMlZUTGNFdEhQUVZ3YXhtS2VYcjdjYjB5SkxoQzRPazVneGc3U2xkWkVPU0Qtd3Qxby1iUjh2TGpUVW1tWkRjTjB6eFRRS3FCeEg1czRxR01VOFd0UQ?oc=5",
+          "description": "HLV Lee Young Jin giúp 10 người Đà Nẵng cầm hòa Hà Tĩnh  Báo Tuổi TrẻNghịch lý của Hồng Lĩnh Hà Tĩnh: Cứ chơi hơn người là thủng lưới, mất điểm  Báo Dân ViệtBa trận chơi hơn người - ba lần Hồng Lĩnh H",
+          "publisher": "Báo Tuổi Trẻ",
+          "pub_date": "2026-12-12T14:07:00+00:00"
         },
         {
           "title": "Đội bóng vô danh châu Phi tạo địa chấn, loại Palmeiras để gặp PSG",
@@ -813,53 +710,60 @@
           "pub_date": "2026-12-12T23:33:37+00:00"
         },
         {
-          "title": "Tiền vệ nhập tịch Đỗ Hoàng Hên báo tin vui",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN3RGLUxVM1JuOUhoTnUyQy1UTEJWMmlUNWxYNUc3X1BPN1h3QlVhODdJc01lZE9kMzFpbk1OZzAwLWxKbXM2cnFBYzE3MWdiNUgzdWZjc01oOEY4RHpueG43ZTFhcDBFNFR2OXF0NjZEVTNfTUJDSksyN1hOeUJaWm5tTENCUllkbmNYVUtaSWZIeThR?oc=5",
-          "description": "Tiền vệ nhập tịch Đỗ Hoàng Hên báo tin vui  Tin tức 24hXem thêm tiêu đề và góc nhìn khác trên Google Tin tức",
-          "publisher": "Tin tức 24h",
-          "pub_date": "2026-12-12T17:04:27+00:00"
+          "title": "Kane đạt đẳng cấp Messi và Ronaldo nhờ Mourinho",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGNHSUowdW5KNjdFUHdLVzFTX0tENURYTWdGWGJWMHFEU016aXdEOW56UHRsM0luLVBMMEJySEtDbmhSV2NJZFE3VlZOZW40czBlMEtDY3ZwWV8tTzE3NU1GM0JRazlyN21jbUlGdVpjV3pvRWpYcElKMEwwX09JNXJxbmZqNnhE?oc=5",
+          "description": "Kane đạt đẳng cấp Messi và Ronaldo nhờ Mourinho  ZnewsHarry Kane: ‘Jose Mourinho đã giúp tôi giành Quả bóng vàng’  Tạp chí Bóng đáHarry Kane tiết lộ bí quyết giành Quả bóng vàng: châm cứu  Tuổi Trẻ Cư",
+          "publisher": "Znews",
+          "pub_date": "2026-12-12T23:02:17+00:00"
         },
         {
-          "title": "Sao Việt kiều lò Man City bùng nổ ở giải hạng Nhất",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNm1wdzBORXZ6MXdadXd0WDlJQWRJWVhXY0xzRGVDOE9IdzNjRjdoeVhfSGVHZ05uV3pzWUtxTUFFcHRoUUM3R2lLVWl5R19rOEc2cjFxbmc0Q1BoT2pIMFFmbXNudTk3MHh5eDFIZXktOFZoZkpjRldYZjhjNWZfQnVNeTBseEYxdThxRC1mYXFIYjJnQW41TGhhZw?oc=5",
-          "description": "Sao Việt kiều lò Man City bùng nổ ở giải hạng Nhất  Thể Thao 247Xuân Thiện Phú Thọ thắng trận thứ 5 liên tiếp ở Giải hạng nhất  Báo Tuổi TrẻSao Việt kiều ăn tập tại Anh rực sáng, liên tiếp gây ấn tượn",
-          "publisher": "Thể Thao 247",
-          "pub_date": "2026-12-12T23:29:00+00:00"
+          "title": "Tin tức về chuyển nhượng 12/12: Rudiger về MU, Chelsea lấy Cherki",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU2YzWTlYWndtMHFreWY3VVhsazF1VTNkNnhFVVp4a2VXNWI1Mk1FNFVsQTNFSlluVHVxMnBWVTdGZXBOQzBVX3FrMmxlNjd0Tmt0TjBZMmZpSk9ndmNlcG9pMUdMVW1neGtRUjNWX3cwaWl2aUVaakpTd0xpdEdGNmtSMDFoY0tRazhHTi1CLXZVbk1aQ0xVNVA4dVViUQ?oc=5",
+          "description": "Tin tức về chuyển nhượng 12/12: Rudiger về MU, Chelsea lấy Cherki  Báo VietNamNetPochettino ra điều kiện cho các tân binh MU  ZnewsPochettino chờ 3 'viện binh' trị giá 172 triệu euro  Tạp chí Bóng đáP",
+          "publisher": "Báo VietNamNet",
+          "pub_date": "2026-12-12T06:06:00+00:00"
         },
         {
           "title": "Billiards: Trần Quyết Chiến nhận gần nửa tỉ đồng vì vô địch World Cup, bứt phá vào tốp được đặc cách",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUy1DRk1USVJsYXlSLVF0SERsd1JCT1ZVWEZhR0lCMUlCS3Q3bG9uMDdtNFYyYzZDSnEtQnJrSmplX1lNNUQxR2h5N3NQR1NzUm85bHNwUVUtRE8zRWdsRGpWVnB2Tk9BLTJ0WmlpVEg2bXBVZDF4S2oyeUVSTjBvU1ZjZi1Fb0taZlFRX1FtWmlYc2dvY0RJX0lkVGh3eW1SRjJfbkc0Z3hxcmNqTWlLM2NlTW4tM2x2dEU4VFRNLXZ1aWNmcU0wTzlnZjNUejV5Qko3Q1ZEc3k?oc=5",
-          "description": "Billiards: Trần Quyết Chiến nhận gần nửa tỉ đồng vì vô địch World Cup, bứt phá vào tốp được đặc cách  Thanh NiênTrần Quyết Chiến lần thứ 5 vô địch World Cup billiard  VnExpressCơ thủ Trần Quyết Chiến ",
+          "description": "Billiards: Trần Quyết Chiến nhận gần nửa tỉ đồng vì vô địch World Cup, bứt phá vào tốp được đặc cách  Thanh NiênTrần Quyết Chiến lần thứ 5 vô địch World Cup billiard  VnExpressTrần Quyết Chiến trở lại",
           "publisher": "Thanh Niên",
           "pub_date": "2026-12-12T22:41:00+00:00"
         },
         {
           "title": "Liverpool bỏ lỡ cơ hội vượt Man City, áp sát Arsenal",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBBSzBvWDhWeW82THRtSUhwZERnZElHZkJRX0hQNm1JUjJzcTgtQnhGcEJkblVtMjZ2anVILTEzU1RaeFR2SkJFTTlnV01rMmU3MldqdlplV1J3alJlRjBmSUpqTG5SOVFfQmxOajUtWkt0Q3pJZEZJXzRHYjJWOC1HTmxEN2RGU0dNNmJzZDgyelVHMkRKVWcwdjRDS3RRNFhBdWlKbw?oc=5",
-          "description": "Liverpool bỏ lỡ cơ hội vượt Man City, áp sát Arsenal  Báo Dân tríTrực tiếp Liverpool vs Leeds: Leeds nhỉnh hơn trong thế trận cân bằng, chưa có bàn thắng  Báo Nghệ AnLiverpool tái lập kỷ lục buồn mà S",
+          "description": "Liverpool bỏ lỡ cơ hội vượt Man City, áp sát Arsenal  Báo Dân tríFlorian Wirtz lên dây cót tinh thần cho Liverpool trước trận gặp Leeds  bongda.com.vnLiverpool không thắng ba trận liên tiếp  VnExpress",
           "publisher": "Báo Dân trí",
           "pub_date": "2026-12-12T22:59:01+00:00"
         },
         {
           "title": "Dấu ấn Đại hội Thể thao toàn quốc 2026 - Kỳ 1: Bùng nổ về khán giả và lượt xem",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNnNoVVRETDdiNDFTSHBRcHRKZ1dEOHF1U1V5ZEQ5YkViNi1Gb1NvaDRuRlMzUTEyMHRHV01QZ1Y1WndFdXVkUjZRcm9od2JTWGdHenJFWlN2OTI5SXVXOTg2dERlXzhkb1R1VnNJaG5UNXFDb1lxMG5VSklOT3NUUllvbVFhd3NjSFdOTkVmTS1iYXNDbFNtbi1rdU1LTl9TdFpLM0pvbmxWbjNNeW1VdVdSMlVkdlU2?oc=5",
-          "description": "Dấu ấn Đại hội Thể thao toàn quốc 2026 - Kỳ 1: Bùng nổ về khán giả và lượt xem  Báo Tuổi TrẻLý do Đại hội Thể thao bế mạc ở rạp xiếc Phú Thọ 1.395 tỷ đồng  Báo Tiền PhongChiến lược giúp đoàn thể thao ",
+          "description": "Dấu ấn Đại hội Thể thao toàn quốc 2026 - Kỳ 1: Bùng nổ về khán giả và lượt xem  Báo Tuổi TrẻBế mạc hoành tráng ở rạp xiếc 1.395 tỷ đồng, chủ nhà TPHCM ghi điểm  Báo Tiền PhongChiến lược giúp đoàn thể ",
           "publisher": "Báo Tuổi Trẻ",
           "pub_date": "2026-12-12T22:00:00+00:00"
         },
         {
-          "title": "Nhà báo Arab: Ronaldo có thể sang Việt Nam cùng Al Nassr",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYk1TRDNaM0VFaHVvRTFVaE9YcmEtQlB5MVd2bGFNOU02eDd2Y2lXR3RKdUk1THVNeC1oMndoTFR2b3ltZWhwZnR0U1hsUUpJandfOWlDbmtlZ0U5aE5uelA5MUxCWnZrdVY4eEtGVktFR3hlU0kxYnlTRXUtZ2s1Rk94dXhWUXRlUTBqTFJ0dGV5cG9w?oc=5",
-          "description": "Nhà báo Arab: Ronaldo có thể sang Việt Nam cùng Al Nassr  VnExpressTruyền thông thế giới phản ứng khi MU sang Việt Nam  ZnewsMan Utd đạt thỏa thuận sang Việt Nam thi đấu ở SVĐ lớn nhất thế giới  Báo D",
+          "title": "Crystal Palace - Man Utd: Cuộc trốn chạy ở Ngoại hạng Anh",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1VwcGpLUm5hTnJ0dlBiUDNTV0IzeE51SFNxdVphZGd6Smx1a0ZWWU5YbndCdUxtVmhtS19HajNtUWFYMmlKUXFpNDZBNWtJUUtPbGIyRHRGTFUyWkNybHM5eHpYd0hycUlIdUxKSnBCc3JUM1dZS3hhZ2VXTHpYMlVsX25vRTY0OUhfMHJ1ajZLSms?oc=5",
+          "description": "Crystal Palace - Man Utd: Cuộc trốn chạy ở Ngoại hạng Anh  VnExpressNhận định Crystal Palace vs MU, 02h00 ngày 14/12: ‘Tử chiến’ nơi đáy nước  Báo Tiền PhongĐiềm lành cho Man United từ thống kê ấn tượ",
           "publisher": "VnExpress",
-          "pub_date": "2026-12-12T17:01:54+00:00"
+          "pub_date": "2026-12-13T03:00:00+00:00"
         },
         {
-          "title": "Với Palmer và Rogers, Premier League lại có những ‘bad boy’",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjZuMU9Naktsa0gwQV9kZXNDeHRTSEpYZU1wc1BlbXlLdzcwbG9mSGpBWTBJbHNYSjM5X25wSDRKUUVjX19Kd0RwLWNFelZGVl91MUhIRGR3dUtqc0s4UDdXQ1FCOEpGTjNxMXA5VzNTYUYzdFV0RVFEY0pWb3dOTHNlZjlGcWl4Vm13b1NSVV9DMEFzeTBlODlEcUQxdXU4NWNwSzBMXzdmRlNRLWc?oc=5",
-          "description": "Với Palmer và Rogers, Premier League lại có những ‘bad boy’  Tạp chí Bóng đáTình bạn đẹp phía sau ồn ào của Palmer và Rogers  VnExpressGary Neville: “Palmer và Rogers cần đưa Chelsea thành cỗ máy chiế",
-          "publisher": "Tạp chí Bóng đá",
-          "pub_date": "2026-12-13T01:00:04+00:00"
+          "title": "Soi trận Arsenal vs Bournemouth: Pháo thủ tìm lại chiến thắng",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaXo0dHlZN3F2VHlQRlBSMGNFWk5DdTlmUml2RmZPb3pUYXBvMXNJTHR0TVd0YWtoaW94Ykc2VW9uZm5waWRoclhiMEtRNExSeWdXTkhPcGJ5bnJyM1hqZ3BkLTZLa0tXVTVuQ0hnbVNvQllKRHV3YlRUMy1zUndpdXA1RTM3Q01DOS1PeVNkYXlWOGROcmFkUWV4WQ?oc=5",
+          "description": "Soi trận Arsenal vs Bournemouth: Pháo thủ tìm lại chiến thắng  bongda.com.vnNhận định Arsenal vs Bournemouth, 21h00 ngày 13/12: Cơ hội bứt phá  Báo Tiền PhongArteta báo tin vui về chấn thương Bukayo S",
+          "publisher": "bongda.com.vn",
+          "pub_date": "2026-12-12T14:14:00+00:00"
+        },
+        {
+          "title": "Vinicius trở thành bài toán 400 triệu euro",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZjBtd3k1SWg3RF80UE9OY3NqMUhaNU1tLUNtSElmZUJjc2tIc1VLSVZCX29BS0JwZTlJTkVDLW4zcEZaeEVlanhYWTdBdXBPNG1Bdmk2T2c0RGx5eVRCZF9nb0ttLXVreVhWT2Fqd2ZjNW54dzJLZDdmZ1E3VUMxVmt3?oc=5",
+          "description": "Vinicius trở thành bài toán 400 triệu euro  ZnewsVinicius, đã đến lúc lên chuyến bay rời Real Madrid rồi!  Tạp chí Bóng đáReal thắng Arsenal không cần Vinicius, Mourinho cao hứng ra quyết định  Tin tứ",
+          "publisher": "Znews",
+          "pub_date": "2026-12-12T23:00:23+00:00"
         }
       ],
       "health": []
@@ -869,6 +773,30 @@
         "name": "VnExpress",
         "type": "articles",
         "items": [
+          {
+            "title": "Angelina Jolie đi thảm đỏ cùng vợ tỷ phú giàu nhất châu Á",
+            "link": "https://vnexpress.net/angelina-jolie-di-tham-do-cung-vo-ty-phu-giau-nhat-chau-a-5155558.html",
+            "description": "Angelina Jolie diện trang phục truyền thống Ấn Độ, nắm tay bà Nita Ambani - vợ tỷ phú giàu nhất châu Á - tại sự kiện ở Mumbai.",
+            "pub_date": "2026-12-13T04:40:19+00:00"
+          },
+          {
+            "title": "Các doanh nghiệp bất động sản đã vay thêm 4,3 tỷ USD năm nay",
+            "link": "https://vnexpress.net/cac-doanh-nghiep-bat-dong-san-da-vay-them-4-3-ty-usd-nam-nay-5155464.html",
+            "description": "Tính đến ngày 30/9, dư nợ tăng thêm của các doanh nghiệp bất động sản nhà ở đạt 112.379 tỷ đồng, tương đương 4,3 tỷ USD, trong đó Vinhomes chiếm 84% mức tăng này.",
+            "pub_date": "2026-12-13T04:30:06+00:00"
+          },
+          {
+            "title": "Khách Ấn Độ tiêu tiền tại Việt Nam gần gấp đôi Thái Lan",
+            "link": "https://vnexpress.net/khach-an-do-tieu-tien-tai-viet-nam-gan-gap-doi-thai-lan-5155570.html",
+            "description": "Khách Ấn Độ chi trung bình 36,5 triệu đồng cho mỗi chuyến đi Việt Nam, gần gấp đôi mức chi tại Thái Lan, theo dữ liệu của nền tảng du lịch CREW.",
+            "pub_date": "2026-12-13T04:30:00+00:00"
+          },
+          {
+            "title": "Green SM ra mắt dịch vụ taxi thuần điện tại Thụy Điển",
+            "link": "https://vnexpress.net/green-sm-ra-mat-dich-vu-taxi-thuan-dien-tai-thuy-dien-5155597.html",
+            "description": "Với đội xe điện VinFast VF 6 và dịch vụ taxi Green SM hoạt động 24/7, người dân Thụy Điển cùng du khách có thêm lựa chọn di chuyển.",
+            "pub_date": "2026-12-13T04:30:00+00:00"
+          },
           {
             "title": "Ông Trump: Ông Putin sẽ họp trực tuyến tại hội nghị thượng đỉnh G20",
             "link": "https://vnexpress.net/ong-trump-ong-putin-se-hop-truc-tuyen-tai-hoi-nghi-thuong-dinh-g20-5155577.html",
@@ -934,30 +862,6 @@
             "link": "https://vnexpress.net/hang-nghin-fan-cung-buc-tuong-hat-mung-sinh-nhat-tran-lap-5155565.html",
             "description": "Hơn 3.000 khán giả cùng các thành viên Bức Tường hát mừng sinh nhật cố nhạc sĩ Trần Lập trong concert TIX3 Live Tour 2026, tối 12/12.",
             "pub_date": "2026-12-13T02:59:48+00:00"
-          },
-          {
-            "title": "Ông Netanyahu dọa 'khiến đường phố bùng cháy'",
-            "link": "https://vnexpress.net/ong-netanyahu-doa-khien-duong-pho-bung-chay-5155559.html",
-            "description": "Ông Netanyahu đưa ra \"những lời lẽ gay gắt\" trong cuộc gặp bàn giao quyền lực cho đối thủ Eisenkot, dọa khiến đường phố Israel bùng cháy.",
-            "pub_date": "2026-12-13T02:59:41+00:00"
-          },
-          {
-            "title": "Xiêm La là tên gọi cũ của quốc gia Đông Nam Á nào?",
-            "link": "https://vnexpress.net/xiem-la-la-ten-goi-cu-cua-quoc-gia-dong-nam-a-nao-5154915.html",
-            "description": "Một đất nước quen thuộc từng mang tên Xiêm La, bạn có biết tên gọi này gắn với quốc gia nào và được sử dụng trong bao lâu?",
-            "pub_date": "2026-12-13T02:45:00+00:00"
-          },
-          {
-            "title": "Vinamilk: 'Khi nội dung trở nên vô hạn, giá trị thật sẽ vô giá'",
-            "link": "https://vnexpress.net/vinamilk-khi-noi-dung-tro-nen-vo-han-gia-tri-that-se-vo-gia-5155329.html",
-            "description": "Đại diện Vinamilk cho rằng doanh nghiệp cần kết hợp sức mạnh sáng tạo nội dung với giá trị thực chất, lấy bản sắc, tri thức và hành động làm nền tảng tạo dựng niềm tin trong kỷ nguyên số.",
-            "pub_date": "2026-12-13T02:43:16+00:00"
-          },
-          {
-            "title": "Hà Nội thành lập quỹ cho đổi mới sáng tạo",
-            "link": "https://vnexpress.net/ha-noi-thanh-lap-quy-cho-doi-moi-sang-tao-5155562.html",
-            "description": "HANSTIF của Hà Nội được định hướng hỗ trợ nghiên cứu, thương mại hóa công nghệ và phát triển doanh nghiệp đổi mới sáng tạo, cùng hai nền tảng số iHanoi và HanoiNext.",
-            "pub_date": "2026-12-13T02:41:02+00:00"
           }
         ]
       }
