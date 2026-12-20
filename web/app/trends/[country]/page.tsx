@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Flag } from "@/components/Flag";
 import { CountryTabs } from "@/components/trends/CountryTabs";
+import { RelativeTime } from "@/components/trends/RelativeTime";
 import {
   ArticlesView,
   GoogleNewsView,
@@ -16,12 +17,12 @@ import {
   SOURCE_LABELS,
   SOURCE_SLUG_TO_KEY,
   countryMeta,
-  formatRelative,
   isValidCountry,
   loadCountry,
   type Article,
   type PressGroup,
 } from "@/lib/trends";
+import { formatRelative } from "@/lib/relative";
 
 export function generateStaticParams() {
   return COUNTRIES.map((c) => ({ country: c.code }));
@@ -84,7 +85,7 @@ export default async function CountryTrendsPage(
                 className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse"
                 aria-hidden
               />
-              {formatRelative(updated)}
+              <RelativeTime iso={updated} initial={formatRelative(updated)} />
             </span>
           </div>
         </div>

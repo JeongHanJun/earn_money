@@ -184,23 +184,6 @@ export function countryMeta(code: string) {
 
 // ===== 유틸 =====
 
-export function formatRelative(iso: string): string {
-  if (!iso) return "";
-  try {
-    const d = new Date(iso);
-    const diff = Date.now() - d.getTime();
-    const mins = Math.floor(diff / 60000);
-    if (mins < 1) return "방금";
-    if (mins < 60) return `${mins}분 전`;
-    const hours = Math.floor(mins / 60);
-    if (hours < 24) return `${hours}시간 전`;
-    const days = Math.floor(hours / 24);
-    return `${days}일 전`;
-  } catch {
-    return "";
-  }
-}
-
 export function formatCount(n: number): string {
   if (!n) return "0";
   if (n >= 1_000_000_000) return `${(n / 1_000_000_000).toFixed(1)}B`;

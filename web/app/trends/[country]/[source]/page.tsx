@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CountryTabs } from "@/components/trends/CountryTabs";
+import { RelativeTime } from "@/components/trends/RelativeTime";
 import {
   ArticlesView,
   GoogleNewsView,
@@ -15,13 +16,13 @@ import {
   SOURCE_LABELS,
   SOURCE_SLUG_TO_KEY,
   countryMeta,
-  formatRelative,
   isValidCountry,
   isValidSource,
   loadCountry,
   type Article,
   type PressGroup,
 } from "@/lib/trends";
+import { formatRelative } from "@/lib/relative";
 
 export function generateStaticParams() {
   const params: Array<{ country: string; source: string }> = [];
@@ -86,7 +87,7 @@ export default async function SourceDetailPage(
             className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse"
             aria-hidden
           />
-          {formatRelative(updated)}
+          <RelativeTime iso={updated} initial={formatRelative(updated)} />
         </div>
       </header>
 
