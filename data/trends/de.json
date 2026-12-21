@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T23:01:53.078024+00:00",
+  "fetched_at": "2026-12-21T00:01:43.774481+00:00",
   "data": {
     "country_code": "de",
     "country_name": "독일",
@@ -7,6 +7,49 @@
     "google_trends": [
       {
         "rank": 1,
+        "keyword": "daisy ridley",
+        "traffic": "100+",
+        "pub_date": "2026-12-20T23:10:00+00:00",
+        "articles": [
+          {
+            "title": "STAR WARS Fans Are Giving Up on Daisy Ridley’s Rey Movie After 3 Years of Waiting",
+            "url": "https://geektyrant.com/news/star-wars-fans-are-giving-up-on-daisy-ridleys-rey-movie-after-3-years-of-waiting",
+            "source": "GeekTyrant"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "keyword": "kate beckinsale",
+        "traffic": "100+",
+        "pub_date": "2026-12-20T23:00:00+00:00",
+        "articles": [
+          {
+            "title": "‘Underworld’ star Sophia Myles claims Kate Beckinsale requested she not return for sequels",
+            "url": "https://ew.com/underworld-sophia-myles-claims-kate-beckinsale-requested-she-not-return-for-sequels-12392567",
+            "source": "Entertainment Weekly"
+          },
+          {
+            "title": "23 Years Later, ‘Underworld’ Star Officially Confirms Why She Didn’t Return for the Sequels",
+            "url": "https://collider.com/underworld-sequel-return-sophia-myles-blocked-kate-beckinsale/",
+            "source": "Collider"
+          },
+          {
+            "title": "What did Sophia Myles say about Kate Beckinsale? Her Underworld sequels claim, and what is unconfirmed",
+            "url": "https://www.nacionale.com/en/articles/what-did-sophia-myles-say-about-kate-beckinsale-underworld-sequels-claim",
+            "source": "Nacionale"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "keyword": "das fest der liebe",
+        "traffic": "200+",
+        "pub_date": "2026-12-20T22:50:00+00:00",
+        "articles": []
+      },
+      {
+        "rank": 4,
         "keyword": "dune 3 kritik",
         "traffic": "100+",
         "pub_date": "2026-12-20T22:40:00+00:00",
@@ -17,9 +60,9 @@
             "source": "tagesschau.de"
           },
           {
-            "title": "„Avengers: Doomsday“ und „Dune: Part III“ sorgen für Rekord an Kinokassen",
-            "url": "https://www.deutschlandfunk.de/avengers-doomsday-und-dune-part-iii-sorgen-fuer-rekord-an-kinokassen-102.html",
-            "source": "Deutschlandfunk"
+            "title": "\"Dunesday\" sorgt für Rekordeinnahmen an Kinokassen",
+            "url": "https://www.zdfheute.de/panorama/avengers-doomsday-dune-dunesday-kino-rekord-100.html",
+            "source": "ZDFheute"
           },
           {
             "title": "Denis Villeneuve über James Bond: „Genau danach suche ich. Und Robert hat dafür eine geniale Begabung“",
@@ -29,7 +72,7 @@
         ]
       },
       {
-        "rank": 2,
+        "rank": 5,
         "keyword": "malaika mihambo",
         "traffic": "500+",
         "pub_date": "2026-12-20T22:20:00+00:00",
@@ -52,30 +95,7 @@
         ]
       },
       {
-        "rank": 3,
-        "keyword": "jude bellingham",
-        "traffic": "200+",
-        "pub_date": "2026-12-20T22:20:00+00:00",
-        "articles": [
-          {
-            "title": "Cristiano Ronaldo 6th: Real Madrid's top 100 most valuable players in history ranked",
-            "url": "https://www.transfermarkt.com/cristiano-ronaldo-6th-real-madrids-top-100-most-valuable-players-in-history-ranked/view/news/492461",
-            "source": "Transfermarkt"
-          },
-          {
-            "title": "Five Real Madrid players included in La Liga's most valuable XI",
-            "url": "https://www.gazetaexpress.com/en/Five-Real-Madrid-players-are-included-in-the-11-most-valuable-players-in-La-Liga/",
-            "source": "Gazeta Express"
-          },
-          {
-            "title": "Bellingham steals Mbappe's thunder as Vinicius emerges as Real Madrid's biggest loser",
-            "url": "https://www.goal.com/en/news/bellingham-steals-mbappe-s-thunder-as-vinicius-emerges-as-real-madrid-s-biggest-loser/blt4da36a4de316f946",
-            "source": "Goal.com"
-          }
-        ]
-      },
-      {
-        "rank": 4,
+        "rank": 6,
         "keyword": "franziska van almsick",
         "traffic": "500+",
         "pub_date": "2026-12-20T22:20:00+00:00",
@@ -98,9 +118,32 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 7,
+        "keyword": "jude bellingham",
+        "traffic": "200+",
+        "pub_date": "2026-12-20T22:20:00+00:00",
+        "articles": [
+          {
+            "title": "Cristiano Ronaldo 6th: Real Madrid's top 100 most valuable players in history ranked",
+            "url": "https://www.transfermarkt.com/cristiano-ronaldo-6th-real-madrids-top-100-most-valuable-players-in-history-ranked/view/news/492461",
+            "source": "Transfermarkt"
+          },
+          {
+            "title": "Five Real Madrid players included in La Liga's most valuable XI",
+            "url": "https://www.gazetaexpress.com/en/Five-Real-Madrid-players-are-included-in-the-11-most-valuable-players-in-La-Liga/",
+            "source": "Gazeta Express"
+          },
+          {
+            "title": "Bellingham steals Mbappe's thunder as Vinicius emerges as Real Madrid's biggest loser",
+            "url": "https://www.goal.com/en/news/bellingham-steals-mbappe-s-thunder-as-vinicius-emerges-as-real-madrid-s-biggest-loser/blt4da36a4de316f946",
+            "source": "Goal.com"
+          }
+        ]
+      },
+      {
+        "rank": 8,
         "keyword": "zweizeitige geburt",
-        "traffic": "5000+",
+        "traffic": "10000+",
         "pub_date": "2026-12-20T22:10:00+00:00",
         "articles": [
           {
@@ -121,9 +164,9 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 9,
         "keyword": "deportivo de la coruna vs real madrid standings",
-        "traffic": "1000+",
+        "traffic": "2000+",
         "pub_date": "2026-12-20T22:10:00+00:00",
         "articles": [
           {
@@ -132,19 +175,19 @@
             "source": "BBC"
           },
           {
-            "title": "Immediate Reaction: Deportivo de A Coruña 0-3 Real Madrid",
-            "url": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116922/immediate-reaction-deportivo-de-a-coruna-0-3-real-madrid",
-            "source": "Managing Madrid"
+            "title": "Real Madrid player ratings vs Deportivo La Coruna: Kylian Mbappe double and brilliant Arda Guler sink the hosts",
+            "url": "https://www.goal.com/en/news/real-madrid-player-ratings-vs-deportivo-la-coruna-kylian-mbappe-double-and-brilliant-arda-guler-sink-the-hosts/blt310af51c4a717ac4",
+            "source": "Goal.com"
           },
           {
-            "title": "Deportivo de A Coruna vs. Real Madrid Predictions: Why History Is on Mourinho’s Side",
-            "url": "https://www.si.com/soccer/deportivo-de-a-coruna-vs-real-madrid-predictions-la-liga-12-20-26",
-            "source": "Sports Illustrated"
+            "title": "Real Madrid Training Session And Press Conference",
+            "url": "https://www.reutersconnect.com/item/real-madrid-training-session-and-press-conference/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBZOVVIUEo",
+            "source": "Reuters Connect"
           }
         ]
       },
       {
-        "rank": 7,
+        "rank": 10,
         "keyword": "deportivo - real madrid puan durumları",
         "traffic": "1000+",
         "pub_date": "2026-12-20T22:10:00+00:00",
@@ -160,78 +203,9 @@
             "source": "Cumhuriyet"
           },
           {
-            "title": "Jose Mourinho’dan Arda Güler örneği! ‘Neden oynamıyor diye soracaksınız’",
-            "url": "https://www.sabah.com.tr/trend/galeri/spor/jose-mourinhodan-arda-guler-ornegi-neden-oynamiyor-diye-soracaksiniz",
-            "source": "Sabah"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "keyword": "ricky evans",
-        "traffic": "2000+",
-        "pub_date": "2026-12-20T22:00:00+00:00",
-        "articles": [
-          {
-            "title": "PDC World Darts Championship 2027 LIVE: Jermaine Wattimena vs Ricky Evans - scores, results & updates",
-            "url": "https://www.bbc.com/sport/darts/live/c3j4r4xwdwpzt",
-            "source": "BBC"
-          },
-          {
-            "title": "Ricky Evans swears at Jermaine Wattimena as darts stars clash in furious scenes",
-            "url": "https://www.express.co.uk/sport/othersport/2275796/ricky-evans-jermaine-wattimena-world-darts-championship",
-            "source": "Daily Express"
-          },
-          {
-            "title": "Wattimena Faces Evans in PDC World Championship Second Round",
-            "url": "https://beritajejaring.co.id/en/wattimena-evans-world-championship",
-            "source": "BeritaJejaring.co.id"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "keyword": "michael mronz",
-        "traffic": "500+",
-        "pub_date": "2026-12-20T22:00:00+00:00",
-        "articles": [
-          {
-            "title": "Mronz: München hat \"überzeugende Argumente\" für Olympia",
-            "url": "https://www.zdf.de/video/shows/sportler-des-jahres-140/dosb-praesident-michael-mronz-talk-100",
-            "source": "ZDF"
-          },
-          {
-            "title": "IHK setzt auf Olympische Spiele",
-            "url": "https://www.donaukurier.de/lokales/region-augsburg/ihk-setzt-auf-olympische-spiele-22663268",
-            "source": "Donaukurier"
-          },
-          {
-            "title": "\"Sportler des Jahres 2026\": DOSB-Präsident Mronz wirbt für Olympia in München",
-            "url": "https://www.zdfheute.de/sport/sportler-des-jahres-2026-dosb-praesident-michael-mronz-100.html",
-            "source": "ZDFheute"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "keyword": "louis kleemeyer",
-        "traffic": "200+",
-        "pub_date": "2026-12-20T22:00:00+00:00",
-        "articles": [
-          {
-            "title": "Sportler des Jahres 2026: Zverev überrascht bei der Siegerehrung",
-            "url": "https://www.bild.de/sport/olympia/sportler-des-jahres-2026-zverev-ueberrascht-bei-der-siegerehrung-6b28494db95cbfb855acdedc",
-            "source": "BILD"
-          },
-          {
-            "title": "\"Special Olympics Sportler\" 2026: Louis Kleemeyer",
-            "url": "https://www.zdf.de/video/shows/sportler-des-jahres-140/2026-special-olympics-sportler-100",
-            "source": "ZDF"
-          },
-          {
-            "title": "Louis Kleemeyer ist \"Special Olympics Sportler des Jahres\"",
-            "url": "https://www.sport1.de/news/mehr-sport/2026/12/louis-kleemeyer-ist-special-olympics-sportler-des-jahres",
-            "source": "SPORT1"
+            "title": "CANLI | Deportivo A Coruna - Real Madrid (ARDA GÜLER İLK 11'DE)",
+            "url": "https://www.fanatik.com.tr/real-madrid/canli-deportivo-a-coruna-real-madrid-arda-guler-ilk-11de-2648833",
+            "source": "Fanatik"
           }
         ]
       }
@@ -244,8 +218,8 @@
         "channel": "Helene Fischer (Official)",
         "thumbnail": "https://i.ytimg.com/vi/JsDM6YcqUy4/mqdefault.jpg",
         "published_at": "2026-12-20T19:00:20Z",
-        "view_count": 16450,
-        "like_count": 573
+        "view_count": 22768,
+        "like_count": 619
       },
       {
         "rank": 2,
@@ -254,18 +228,18 @@
         "channel": "MAPPA CHANNEL",
         "thumbnail": "https://i.ytimg.com/vi/FN42T38Ok4k/mqdefault.jpg",
         "published_at": "2026-12-20T03:29:35Z",
-        "view_count": 6327096,
-        "like_count": 210920
+        "view_count": 6451363,
+        "like_count": 214124
       },
       {
         "rank": 3,
-        "video_id": "bRbxymWQFG0",
-        "title": "Mein SELTENSTES Tier in SNIPE FOR ANIMALS 😳 | Mohi Plays",
-        "channel": "Mohi Plays",
-        "thumbnail": "https://i.ytimg.com/vi/bRbxymWQFG0/mqdefault.jpg",
-        "published_at": "2026-12-20T13:00:16Z",
-        "view_count": 154604,
-        "like_count": 2357
+        "video_id": "tFTDWFkTxJU",
+        "title": "😱🔥Der GROßE FINALE BOSS-FIGHT der ARK VILLA! Und es LÄUFT anders als GEPLANT - Trymacs",
+        "channel": "Trymacs",
+        "thumbnail": "https://i.ytimg.com/vi/tFTDWFkTxJU/mqdefault.jpg",
+        "published_at": "2026-12-20T10:15:11Z",
+        "view_count": 216355,
+        "like_count": 4294
       },
       {
         "rank": 4,
@@ -274,8 +248,8 @@
         "channel": "Bonez MC - Topic",
         "thumbnail": "https://i.ytimg.com/vi/U1A9M9n1dw0/mqdefault.jpg",
         "published_at": "2026-12-20T19:02:17Z",
-        "view_count": 11898,
-        "like_count": 1351
+        "view_count": 15489,
+        "like_count": 1437
       },
       {
         "rank": 5,
@@ -284,18 +258,18 @@
         "channel": "ONE PIECE Official - ENG",
         "thumbnail": "https://i.ytimg.com/vi/civowa4OAF8/mqdefault.jpg",
         "published_at": "2026-12-20T08:45:06Z",
-        "view_count": 2046802,
-        "like_count": 49879
+        "view_count": 2134644,
+        "like_count": 51113
       },
       {
         "rank": 6,
-        "video_id": "xWG3ibav2ME",
-        "title": "Ich werde REICHSTER FUSSBALL SPIELER in GTA 5!",
-        "channel": "iCrimax",
-        "thumbnail": "https://i.ytimg.com/vi/xWG3ibav2ME/mqdefault.jpg",
-        "published_at": "2026-12-20T10:23:09Z",
-        "view_count": 172444,
-        "like_count": 2446
+        "video_id": "bRbxymWQFG0",
+        "title": "Mein SELTENSTES Tier in SNIPE FOR ANIMALS 😳 | Mohi Plays",
+        "channel": "Mohi Plays",
+        "thumbnail": "https://i.ytimg.com/vi/bRbxymWQFG0/mqdefault.jpg",
+        "published_at": "2026-12-20T13:00:16Z",
+        "view_count": 159141,
+        "like_count": 2370
       },
       {
         "rank": 7,
@@ -304,7 +278,7 @@
         "channel": "Flora Gashi",
         "thumbnail": "https://i.ytimg.com/vi/1szcKx4FR24/mqdefault.jpg",
         "published_at": "2026-12-19T18:00:08Z",
-        "view_count": 91384,
+        "view_count": 93055,
         "like_count": 1286
       },
       {
@@ -314,18 +288,18 @@
         "channel": "Joma Tech",
         "thumbnail": "https://i.ytimg.com/vi/TX9AaA3u6eU/mqdefault.jpg",
         "published_at": "2026-12-20T14:52:44Z",
-        "view_count": 131488,
-        "like_count": 3269
+        "view_count": 141511,
+        "like_count": 3418
       },
       {
         "rank": 9,
-        "video_id": "tFTDWFkTxJU",
-        "title": "😱🔥Der GROßE FINALE BOSS-FIGHT der ARK VILLA! Und es LÄUFT anders als GEPLANT - Trymacs",
-        "channel": "Trymacs",
-        "thumbnail": "https://i.ytimg.com/vi/tFTDWFkTxJU/mqdefault.jpg",
-        "published_at": "2026-12-20T10:15:11Z",
-        "view_count": 205865,
-        "like_count": 4180
+        "video_id": "xWG3ibav2ME",
+        "title": "Ich werde REICHSTER FUSSBALL SPIELER in GTA 5!",
+        "channel": "iCrimax",
+        "thumbnail": "https://i.ytimg.com/vi/xWG3ibav2ME/mqdefault.jpg",
+        "published_at": "2026-12-20T10:23:09Z",
+        "view_count": 175297,
+        "like_count": 2470
       },
       {
         "rank": 10,
@@ -334,8 +308,8 @@
         "channel": "Anxhelo Koci",
         "thumbnail": "https://i.ytimg.com/vi/kg_YNiqhZSA/mqdefault.jpg",
         "published_at": "2026-12-19T17:00:08Z",
-        "view_count": 380275,
-        "like_count": 5212
+        "view_count": 389739,
+        "like_count": 5376
       },
       {
         "rank": 11,
@@ -344,8 +318,8 @@
         "channel": "Crunchyroll",
         "thumbnail": "https://i.ytimg.com/vi/h3oz5l1aq2I/mqdefault.jpg",
         "published_at": "2026-12-19T04:44:44Z",
-        "view_count": 3294548,
-        "like_count": 86932
+        "view_count": 3343370,
+        "like_count": 87799
       },
       {
         "rank": 12,
@@ -354,8 +328,8 @@
         "channel": "LUCREW",
         "thumbnail": "https://i.ytimg.com/vi/FU8DrD0dDc4/mqdefault.jpg",
         "published_at": "2026-12-20T15:00:16Z",
-        "view_count": 115492,
-        "like_count": 4901
+        "view_count": 124917,
+        "like_count": 5016
       },
       {
         "rank": 13,
@@ -364,8 +338,8 @@
         "channel": "CRUSH",
         "thumbnail": "https://i.ytimg.com/vi/0hl2hq3ZzKc/mqdefault.jpg",
         "published_at": "2026-12-20T15:59:56Z",
-        "view_count": 515452,
-        "like_count": 35460
+        "view_count": 535970,
+        "like_count": 35647
       },
       {
         "rank": 14,
@@ -374,8 +348,8 @@
         "channel": "Honkai: Star Rail",
         "thumbnail": "https://i.ytimg.com/vi/HqH2rtxa1zo/mqdefault.jpg",
         "published_at": "2026-12-20T04:00:18Z",
-        "view_count": 501089,
-        "like_count": 25747
+        "view_count": 510666,
+        "like_count": 26083
       },
       {
         "rank": 15,
@@ -384,8 +358,8 @@
         "channel": "PietSmietTV",
         "thumbnail": "https://i.ytimg.com/vi/iI7SJamfUuE/mqdefault.jpg",
         "published_at": "2026-12-20T14:30:14Z",
-        "view_count": 91897,
-        "like_count": 4574
+        "view_count": 101685,
+        "like_count": 4788
       },
       {
         "rank": 16,
@@ -394,8 +368,8 @@
         "channel": "Bessan Ismail Music",
         "thumbnail": "https://i.ytimg.com/vi/H2xENQAZHRo/mqdefault.jpg",
         "published_at": "2026-12-19T15:00:09Z",
-        "view_count": 2602114,
-        "like_count": 76691
+        "view_count": 2644901,
+        "like_count": 77020
       },
       {
         "rank": 17,
@@ -404,8 +378,8 @@
         "channel": "KinoCheck Action",
         "thumbnail": "https://i.ytimg.com/vi/vmc3LJ8zbqw/mqdefault.jpg",
         "published_at": "2026-12-20T14:18:02Z",
-        "view_count": 12860,
-        "like_count": 151
+        "view_count": 15624,
+        "like_count": 155
       },
       {
         "rank": 18,
@@ -414,8 +388,8 @@
         "channel": "Ukri",
         "thumbnail": "https://i.ytimg.com/vi/aYnb-8u_p6s/mqdefault.jpg",
         "published_at": "2026-12-20T14:00:07Z",
-        "view_count": 61976,
-        "like_count": 905
+        "view_count": 63088,
+        "like_count": 907
       },
       {
         "rank": 19,
@@ -424,8 +398,8 @@
         "channel": "Diana Matei",
         "thumbnail": "https://i.ytimg.com/vi/aquyBAjxoS8/mqdefault.jpg",
         "published_at": "2026-12-19T19:40:13Z",
-        "view_count": 150486,
-        "like_count": 2865
+        "view_count": 154616,
+        "like_count": 2895
       },
       {
         "rank": 20,
@@ -434,8 +408,8 @@
         "channel": "KinoCheck",
         "thumbnail": "https://i.ytimg.com/vi/jQ7RUMbe_PU/mqdefault.jpg",
         "published_at": "2026-12-17T17:24:11Z",
-        "view_count": 330238,
-        "like_count": 1072
+        "view_count": 332146,
+        "like_count": 1074
       },
       {
         "rank": 21,
@@ -444,8 +418,8 @@
         "channel": "marcoscm",
         "thumbnail": "https://i.ytimg.com/vi/Ufjg9vZ_v1E/mqdefault.jpg",
         "published_at": "2026-12-20T13:00:36Z",
-        "view_count": 58163,
-        "like_count": 1629
+        "view_count": 62575,
+        "like_count": 1678
       },
       {
         "rank": 22,
@@ -454,8 +428,8 @@
         "channel": "Don Phenom",
         "thumbnail": "https://i.ytimg.com/vi/zD01FxLLMds/mqdefault.jpg",
         "published_at": "2026-12-19T16:00:08Z",
-        "view_count": 569248,
-        "like_count": 6680
+        "view_count": 574401,
+        "like_count": 6708
       },
       {
         "rank": 23,
@@ -464,8 +438,8 @@
         "channel": "Redbeet Interactive",
         "thumbnail": "https://i.ytimg.com/vi/v_J1i9PC65k/mqdefault.jpg",
         "published_at": "2026-12-18T16:00:35Z",
-        "view_count": 1069609,
-        "like_count": 18999
+        "view_count": 1077460,
+        "like_count": 19077
       },
       {
         "rank": 24,
@@ -474,8 +448,8 @@
         "channel": "AviveHD",
         "thumbnail": "https://i.ytimg.com/vi/uYuPEtZmDKY/mqdefault.jpg",
         "published_at": "2026-12-20T10:22:02Z",
-        "view_count": 102102,
-        "like_count": 4026
+        "view_count": 104978,
+        "like_count": 4069
       },
       {
         "rank": 25,
@@ -484,118 +458,12 @@
         "channel": "AINA Entertainment",
         "thumbnail": "https://i.ytimg.com/vi/3H1atn_QoqI/mqdefault.jpg",
         "published_at": "2026-12-20T17:00:11Z",
-        "view_count": 44489,
-        "like_count": 2297
+        "view_count": 47907,
+        "like_count": 2303
       }
     ],
     "google_news": {
-      "top": [
-        {
-          "title": "Bericht der „New York Times“ US-Geheimdienste machen Russland für Zerstörung von serbischer Munitionsfabrik verantwortlich",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMmlzNVc0SG9uRFEweS0yRVp3UUd6b2l4QlNoZ3g3TzFBN2dPT1BocmxGWGpqam9OUjJTbDFUaFFXTUxYWV9ITGdyTTB0dmt4TDJ6MUhDNFVHMTVwNHZYWWNOUmkwRWFlelI2Q3pzWk1QbWJHZG1fMHpac3hjRnZTSThwZE1WNnNkNWo4WXZjY19iSjQzTF9ud2E5bnhmNUstRWpMYTJjWThKQzVmTENXRW9sUF9wM0pIdWI2U0hYOFlxUjhQMFgwME9UbEV5MWI1QTI2RG5lTzViNGFfcGREX3hYZlVTUWxTS2lyV2hzUmdHU2RiUTJSTHR5dDBGVERidTdnRHNkaVcwZw?oc=5",
-          "description": "Bericht der „New York Times“ US-Geheimdienste machen Russland für Zerstörung von serbischer Munitionsfabrik verantwortlich  TagesspiegelExplosionen in Baric: Serbische Ermittler schweigen zur Rolle Ru",
-          "publisher": "Tagesspiegel",
-          "pub_date": "2026-12-20T07:42:11+00:00"
-        },
-        {
-          "title": "Berliner Polizei nimmt Islamisten fest Wer einen Weihnachtsmarkt aufsucht, bringt sich nicht leichtfertig in Gefahr",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQY1JhR0dpVjRYbjRldTVuWE4tTlNQNVYxSHQ1NUlHRE5ady1QV1oyWW1OZXBpNTJzYjhPT0MyazRIS0VDb1JfM2N2bS1WUXBtM1NLSktrSVBwRUdqeW1sOWdQWmpFR21LU3luVEp0U3lVVGhGZ1FsbW5LbDhMazBQdEJ5MEVuWWVyb3dyX1VFTmhCSFJUZ242bkl6TmlBZWdRTVVhRERrN3hERGRuZ3hyLWJuXzIxUmJZd05CMEE0OWJlT0VFcWFjSDd5czZWNXBybExBUnI0UDlyRzJ5UGxtSDlJaFZuWkRNR3VzUlJkM3VoMHJyRWUw?oc=5",
-          "description": "Berliner Polizei nimmt Islamisten fest Wer einen Weihnachtsmarkt aufsucht, bringt sich nicht leichtfertig in Gefahr  TagesspiegelTerrorverdacht: Berliner Gefährder traf Islamisten in Dortmund  BILDHag",
-          "publisher": "Tagesspiegel",
-          "pub_date": "2026-12-20T19:30:00+00:00"
-        },
-        {
-          "title": "86-jähriger Falschfahrer auf der Autobahn – zwei Tote bei Unfall in Rheinland-Pfalz",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWlpsdzllTldBMjlJQ2R0cGt1U1NuNUZ3Y29JOVBKTlRxcjgyZDN1eTQwTnN5WHBRVGlWb2F1VnhjTldfTjZBRnlORG1IOVZQT1h4WGhnSUpRNDBienB6anFUb3l3bUpRTldaS1pFSFdWTXQzTTZqWVVlY3ZLcTlYT0U5aExOclZ5T0FfS2Fna2E4YjY4Nld4LTl5RXJEOFI3enoySHI5STRoUU56NHZHUWVtMV9CZGFsYnU1Nk1yWVA3YzZvb3dOanI0akNGaHY0d2VLaW9JWHNwY3Q1d2NhZTUtU0F1Yldia1hRaVRNb3RLU2RjcnU0dThkbE5yaGJyUlh1dzdxaHA4M2RJ?oc=5",
-          "description": "86-jähriger Falschfahrer auf der Autobahn – zwei Tote bei Unfall in Rheinland-Pfalz  SpiegelAuf der A61: Zwei Tote! Geisterfahrer (86) rast frontal in Auto  BILDFalschfahrer verursacht tödlichen Unfal",
-          "publisher": "Spiegel",
-          "pub_date": "2026-12-20T18:32:00+00:00"
-        },
-        {
-          "title": "Proteste in Israel: Israels Straßen brennen wieder",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZDNWUFI5Q0RDTk9uNnFfcGswZW1VWER4cjlWbHdKTkdPQ2lfdDdXbUF0dHhvdm15TjU1ckJvenYycXZ1d1lGOEpvdWF3dVNwWE16WFI3YVJFUUZ2eHF3R0Npb0dGbHd3WHQ0SGhzakRkNkRSYnptUVIzU2NSV1V1T2xKSjRTN3JZZW5tLV93VFVvbHdqQmZvLTZma28zYTl3cFdTcVAtQm8?oc=5",
-          "description": "Proteste in Israel: Israels Straßen brennen wieder  DIE ZEITScharfe Kritik an Netanjahu nach Ausschreitungen in Israel  tagesschau.deGewalteskalation in Israel: Netanyahu ruft zum Regierungssturz auf,",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-20T16:20:52+00:00"
-        },
-        {
-          "title": "„Mehr als 200 Drohnen und Raketen“: Russland meldet Großangriff auf Krim-Brücke",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2U5YUNiUTJtY3I4eGFhMUFTNDZ2ZWsyNzZTcUdxeEZBRnVMd1J2aGh6amFJZHBjcjhxNmN4YW1SVFdsNzFpVFpuMDBRdDR4UWplLTV0Z3JUQTRMNnJ5TFNMVG9fTkp6UE85QlVGMEFEWmZwVk5zMlQ4UkpyZjg3UUc5UUhXcUlQQm8zM003Ym55N2doU1FlVlNidDBoOTA3REh0T3h3WDF4QQ?oc=5",
-          "description": "„Mehr als 200 Drohnen und Raketen“: Russland meldet Großangriff auf Krim-Brücke  Frankfurter RundschauNeuer ukrainischer Angriff auf Krim-Brücke  tagesschau.deFünf Tote bei russischen Angriffen auf uk",
-          "publisher": "Frankfurter Rundschau",
-          "pub_date": "2026-12-20T10:06:33+00:00"
-        },
-        {
-          "title": "AfD: Dobrindt bremst, Siegmund schafft in Sachsen-Anhalt Fakten",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFJyYVdvOVVLNEQtMklrbGZHQ09qd3pvMGwxN2dGd3h6LUh1dW5yMnFjbVJ5Zmk4cW1xN2RGWGM2X3F5Mno0OVFYa0Y3Zkw3Rkl3dEh5TVN6UmVYeWN2RHJ1bmZGZlc3X3FxbERKWjhKU1JUWjRzMHNrNVJHckRUS2hvamtLSGJwM1NBRXJ1bWVMUWZfZHVYV3c2ZzZ3UmdyaDc5djZabENMTGZzekpkbHZ3NFA1dHlhSzQ5UGZ3Yk1CMm8?oc=5",
-          "description": "AfD: Dobrindt bremst, Siegmund schafft in Sachsen-Anhalt Fakten  HandelsblattAfD-Verbotsverfahren: Wüst hält Kompromiss zu AfD-Prüfverfahren für möglich  DIE ZEITRingen um AfD-Prüfverfahren - Mehrere ",
-          "publisher": "Handelsblatt",
-          "pub_date": "2026-12-20T13:06:00+00:00"
-        },
-        {
-          "title": "SPD: Andreas Bovenschulte soll Stellvertreter im Parteivorstand werden",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQY3g0d1Nhc3M5WlBubzJrU0VvUEhZZ09OTmR2NGRpcHBFTlBrRm9hMVppbmJ2Q0cwcjRpZWZCWWpvcjlHMm8wMVgteEFia0s5SkpzakRGR2I5YlZYeVQtVmpDQVdaMmgyVWNmbjdyY3I0c1V5MnlobUtrX0xXOTVpTXlFOFpfbjY5cXJGSTlxWnI2U1ZxMi04bldtM29ERjNCR1FkQnM4MjYyLW1sQm1hYVZsS3c1clliZVJNTkpfajJ1bUZqOXpOX3JGdldtNk80cDZETFRaTGN5NWxOWmJXSUZEQ25CZmJQWEVBcnNZUlpjeUp2OVRmZmt4QVJmLWRjOG1ONA?oc=5",
-          "description": "SPD: Andreas Bovenschulte soll Stellvertreter im Parteivorstand werden  SpiegelSPD-Präsidium einig bei weiterem Spitzenpersonal  tagesschau.deWie sich die SPD für 2027 aufstellt: Manu und ihre Männer ",
-          "publisher": "Spiegel",
-          "pub_date": "2026-12-20T12:27:00+00:00"
-        },
-        {
-          "title": "„Schadet Standort massiv“ – Schnitzer warnt vor Signalwirkung wegen AfD-Landesregierung",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNb3dzSDFIbWJYLVZUWE82NnAwTjR1dEFEUFg0NW5SM3V6SzBYWWpHSXgwLXp1WUZqZzItZ2dRbW83N1Z2UlpRb3ppbUdOQlhZV1JsbmZ5cFFVWmV6aU1VYjBkWlA0Tzh5Z051a2JuZTdMd193eEo3bXJ1QmJGU2VmdzgxanRVR1BHd0RLWlE5MjU3NzVrQ1FwS2Q5c2VSRzc3T1NPYVp2QW5YLURoZEt0TjZSMzhiSGlsQTZPTnNhZmFVQkdOMnV4WGZXQ1hNS3ZCVko5Z1J2dk5DV1VMajJ0NE9iTUxQZTNNYXdTWktKZHRPdFR6YmxmM3hyM1FvVnNGNUJhTjZ2LWVTM1FyM2x3SHNrSQ?oc=5",
-          "description": "„Schadet Standort massiv“ – Schnitzer warnt vor Signalwirkung wegen AfD-Landesregierung  WELT- Wie geht es weiter mit Sachsen-Anhalt?  Landtag Sachsen-AnhaltSachsen-Anhalt: Siegmund will Gendersprache",
-          "publisher": "WELT",
-          "pub_date": "2026-12-20T16:21:32+00:00"
-        },
-        {
-          "title": "Mecklenburg-Vorpommern: Auszeichnung rechtsextremen Lokalpolitikers löst Streit in Anklam aus",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUW1CNHJMU3A2cS1feHRiM1QxTGJhSjhtTmJGVTJiSUZKaFQwdUthNmx3NjRocUY2SENCR0lIN3ZZZmRMcEhNaFNMUE1UenM3TnUzZXloWkhFV0VsamQxT1FVNjA4XzViVlRDTV9nTGpndjd5aVRDeW5oQlY3bTluck81MldBWEpFUEJvdnF0bG5tQ2VJcm9pblVuOXowYkw2aE03YWEyWFBqb01wd3k3dllvSWZkMHk5TVE?oc=5",
-          "description": "Mecklenburg-Vorpommern: Auszeichnung rechtsextremen Lokalpolitikers löst Streit in Anklam aus  DIE ZEITMecklenburg-Vorpommern: Ehrennadel für rechtsextremen Lokalpolitiker umstritten  SpiegelMecklenbu",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-20T16:01:51+00:00"
-        },
-        {
-          "title": "Baden-Württemberg: Möglicher Anschlag auf Israel-Laden: Extremistisches Motiv vermutet",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUkxkc0dHSjRhQkt5aUhJQlJ1c1dYSGF1SXl1UlZHcUZzaGlwTFluVE9FRUcxSmpZWGpGZUU0d3J0WlZXVm1VQnJLT3dFYXR1N1BaZDdDUndXb3pvQVNzXzU3aGJlSTFvVi1kVVROMFViOEhlOE5XQXdwVXI4SE10OWFsUTQ3aWt4YlllVUNuMUg1NlJJSmJWT1AtQWREdDZPZjAxTTd6bTN2a3BIUjdFODRnRkJFMHdPUHhscFpTUDZnVm1oang2MkI5LV9DQThhcXNQSU51X3B2ZXlVZ0E?oc=5",
-          "description": "Baden-Württemberg: Möglicher Anschlag auf Israel-Laden: Extremistisches Motiv vermutet  tagesschau.de\"Mit viel Glück einer Katastrophe entkommen\": Mutmaßlicher Brandanschlag auf Israel-Laden  SWRStaat",
-          "publisher": "tagesschau.de",
-          "pub_date": "2026-12-20T20:14:00+00:00"
-        },
-        {
-          "title": "Libanon: Mindestens ein Toter durch Schüsse nach Hisbollah-Protesten in Beirut",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLWkwRVMxVk1wb1VLWEdnNnRVbFl4Ty1WMUZBM1piTy01cS1DTHZhZ3F4b056bENyUW5wV0xLVkFERXdUT29QR3hqQWRWNjRyNHdBRkc2Ul9NaVVXR25KcER1bnU0bERWcDJpWms0SHZBZ3ZDOGVONDJOaE1YcUpuVFN1aGQzSzhmTkwybkRhVHg4Y2dHUDByZm00V2ZnMWM?oc=5",
-          "description": "Libanon: Mindestens ein Toter durch Schüsse nach Hisbollah-Protesten in Beirut  DIE ZEITHisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung  tagesschau.deLibanon: Zehntausende Hisbollah-",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-20T21:35:05+00:00"
-        },
-        {
-          "title": "Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeVQ3MERRWnhJcjRBTWVMSzhPWHVCekJHc1pkU2pvVDVWZDU1eXZnT2o3WkhjUkNvVFo4V2NCWDBvYU9ERlJHT0JHMjYzd2VDRXoybUVGbzVRZ0xJRFVidDljR3RvdV9LZUY0bjFmZkxvMU1ON0ZaR1JiSEpJMlVIeDdiWjZGMUIyaG1UcW92M0JkbTQ?oc=5",
-          "description": "Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein  DIE ZEITWeitere Schlagzeilen und Meinungen in Google News",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-19T22:40:49+00:00"
-        },
-        {
-          "title": "Ein Polizist pro Demonstrant bei Protesttag in Frankreich",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdkhIRHJlN21sQUcyNC1YM1NFank0WlBMUWI5QS1fRHNlYUI1VHN2OFREcWRib3EtV0ZUdEJfU09wM01Ud3NrUV9IQmdHaFhCaFZSQ2ltUEcxYUNSUWdTblg2WmVYQnc3aHBGd25NTjdGRGtFXzVpVTExNm1mX1ZmZWlWRDdkMW0yeXpBd3NuX1lBY05MenNJVk4yejgyeU1KeFQ3TmZlbUlyeFNQaW13NEVqUHE4a05rNE9NZDZIUXZVck9kVkt3VTR0RldMSU9maXc?oc=5",
-          "description": "Ein Polizist pro Demonstrant bei Protesttag in Frankreich  SpiegelHunderte Festnahmen bei landesweiten Protesten in Frankreich  tagesschau.deFrankreich: Zehntausende protestieren in Frankreich  DIE ZE",
-          "publisher": "Spiegel",
-          "pub_date": "2026-12-19T19:39:00+00:00"
-        },
-        {
-          "title": "„Den Boden für eine militärische Aggression bereiten“ – Europa in der Eskalationsfalle",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbUpIMk5DWF9vRFBrd3FJb3Zpcm1iZFJZWkxGVlRKVFZwYS0wZWpfaUN0ZFBjTkhvUGkwQ3AwaElxMWZHQlZXMEtLY2I2RTMxcjlCYTExZkZ0Ny0wR05sdGxaRG55c21zbE1pb3NJQnNMVHF0UE5qNjBVNkROdERieV94MkZtbzY5aFpFTmh2M1A5dWdfZklabkt1RWp2ZWVVeVdqLUUzWjhxeVlHN3gwMlRJaVZ0V25HUzFkSzV2QV81OFRNS3VZbDBpTkhTYlJIaURZeExMUE5rYkNiVEhRTzlKMlRjYkwxQlVkYndQa3R6aWdlZFhORko0V213NkFCN1BuNVFiYUNRUQ?oc=5",
-          "description": "„Den Boden für eine militärische Aggression bereiten“ – Europa in der Eskalationsfalle  WELTDrohnenangriffe im Schwarzen Meer – Kapitän vermisst  EuronewsUkraine-Krieg im Liveticker: +++ 10:19 General",
-          "publisher": "WELT",
-          "pub_date": "2026-12-20T14:26:49+00:00"
-        },
-        {
-          "title": "Starship-Start live verfolgen: Alle Zeiten auf einen Blick",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOUROdlg0aTJEZXU4Z05sLVJiTUZZaXc1cDZqZG9XVHB0X3ByblVCU09sWnRZZHE4a1M2OGNVeDdfQzdJcnBxTl95eGlDWnNzTnJodGRSUlhzUFZUMUNHRWhkdC05SE93TnN5V0tGYjh3MU9CR0ducGY3Z2xlbGJidjYzbTFUWFMyOGVEaXN6ZXZMQTZnSzVoSDBGS3dXSHNKQTBmSEdpaw?oc=5",
-          "description": "Starship-Start live verfolgen: Alle Zeiten auf einen Blick  Die Sachsen NewsSpaceX sagt Starship-Testflug wegen Problemen am Boden ab  SpiegelStarship-Start verschoben: Neuer Versuch am Montagabend  D",
-          "publisher": "Die Sachsen News",
-          "pub_date": "2026-12-20T12:30:00+00:00"
-        }
-      ],
+      "top": [],
       "nation": [],
       "world": [
         {
@@ -608,21 +476,21 @@
         {
           "title": "„Wir haben um unser Leben gefürchtet“ Aufgestachelt von Netanjahu eskalieren die Proteste der Rechten gegen die neue israelische Regierung",
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLUVWZTJfdnBfVXpEMS01SDVNSXQycWRqalMxSm5WUUFkWGppa1dpMElCRWVFVWpwSS12NkVLN2hZSGpJNk0teld4MHM5N2FMcDJkWVdWbWExT01TRGtnalc0Y2RkRldaTG1WRWc3cGdKSy1BOGhYYmtHQm5Ld19LSkVFZXBUN1Azb0ZVTlZMcmpELUhrb1BTbzVXQ2ozNzZIYVRKaWpPLUxlcV9FVXQ3dGlSSjBhYks1d2NyOVlqYmF4YmN3U00zTmx0UFFnS1FrdDhjM3lYLVNEb3hpWkJ0c3JzbXNvb0htQjZ0Mk1qeHEyZw?oc=5",
-          "description": "„Wir haben um unser Leben gefürchtet“ Aufgestachelt von Netanjahu eskalieren die Proteste der Rechten gegen die neue israelische Regierung  TagesspiegelScharfe Kritik an Netanjahu nach Ausschreitungen",
+          "description": "„Wir haben um unser Leben gefürchtet“ Aufgestachelt von Netanjahu eskalieren die Proteste der Rechten gegen die neue israelische Regierung  TagesspiegelProteste in Israel: Israels Straßen brennen wied",
           "publisher": "Tagesspiegel",
           "pub_date": "2026-12-20T16:55:00+00:00"
         },
         {
           "title": "Libanon: Mindestens ein Toter durch Schüsse nach Hisbollah-Protesten in Beirut",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLWkwRVMxVk1wb1VLWEdnNnRVbFl4Ty1WMUZBM1piTy01cS1DTHZhZ3F4b056bENyUW5wV0xLVkFERXdUT29QR3hqQWRWNjRyNHdBRkc2Ul9NaVVXR25KcER1bnU0bERWcDJpWms0SHZBZ3ZDOGVONDJOaE1YcUpuVFN1aGQzSzhmTkwybkRhVHg4Y2dHUDByZm00V2ZnMWM?oc=5",
-          "description": "Libanon: Mindestens ein Toter durch Schüsse nach Hisbollah-Protesten in Beirut  DIE ZEITHisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung  tagesschau.deLibanon: Zehntausende Hisbollah-",
+          "description": "Libanon: Mindestens ein Toter durch Schüsse nach Hisbollah-Protesten in Beirut  DIE ZEITHisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung  tagesschau.deLibanon - Zehntausende Hisbollah",
           "publisher": "DIE ZEIT",
           "pub_date": "2026-12-20T21:35:05+00:00"
         },
         {
           "title": "US-Geheimdienste sehen Russland hinter Explosionen in Serbien",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa0hRbXVlUDd2bFB2SEM1UmJaRFlHMzllSGFJOVY3ZEhnWHpXTHpURTlhRG5kMGN1amJmdkp3VjVudGdNRlhqb01sM2JkYk5UdWJTdWdSdGdlcFFPT2w5TXpCQjllZld4VUNpM0RhQXJISEpxMUdVOXpRX3pkdkg4QURpWU9XYzlha1VOeElxQlk3djh4am9PV2VxNGhXZlRSck9uMEtqX2tFeHRfLU56MVg5UlAtOGc?oc=5",
-          "description": "US-Geheimdienste sehen Russland hinter Explosionen in Serbien  BRExplosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands  tagesschau.deSerbien: US-Geheimdienste vermuten russische Spio",
+          "description": "US-Geheimdienste sehen Russland hinter Explosionen in Serbien  BRExplosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands  tagesschau.deUS-Geheimdienste vermuten Russland hinter Explosi",
           "publisher": "BR",
           "pub_date": "2026-12-20T14:29:50+00:00"
         },
@@ -634,16 +502,16 @@
           "pub_date": "2026-12-19T22:40:49+00:00"
         },
         {
-          "title": "Ein Polizist pro Demonstrant bei Protesttag in Frankreich",
+          "title": "Frankreich: Ein Polizist pro Demonstrant bei Protesttag",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdkhIRHJlN21sQUcyNC1YM1NFank0WlBMUWI5QS1fRHNlYUI1VHN2OFREcWRib3EtV0ZUdEJfU09wM01Ud3NrUV9IQmdHaFhCaFZSQ2ltUEcxYUNSUWdTblg2WmVYQnc3aHBGd25NTjdGRGtFXzVpVTExNm1mX1ZmZWlWRDdkMW0yeXpBd3NuX1lBY05MenNJVk4yejgyeU1KeFQ3TmZlbUlyeFNQaW13NEVqUHE4a05rNE9NZDZIUXZVck9kVkt3VTR0RldMSU9maXc?oc=5",
-          "description": "Ein Polizist pro Demonstrant bei Protesttag in Frankreich  SpiegelHunderte Festnahmen bei landesweiten Protesten in Frankreich  tagesschau.deFrankreich: Zehntausende protestieren in Frankreich  DIE ZE",
+          "description": "Frankreich: Ein Polizist pro Demonstrant bei Protesttag  SpiegelHunderte Festnahmen bei landesweiten Protesten in Frankreich  tagesschau.deFrankreich: Zehntausende protestieren in Frankreich  DIE ZEIT",
           "publisher": "Spiegel",
           "pub_date": "2026-12-19T19:39:00+00:00"
         },
         {
           "title": "Ukraine-Krieg im Liveticker: +++ 10:58 Selenskyj: Vier Tote bei russischen Angriffen auf Saporischschja +++ - n-tv.de",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcHRLMnAtRk95elM2dURTNnpMd3Q0bVhlRU1rTEJydjVEek8wU1dtLVl4Mnh5ZURLakNPajIxQUVlMzRBZk1kTDA1S1ZrblFxZm11bHI0QkRsT2hzOFBPdkw1ZjFyRjVlNG1NcXVNY19DeHJNWUlsdWdOdGFqcXN1MVdvTzlFVXA3RFZxb1JQeGxNQlVVcGVGaEhselhWNXB0eURZWUtxRTVVLWs4VUhwZUhGOA?oc=5",
-          "description": "Ukraine-Krieg im Liveticker: +++ 10:58 Selenskyj: Vier Tote bei russischen Angriffen auf Saporischschja +++  n-tv.deMindestens fünf Tote: Russland überzieht Saporischschja mit schweren Luftangriffen  ",
+          "description": "Ukraine-Krieg im Liveticker: +++ 10:58 Selenskyj: Vier Tote bei russischen Angriffen auf Saporischschja +++  n-tv.deKrieg in der Ukraine - Mindestens fünf Tote bei russischen Angriffen auf Saporischja",
           "publisher": "",
           "pub_date": "2026-12-20T10:01:32+00:00"
         },
@@ -655,11 +523,11 @@
           "pub_date": "2026-12-20T19:42:08+00:00"
         },
         {
-          "title": "US-Vizepräsident JD Vance wird von eigenen Anhängern ausgebuht",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc2k4SUJka1dlcWxyalJiS3JfSDg2X1FIaEIzeDdUQVlKTGVvYnZKZno4TXNRemVWWkw1Y0ZwSU9zZ3VCTHg3bXFpOGYwOG5sZzhRbzhHUmtCSFFmNm1HVldRMGVIY2IxRGJWUkF6ajBmOGxmZHl4Z2QxYXNIcVBEMHRRcWlLVC1GeHpreUlYU185V2Z1VzhsR09kbFdTSTR0OTR2UUp2TURXb1h1eWhDeEM4OWVRUQ?oc=5",
-          "description": "US-Vizepräsident JD Vance wird von eigenen Anhängern ausgebuht  STERN.de»Turning Point USA«: JD Vance wird auf rechter Jugendkonferenz ausgebuht  DIE ZEIT»Niemals Vance« – wie Buhrufe das America-Fest",
-          "publisher": "STERN.de",
-          "pub_date": "2026-12-20T12:37:00+00:00"
+          "title": "USA: Vance wird ausgebuht – US-Republikaner wirken zerrissen",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2JrQ041VjN5d0Z4VWRrQTJraVVaVTRQOTFNRmNvT2NYaTY1Z3JJMWJIYzZITnU5cGlGZUpKajRhSHhwZ0l6bEdEZTFJdFEwNERwelBJNkYwMV84SzRaMWdnSXMtRlIwYVJVVnpCYTJhazRyalhCT3loZjlvNHJxOGk4MlZ4WHk3a3JEZ042bHZZYTRmMkduc3JfUGxEVS1hNGdQZE9rSW50cVJENHR0QlJsWWduWnU2Z3hPSk1Xc3g?oc=5",
+          "description": "USA: Vance wird ausgebuht – US-Republikaner wirken zerrissen  Handelsblatt»Turning Point USA«: JD Vance wird auf rechter Jugendkonferenz ausgebuht  DIE ZEIT»Niemals Vance« – wie Buhrufe das America-Fe",
+          "publisher": "Handelsblatt",
+          "pub_date": "2026-12-20T13:46:09+00:00"
         },
         {
           "title": "Merz beim G20-Gipfel: „Gesprochen wie ein Löwe!“",
@@ -690,127 +558,21 @@
           "pub_date": "2026-12-20T16:20:20+00:00"
         },
         {
+          "title": "Falsche Karte von der Front So führt der russische Armeechef Gerassimow Putin hinters Licht",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSnZhNm5MNVJGT01zUVZNakMzSlEzRFRNTU1VZkRfN0F3WVgtbWZ3TFdyZzZuZVZlNV9jTUhlcFNBckdEbFMzam16M1VjNDRabTdfU2pqNnQzdkVwa3p3MXdOZE9zMm5WcW1SQlp5elpqbzB6cEIyME9tc2E1TVZ5VE5MUzZjM0tYdkRDR25RLTl4b2xNdUJuS3BEVTFVMk8wT1BmOWJBa0NsTmtTTjV5X1dmUklab2QtaXdYOVRVZXMxNnVpY3RSeGNtVkZPNXlHeUh4MGlJQUV6UHlF?oc=5",
+          "description": "Falsche Karte von der Front So führt der russische Armeechef Gerassimow Putin hinters Licht  TagesspiegelKrieg in der Ukraine: Wird Putin von den eigenen Generälen getäuscht?  SpiegelDie Hoffnung auf ",
+          "publisher": "Tagesspiegel",
+          "pub_date": "2026-12-20T11:52:00+00:00"
+        },
+        {
           "title": "Bauamnestie in Italien: Gebaut, vergessen, bald legal",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BZTRjT1lXaEVsc0ZEOWxWTHUwdVRhZ2NaU3ZCZkhBckdvVVdtQXQ5dklxMXhRR1hEOGFmT3ZvZmo2UlJSaXpKWGZHNmx2ckRLNUUzVXo3UmFHajQ?oc=5",
           "description": "Bauamnestie in Italien: Gebaut, vergessen, bald legal  taz.deItalien plant condono: Millionen Bauverstösse werden legal  SRFMillionen Schwarzbauten in Italien: Meloni schwächt Amnestie für Bausünder a",
           "publisher": "taz.de",
           "pub_date": "2026-12-20T15:00:54+00:00"
-        },
-        {
-          "title": "Papst Leo XIV. empfängt Spaniens Ex-König Juan Carlos I.",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDBIQWwyLWZiSVpRZXl5YjZUWVlLZURPUUdOWi1CQ1l0aE4wMG1NTVhvU1ZqRTlhb0JEbXBFQUhha0ZHZktZVTIxYW02YnQ4Q1dQQ3BialNocUMzaVRQVVBsMEJpUVVUby1yZzJZWlNLOVBfQk5WblFHVzJJaG56X21wT2l5MVNiXzg4MHdndVZQa2dHM1Jrc2RXRy1wYk13T2c?oc=5",
-          "description": "Papst Leo XIV. empfängt Spaniens Ex-König Juan Carlos I.  katholisch.dePremiere ohne Sofia: Juan Carlos tritt erstmals allein vor den Papst  GALA.deSpaniens Altkönig Juan Carlos: Diskrete Privataudien",
-          "publisher": "katholisch.de",
-          "pub_date": "2026-12-20T09:00:13+00:00"
         }
       ],
-      "business": [
-        {
-          "title": "Starship-Start live verfolgen: Alle Zeiten auf einen Blick",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOUROdlg0aTJEZXU4Z05sLVJiTUZZaXc1cDZqZG9XVHB0X3ByblVCU09sWnRZZHE4a1M2OGNVeDdfQzdJcnBxTl95eGlDWnNzTnJodGRSUlhzUFZUMUNHRWhkdC05SE93TnN5V0tGYjh3MU9CR0ducGY3Z2xlbGJidjYzbTFUWFMyOGVEaXN6ZXZMQTZnSzVoSDBGS3dXSHNKQTBmSEdpaw?oc=5",
-          "description": "Starship-Start live verfolgen: Alle Zeiten auf einen Blick  Die Sachsen NewsSpaceX sagt Starship-Testflug wegen Problemen am Boden ab  SpiegelStarship-Start verschoben: Neuer Versuch am Montagabend  D",
-          "publisher": "Die Sachsen News",
-          "pub_date": "2026-12-20T12:30:00+00:00"
-        },
-        {
-          "title": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbjFUZjJBd2JYNGNmVHlKUnlpQVVMUW5OR2NicjhUb0pab0ZxR1ljUk9jdVdWNkZZa1FrVFlWLVBsbXRYekhsQVFCX191RXhBN2JkNzlYOUtTNjdnMGFOVHlFM1gxQ1VrWTlnblRTQklmR0NjS3UzM1NkQ2RFM0Q2VVFZUTR0bTRoRUJaZlU3X1p4Z2F4OEpPLUFB?oc=5",
-          "description": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein  heise onlineBrandenburg - Tesla plant Tausende neue Mitarbeiter für Werksausbau in Grünheide  DeutschlandfunkTesla in Grünheide: Neue Hall",
-          "publisher": "heise online",
-          "pub_date": "2026-12-20T13:13:00+00:00"
-        },
-        {
-          "title": "Hugendubel und ebook.de erneut von Cyberangriff betroffen",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcnduWnQyRFNHXzJ6MkZiOGxVaU9kUy0zQWQ1VHNRclBnLVdRVzh2d3Rpd3J2WHh4VnF5WU5rX2wzVVIxU1Zudm9YTUdaYmF5SmpGenMxZ2poRml2TzdVUWIyc1pCY1hwclJuUWg5ckk0RHREQzFsLVBVRVdFOGxrVnlRdWUzX1M0TTEtOGZXbHR4NUFadUNpelpFR0s1UQ?oc=5",
-          "description": "Hugendubel und ebook.de erneut von Cyberangriff betroffen  heise onlineHugendubel erneut Opfer eines Cyberangriffs  BRCyberangriff auf Hugendubel: Onlineshop erneut lahmgelegt  MOPOSchon wieder Cybera",
-          "publisher": "heise online",
-          "pub_date": "2026-12-20T12:29:00+00:00"
-        },
-        {
-          "title": "Geldanlage: Die neue Zinswelt und ihre Folgen",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmlXUW9xRGNUcXdRbVA0c2JHT1lRWkxIaVNnRFFyMGZMa0NEOUQ3Nmk5YnNDNDRNNDBkQ1JxR21MZGMyX2JVZTB2ZDROT0RUeTREUUxJVXJXTG81SGlJN2RIeVRRN2VqNEJ6Zk1VdE1zaTRsQWY4Q2doak1Lb3d4MlhUdlkxaDZNN3c3WGVZZDAyMTh1Zmt2aWN3eE9SS1lEU0pMU1pLbDBHTnFaUGYtaklzSVV4LWxnTXFUNw?oc=5",
-          "description": "Geldanlage: Die neue Zinswelt und ihre Folgen  HandelsblattEZB-Zinserhöhung: Das prognostizieren Ökonomen jetzt  Finanzen.netEZB erhöht Zinsen weiter: Was das für Sparer bedeutet  biallo.deInflation i",
-          "publisher": "Handelsblatt",
-          "pub_date": "2026-12-20T16:56:06+00:00"
-        },
-        {
-          "title": "Stromsteuer sinkt: So viel sparen Leipziger Haushalte 2027 - LVZ",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObmRHZTZ2X3Q2MTdJdzFiVktMWUFfeEV1N1RsZ3EyV1dhNzFldWJ4elN4cG9tTjJIUkc1ZzhnRy0zWkVwNnNKY24zVHNJOWluSTdaekJDaHAyeVJaYnh6YU00akdUUW9mY09tX1FtQXhucll5eG91N2lUcHJDNmtJakQ4VWRGckNHdnpPc3JFVGtuTUFiN2FlbW9UcnFESmE3TlZROFFsQnVUX0l4dVpHdmF4WVQ0VzBPNjAwM2hELXEzZ9IB3gFBVV95cUxQU3VQSmRGcGYyR2I1REkzbktOTXl1ZlNhWjVqRmE3dlEtc2tGVmczazVobmRkUnVIektvRzVGc29ubkVncHlQLXlTRkJ0b3NSNTluSVBCbDM4bWJyaXlTcEJLM1hIMkRHV1dSOEVtNFA0YU94TjhPMmxVUFZKQ2xWS0FKSWZUUWM1dXJ2Z2Z3NHh2UlNhbnJ3SGVRU3NMc28zQU0tcXRIN3c4N0hrUnloYnBXeXFkMHZVQmdpLVJBYlAySVhTYUdIQU52UUg2ZDVQYzZzV1J5QnY0SDlMVVE?oc=5",
-          "description": "Stromsteuer sinkt: So viel sparen Leipziger Haushalte 2027  LVZ - Leipziger VolkszeitungStrompreise 2027: Belkaw gibt sinkende Stromsteuer weiter  RP OnlineBefristet auf das Jahr 2027: Bundesrat besch",
-          "publisher": "Leipziger Volkszeitung",
-          "pub_date": "2026-12-20T07:00:00+00:00"
-        },
-        {
-          "title": "Claude: Anthropic blockiert Forschung zum KI-Pretraining",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa1FkUFhqR3AzeTZwTUxLWEdIU2pfOG1WamVGU1VRQTUxNEpybnZ3cW4xWVJyWWVUaUFRRUVpcXRJbThPazFVa0FuXzlxNFJRY3BDS2xWWkJTaHVhOVRGZGFxQ2tYYk91bWRna3Q2TmpwZlg0a2NzQ1YxdXFJYXM1eWx5eF9YMHhqQm5vZQ?oc=5",
-          "description": "Claude: Anthropic blockiert Forschung zum KI-Pretraining  Golem.deAnthropic blockiert KI-Forschung von Wettbewerbern – für sich selbst nicht - Wirtschaft - SZ.de  SZ.deKünstliche Intelligenz: Anthropi",
-          "publisher": "Golem.de",
-          "pub_date": "2026-12-20T11:04:01+00:00"
-        },
-        {
-          "title": "Kurse und Preise im Überblick: So viel sind Gold und Silber heute wert",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0RVWExSY00teDZobEFKOGROVTVIeGItNTd1ZFZKa0JnLW1vaF9pWDAzdnduekNYX01ZVGtKTHdla1pRS2RueldIYjNsOG5YTjl5M2RHUi01VmN4MWNoTmF3dTNLQWEyLS1xcGVoZkZ6dVdCM0s5RlZYZFRvV19ieEtNU3pGRjQzSE5ITkFaai1EWm0xNm5iUXU4R2pkRmQ3UW5EeFhEMUh2Q0VSOUF5X2pJM0h2b2Q2eVZNRFA5VW1vVWJtTnBnVHBn?oc=5",
-          "description": "Kurse und Preise im Überblick: So viel sind Gold und Silber heute wert  RND.deGold und Silber nach dem Absturz: Jetzt wittern Experten neue Chancen  Finanzen.netGoldpreis-Ausblick: Warum dieser Mittwo",
-          "publisher": "RND.de",
-          "pub_date": "2026-12-19T05:55:06+00:00"
-        },
-        {
-          "title": "„Fast Tech“ als Weihnachtsgeschenk – die versteckten Risiken",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVRrNFVveW5qVDV3UXYyV1lCZmJTd1lBaWFvaVJXMVZfMUpIQkkyLWtteGI3bXVyYThRX3kyLWt1UUVvSlY2OFFHMDlYWDNqRDVOeWhfWEdib0YxNENVYm5aYWxmeVVjS25aX2Q0Y2hndmUyYmYydWVNTDhRUnI1dy1CcDFBeEJyNlFWNmwxOV85aFlmLU9DN0xvX1A?oc=5",
-          "description": "„Fast Tech“ als Weihnachtsgeschenk – die versteckten Risiken  heise onlineRohstoffe: Technik nur für kurze Dauer  RP OnlineFast Tech: Billig-Gadgets belasten Umwelt und deutsche Recyclingquote  aktien",
-          "publisher": "heise online",
-          "pub_date": "2026-12-20T17:01:00+00:00"
-        },
-        {
-          "title": "KI-Wettlauf mit den USA: China treibt mit günstiger Energie den Ausbau von Rechenzentren voran",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSndVSTZCcnhYcm5xRUUxZGdIRUhfNlZzdXQ3MElUQmhMZmd0Y3lDU3VMR3hFdXBkVElkdHQyQTRycnRfOW9CQjV0d2dBMW9tTTN2aVNEcWJ6NVhkTE4tczhpS3pBQUEzanJVa2FUTVlfemN5aEtfN0VyYzVHYWZuRm9PN2QtYkdWWkM3VA?oc=5",
-          "description": "KI-Wettlauf mit den USA: China treibt mit günstiger Energie den Ausbau von Rechenzentren voran  ZDFheuteChina könnte das KI-Rennen gewinnen, während US-Aktien 2027 höheren Risiken ausgesetzt sind  Yah",
-          "publisher": "ZDFheute",
-          "pub_date": "2026-12-19T17:09:00+00:00"
-        },
-        {
-          "title": "Cyberattacke: Australien meldet Hackerangriff auf Innenministerium",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUgzbUE2N3paRVBOQmNBaE05UTFMX3g3czM3QmxwVm9nVkZtMk44blQ1TVdhRU5mVHBLRjhuVjRiNXBBbEtXU0pMUjdDQnlpa0FNZnpLSUo4Q0xsUGhxZEZwZ1gySkVLSWNRclR4Sll0RlozWlZISVBfeE5Md3B4d21WYk82TGlEYWpzMGc1YU9fX1ZOSnpjWHV2LWlQNG1uZFpqUlB6VGYyWklaeG5HdE5rMG51a0hx?oc=5",
-          "description": "Cyberattacke: Australien meldet Hackerangriff auf Innenministerium  DIE ZEITNeue Welle von Cyberangriffen in Australien  tagesschau.deCyberangriff auf Aldi – Filialen in Australien betroffen  SpiegelC",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-20T14:33:06+00:00"
-        },
-        {
-          "title": "Hohe Ticketpreise, weniger Ziele: Fliegen wird 2027 teurer (und schwieriger)",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSWhiUlQtZU51dW41enNCREtvSkdIbUlUVFJZcVRHbkVJaC1RQ1AtWlJoRFhDNkhXTkJxdHZFVGRfSHhralZETUpYYV9xY0VPTDl1WXlMTzBiMEpVNGN2cndVUVpsMWpvM084UnQ1MjZlaHRVWE1pVE1lN3VTaWJFc0NtUjhHUm1uWnU1UUM2MkhsMHFQUVdMalY3bUpYWDZfblIybDJuXzVmZ25JTDFsYk1NSEZJNUVQYktSaHY3Vl9rU1RXR19BNVhqRWJ3SndyVW9BdHF0Y3Rpcm9CbnROUlVnY0FKRTVIMC1WM004VQ?oc=5",
-          "description": "Hohe Ticketpreise, weniger Ziele: Fliegen wird 2027 teurer (und schwieriger)  SpiegelFlughäfen bangen um jeden Flug: Fliegen wird 2027 noch schwieriger  T-OnlineWeniger Flüge, weniger Auswahl – was au",
-          "publisher": "Spiegel",
-          "pub_date": "2026-12-20T11:44:00+00:00"
-        },
-        {
-          "title": "100.000 Zulassungen im November: Umweltminister freut sich über E-Auto-Boom - n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0xOWE9BbllaMGo4MWkwT1FtM2c5eWxOUVBrN0oxSV9VRWNYTUZ6SXV1R2IzNGY2WFJtb2RHNU5GQXdaOVpKOWZINEpld0lGRzZGV0J4RExGb21xXzJSYmdaZ0xKNWpRQW1UXzNHUTR1RHI1Nl9sRmFCMUxPajQ0RHZnWkdTUlVMc2dFSFVwMHRLaVZx?oc=5",
-          "description": "100.000 Zulassungen im November: Umweltminister freut sich über E-Auto-Boom  n-tv.deUmweltminister: 'E-Autos werden auch 2027 weiter boomen'  Finanzen.netKBA: Elf Monate Neuzulassungen, 68,9 Prozent m",
-          "publisher": "",
-          "pub_date": "2026-12-20T00:11:16+00:00"
-        },
-        {
-          "title": "Amtsenthebung gegen Trumps Minister: Demokraten werben um Republikaner als Verbündete",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeWFfS25zQU9zei1xaUlSSTdVbW9na0JKYXcwcGJ3cVVETy1qaDd4MmZMQXd2S05senhyaDRodFJrSElRa01WUkpqc2JDbEQzVEd3NkRISjZHd2tlVEdzS1psOXluMWZTeklDQkNmcDNGSWZ1c1QwM0ZTbk9xc0ViX1R5U0RmcGg2RTA3b1Bycm9lTmtpRGpETWZ2QXFlby13Mmp1SkVBcFprUGVabWg4REdjZEdONFR2X0ZSQlNsOUJlS3c?oc=5",
-          "description": "Amtsenthebung gegen Trumps Minister: Demokraten werben um Republikaner als Verbündete  Frankfurter RundschauNvidia-Affäre: USA bereiten Anklage gegen Alice Huang vor  heise onlineUS-Handelsminister Lu",
-          "publisher": "Frankfurter Rundschau",
-          "pub_date": "2026-12-20T19:53:08+00:00"
-        },
-        {
-          "title": "Aktienmärkte 2027: Das Ende der einfachen Gewinne",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV3BkaTRvczc0cHdzclJTWUx3MXpGSzVmLWhUMm1qbmtVYy1JNml4Zmw1bW5kbEpVOFpuUFQtWUp3dUo0TWhsRHBPeDJYNldsV2lsOWxKMTBPWmpmNl91NHVLd1IyYy1kbkNxMGhVS21aeWF1Yk5DaEw4TGJjUWZCc19xTHZiZ1hOSjQxMA?oc=5",
-          "description": "Aktienmärkte 2027: Das Ende der einfachen Gewinne  finanzmarktwelt.deKurswechsel nach vier Jahren Hausse: Wo 2027 neue Chancen bietet - trotz Zinsen und Krisen  n-tv.deJahresausblick 2027: 10 Prognose",
-          "publisher": "finanzmarktwelt.de",
-          "pub_date": "2026-12-20T12:19:06+00:00"
-        },
-        {
-          "title": "„Würde lieber Loks lackieren“: So reagieren Alstom-Arbeiter auf Rheinmetall-Offerte",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYlJoYlM1c1RpM1RKSUM3eGMtM0V4UW1DeEdxZ29GT3p3NmRNSUx6ZldjSHNFSGtGYmdmYTVDUFUzLUh6VHczR1BQVDJFOV9mdlJ6QUdCd2xqSGpSZFJRdk9KcEhUUFRUV2dINk92QXc1OXlBYjRHem16am1nYjVuN29CUGlnV0VOam9zUk9TUW1tUk5acm5wbnFRbmFIcW0tTkM5cmNVSmtITHB3Q01DaS04ZHU?oc=5",
-          "description": "„Würde lieber Loks lackieren“: So reagieren Alstom-Arbeiter auf Rheinmetall-Offerte  HNAKassel: Alstom-Beschäftigte sollen künftig für Rheinmetall arbeiten  FAZ„Würde lieber Loks lackieren“: Nach 180 ",
-          "publisher": "HNA",
-          "pub_date": "2026-12-20T12:10:03+00:00"
-        }
-      ],
+      "business": [],
       "technology": [
         {
           "title": "Veränderung auf deutschem Weihnachtsmarkt spaltet die Besucher",
@@ -848,6 +610,13 @@
           "pub_date": "2026-12-20T13:14:00+00:00"
         },
         {
+          "title": "2026: Türchen 20",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DSV9qM3ZPbEJnWlZadG9zUEs0b1Y1c29pRm42TVZxYUVCMk5nM2dyb3ZwUVoxcXpKbWI0T1dyX1p1Wm5DSG1aalNmV1gxZC1aTlVRc1Awd21DWDVteTI3OUo4ZjZ1OTFTT25RMQ?oc=5",
+          "description": "2026: Türchen 20  heise online",
+          "publisher": "heise online",
+          "pub_date": "2026-12-19T16:10:00+00:00"
+        },
+        {
           "title": "Im Live-TV: Dieb reißt Reporterin Handy weg - T-Online",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbU1NZFg4UTRfQ1N4Tlc3Tmxma0lRYkhDSC1Bbk0zVmNneVZTcXpSYmx6Qjczczl5Mm9tLVVjMUoyTVQzcHdjUFBXb1dOdllFYkZzYXg0cTdNdUdlQWVZZndqRlFQZ2FXNEY4M1RJbXZfZnI5S3NrWXFVb2ItQVpkWC1lMlpfWUdfajdLQk1zVlZ3NEpXZ3hhcEFBMVNNV09VRENkUHRGUjRBaWcteDE0?oc=5",
           "description": "Im Live-TV: Dieb reißt Reporterin Handy weg  T-Online",
@@ -869,18 +638,18 @@
           "pub_date": "2026-12-20T12:35:00+00:00"
         },
         {
-          "title": "Cybercrime: Australien meldet Hackerangriff auf Innenministerium",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYl9qSTE1VzloUVNvMnRzdEhGYzk1UldfYnI0WGUyaDNXSEczZUVEVjhyNEx0QUl5eVV2WVZQS0x1VkMtZ2N0dHppR3AzamlVT2pBbXJ2akVLUDBhbmFYSldxdTE4ckhOWlczYjQ1TjFMaWpOa0FBQ2hYZUNGYURaajVoSUtySEY0eExZRzZQV1J6LV9QLVZ0ak5ISGQyV245OHU4dzNCRU5RaGY0VE1XU2psZHpjVmFDbHhIcFRNRWs?oc=5",
-          "description": "Cybercrime: Australien meldet Hackerangriff auf Innenministerium  Spiegel",
-          "publisher": "Spiegel",
-          "pub_date": "2026-12-20T07:09:00+00:00"
-        },
-        {
           "title": "SpaceX sagt Starship-Testflug wegen Problemen am Boden ab",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWnFadW5iZDlaR1hRd1BXUl8tMWRtQURzWmYtLVJnbnRVZUZyWUhiQXNzemtTSEhZdGJVYmJOeXUxRnJWdl9pcmRldm81Ul9QaGJ0R09KNHRnajNDX1RnSElJLURtTmZoVTE5MGoxWnh4bl9UV0ZmYlI4aHF0VkNxelhzcl9UVlVhYUhqeXEzZnF3MnJsWmtjYlNwZ1J3eEZ6T3RpR245Q2oyZi01bkVqUVRvZ2pNeEpUZ21rTW40c0lHOTktRXNxdDJsT0dVMnZYRUtuUGJtOA?oc=5",
           "description": "SpaceX sagt Starship-Testflug wegen Problemen am Boden ab  Spiegel",
           "publisher": "Spiegel",
           "pub_date": "2026-12-20T22:12:00+00:00"
+        },
+        {
+          "title": "Cybercrime: Australien meldet Hackerangriff auf Innenministerium",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYl9qSTE1VzloUVNvMnRzdEhGYzk1UldfYnI0WGUyaDNXSEczZUVEVjhyNEx0QUl5eVV2WVZQS0x1VkMtZ2N0dHppR3AzamlVT2pBbXJ2akVLUDBhbmFYSldxdTE4ckhOWlczYjQ1TjFMaWpOa0FBQ2hYZUNGYURaajVoSUtySEY0eExZRzZQV1J6LV9QLVZ0ak5ISGQyV245OHU4dzNCRU5RaGY0VE1XU2psZHpjVmFDbHhIcFRNRWs?oc=5",
+          "description": "Cybercrime: Australien meldet Hackerangriff auf Innenministerium  Spiegel",
+          "publisher": "Spiegel",
+          "pub_date": "2026-12-20T07:09:00+00:00"
         },
         {
           "title": "Solaranlage im Check: Wann sich Photovoltaik wirklich lohnt",
@@ -904,13 +673,6 @@
           "pub_date": "2026-12-19T12:51:00+00:00"
         },
         {
-          "title": "Gemini Helium: Google-KI braucht 40 Prozent weniger Token",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlhlWTBHSU14VWNUdFppYkI4ZkVxQVlvT2wtQTcyc2hZRjNtaTYybnhuY01ydFNhSDZDc1Z1Z1NiYmR2U25nODZzRTdwVDh6b18zbk56bzBIV0xCME5icFZVMHJpNmxNbTBXWVFocTBpMVhfSzRMNmZmWDRwcGJISUdOVDBvQmtlU3ZLTGZhNUk1U0RJ?oc=5",
-          "description": "Gemini Helium: Google-KI braucht 40 Prozent weniger Token  Golem.de",
-          "publisher": "Golem.de",
-          "pub_date": "2026-12-19T13:37:01+00:00"
-        },
-        {
           "title": "Ufo über Fürth? Pinkes Licht am Himmel sorgt für Aufregung",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWVowRk5WRmpMRE1pUXhhUVlRVVdBNFZHQW5aOVJKMFNRSVBjaW5tUndaRDROLXhBWUZ6NFY0cnFLd0hST0kwaHlkRDZCRGJfR3hSbVFPbEgxRnJQOXRiV1I3d2V0U1VITEhMa1FsUlowZTcwVkdUcXNobHkyU3Z2Q3VtZjVxdmJxalM2cWNySjFGNE9Gd2MzLWp0UUdrNlNRb3NsMl9Leks?oc=5",
           "description": "Ufo über Fürth? Pinkes Licht am Himmel sorgt für Aufregung  BR",
@@ -919,226 +681,20 @@
         }
       ],
       "entertainment": [],
-      "sports": [
-        {
-          "title": "Handball-EM: Deutschland verliert EM-Finale gegen Frankreich",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRmkxbHFMc285Wno3YUZscGVCN2lNejhJcmRfY0FwYWJVYUp5SkJrclY4bThjRkludmFkOS1JaFpiQUF3NzFIek01N3JtNGpXUnozUk9pNXV6ekYxOWNKNHgtWVlJcVVVRnpCbmtOWjRvQ2sxWVR3UDJRc2JLS2pGWGUtQ2lkRC1MbkRpWjNSM3JIdGpwQ1l1ajNOYzBnSjdzMnFIRw?oc=5",
-          "description": "Handball-EM: Deutschland verliert EM-Finale gegen Frankreich  sportschau.deHandball-EM - Finale: So lief Deutschland vs. Frankreich: DHB-Frauen unterliegen deutlich der Equipe Tricolore  EurosportHand",
-          "publisher": "sportschau.de",
-          "pub_date": "2026-12-20T21:14:00+00:00"
-        },
-        {
-          "title": "Liveticker zum Nachlesen: Schalke gewinnt gegen Borussia mit 2:1",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjhQS29qbWFjd1FHMG9HdlZhU2R2V3lKZkJFdGM2TmlnQ29heXJmRk9oVkE1clF2ZkNUTnFYNHBzTXVwdGRxODNLX3FtZWNKaFVZZGV3WElXYVVYSUhFM2xLX0JFTUJwVWFyeW9ZbmM5MlktTXd0ZW1RM01MNHhIZ1FHWnI2MzJ1TE1EYWhVSFdVMzVDdjY4RVJldm93cUZ5QkducllaaUtSbXpWZ05GOENwTjAxdXhDcTdxcjY1SQ?oc=5",
-          "description": "Liveticker zum Nachlesen: Schalke gewinnt gegen Borussia mit 2:1  RP OnlineBundesliga: Schalke-Wahnsinn in letzter Minute gegen Gladbach!  BILD\"Ich war eigentlich hinten eingeteilt\": Matchwinner Ayhan",
-          "publisher": "RP Online",
-          "pub_date": "2026-12-20T20:39:01+00:00"
-        },
-        {
-          "title": "Baden-Württemberg: Zverev, Aicher und deutsche Hockey-Männer sind \"Sportler des Jahres\" 2026",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVjkzeWE4WVlXTFZHWG1CdXhBMk4tTUpyQnZRREpibmpXVEkxLUc4U3BDRG9wb0VtY1RNcjR6cU11SFJidkRUSG1BU1ZIOUZvYVNiQkpjV2hEbnRac0stOW5qRzRUUE50WWY1MERkRllmVVVLV2FfUXh1b0RUdXR2LUFXUnB4QQ?oc=5",
-          "description": "Baden-Württemberg: Zverev, Aicher und deutsche Hockey-Männer sind \"Sportler des Jahres\" 2026  tagesschau.deSportler des Jahres 2026: Zverev, Aicher und Hockey-Männer siegen  BILDEmma Aicher als Sportl",
-          "publisher": "tagesschau.de",
-          "pub_date": "2026-12-20T20:59:37+00:00"
-        },
-        {
-          "title": "Darts-WM 2027: Beau Greaves schlägt »German Giant« Gabriel Clemens und steht in Runde drei",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY0dOU0F6UWxZMVJmNUdDYmRBNlNsUG4tck16VjhZREN3SkFFcjZYemViZG40WEJOWkY4UmRaZ3BGVGhWMHRuYzRwcDI3ZEdaQm14a0ktdTVUZTU3TUI2MTd1R1hmcE4zcWNNOWVobDI0ZXM5dVZ3R1N3aHVuY2g1Z2l3eXBUeDRTcVRRV194Um80VExSNW9GMWlJX2F3dWVvWXh1b2R0eXpHY0hyX2NBS25OSG1mRjA4Mm90ZkVMSFBlVFRPVDFSWEFhNHpiRXJKTVV0aFJ2NUlNMkU?oc=5",
-          "description": "Darts-WM 2027: Beau Greaves schlägt »German Giant« Gabriel Clemens und steht in Runde drei  SpiegelDarts: Drama bei der WM um deutschen Star gegen beste Frau der Welt  BILDClemens verliert gegen Greav",
-          "publisher": "Spiegel",
-          "pub_date": "2026-12-20T22:00:00+00:00"
-        },
-        {
-          "title": "Ryerson droht längere Sperre: Schiedsrichter Schröder erklärt strittige BVB-Entscheidungen",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNVlyOXdGNF83UXpRNWhrRllwTjlyZEktNjduN2t0LWhtOFNTZ2VDWW04ZHpYU2dSZDhXcjhBeHpjM01jc2VYYjZ0VjVjdHoxZzItYW1fUnl3dGlHMTdGYkRfZVMteWduaGcxSi1oejU4NzFzNDBFd21vMGppczl6RGVnS3hKck82TEhYZXh5OFA3UzRad2FnUmFjUzg1M3lGNUFpX2hUMzRjMGhYb215LUpaWjhkM3pNZjNkX18tU25xcHBtWklrVFZUY2hXVTgz?oc=5",
-          "description": "Ryerson droht längere Sperre: Schiedsrichter Schröder erklärt strittige BVB-Entscheidungen  Ruhr Nachrichten\"Das ganze Handwerkszeug, um anzugreifen\" – RB schöpft Zuversicht aus der Demonstration gege",
-          "publisher": "Ruhr Nachrichten",
-          "pub_date": "2026-12-20T11:29:00+00:00"
-        },
-        {
-          "title": "Debakel gegen Hoffenheim: Union droht Absturz auf letzten Tabellenplatz",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOemZKejZ5MWlWbUJ4dWJGakFNQzFVVmgtdnJEZHJuTnB2WllSTGs2ZWd2bkdCUzB4dE1kYkVjU2RzY1JkcnprS3RVeDg2QmEtTUJ2bHlRQ21zcS1fT0gwYkFVWjZOWmVMSHFhMklaeWZRbURxcWdrdENHdndkNG9HN1ZOX0VJT1Z0ZXhsT2llQ3YwaWJhYTFkd0hMVjlxaHVEOHcyaEJBSTVQQ0J6dW40N2VKMEs3SjZPQzVPQ2VQTHZoZGRBNG0wMmJJSQ?oc=5",
-          "description": "Debakel gegen Hoffenheim: Union droht Absturz auf letzten Tabellenplatz  rbb24.deAbreibung für Union: Hoffenheim trumpft an der Alten Försterei auf  KickerNiederlagenserie geht weiter: Klatsche gegen ",
-          "publisher": "rbb24.de",
-          "pub_date": "2026-12-20T20:27:00+00:00"
-        },
-        {
-          "title": "Riesenslalom: Deutsche Ski-Asse bei Regenchaos in Alta Badia abgeschlagen",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWHNleU1hQWJNblBHQXcyTnNkY2VybFF1dDhlSUxvdkgwaEFVN1ZTME1PbzNBc0tMek5MdGIydEpqUk1yYVhHVFZSNHlHUEtJT0FRT3VtaV9VaWtCSzI3WjBqLXM2TXpiTlRFWkxJalpQVzZfNlpmRGpGdjA1Nm9wZkNqOVFTUG9LSHN0ejlqaWRDenNFN1ljbzNpWQ?oc=5",
-          "description": "Riesenslalom: Deutsche Ski-Asse bei Regenchaos in Alta Badia abgeschlagen  DIE ZEITOdermatt hadert: \"Es ist immer Murks - ich komme nicht in den Flow\"  EurosportSki alpin in Alta Badia - Braathen im R",
-          "publisher": "DIE ZEIT",
-          "pub_date": "2026-12-20T13:59:37+00:00"
-        },
-        {
-          "title": "Großer Kampf, kein Lohn: TSV Hannover-Burgdorf unterliegt SC Magdeburg",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNzhkLWlYN2tpaVJtOUZFSHQzTmFoMlRnd2ZDQ084UnNDdW15QjFvUmQ5Q2NLNW80NUFLZ1lWbHBDdWJhTnJvRmxZNjgzeURCLTB3TndCTE9kX0RRMjBTYUVHdHp3TmJtRGVYS1JRa2VmalJ0NDl1LTcwS3FxUGFLcEE2U0FCNmdLeEhfTnRMSWxKNVU3N3hDdTExLW5pSHY4ZWlxZjB2a1dRNFBGeGJOa0pHb3QwRGE2ck05TU1hbFRLY21maTFJ?oc=5",
-          "description": "Großer Kampf, kein Lohn: TSV Hannover-Burgdorf unterliegt SC Magdeburg  NDR.deHandball: SC Magdeburg ringt Hannover nieder  DIE ZEITHannover verpasst Überraschung gegen Magdeburg  Handball-WorldTop-Te",
-          "publisher": "NDR.de",
-          "pub_date": "2026-12-20T18:18:18+00:00"
-        },
-        {
-          "title": "Wechsel zum FC Bayern? Tresoldi lässt mit sehr ehrlichen Worten aufhorchen",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcFk2RFFBaEswUG5NdWNVZVMzZHdKc0dvakpfdVpscG9jeFhWYVRLWkNXRl9HNm5LZENKbXZ3ZWN4VXVGTEs5RzAzQVBwNXpSdHFocWNWeWFtaHJaTFBzQkJsejVqUHktNmw3TUFLcHE5NTVsTTZkeUhYWDBtLTZaRm56ODIzWTRMNkEwTGhqRTc4UVZPS002YldR?oc=5",
-          "description": "Wechsel zum FC Bayern? Tresoldi lässt mit sehr ehrlichen Worten aufhorchen  90min.deDFB: Nicolò Tresoldi bricht sein Schweigen über das Bayern-Interesse!  Sport BildNicolo Tresoldi spricht in bemerken",
-          "publisher": "90min.de",
-          "pub_date": "2026-12-20T18:11:18+00:00"
-        },
-        {
-          "title": "Später Sieg gegen Stuttgart: SC Freiburg überwintert auf Platz zwei",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOXA4clZzQUhITmxjR3pwOE5HZHF1WVlLQ1pUX2QxOFpGZHl2andrVDJjcTVEdTJMQzV5UVpXX1Q5cGhubGZaRkJWUXU1Q2pialFqYlNMb1JqMUJINVF3TXQxdFlkZlB2ZmVaRW1qYXlGX25DclFkWHdOWUlZZE9OTmY5SGtKMGJOYmVCVlcxTl9tU01rT3ZfSlU1WlloalJaSGstb3J5bmJVSjE5X3JYaV9KcmtmWFFHWWktWGhSaDNPZzRS?oc=5",
-          "description": "Später Sieg gegen Stuttgart: SC Freiburg überwintert auf Platz zwei  sportschau.deDie Stimmen zum Stuttgart-Spiel  SC FreiburgBundesliga: Freiburg gewinnt in letzter Sekunde gegen Stuttgart  BILDJoker",
-          "publisher": "sportschau.de",
-          "pub_date": "2026-12-20T16:53:00+00:00"
-        },
-        {
-          "title": "SG Flensburg-Handewitt mit höchstem Saisonsieg bei der SG BBM Bietigheim",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON2kwSHpsTXV3cTItcVhhVjdVNmttbHZqaUxRZDd3SE1XejRsajQ1RHhzMTQyY21kV1JYVnZFcGVPV0ZtZUxkQXhIN3JYeXNqQmJRbTdKcmswNFhBdzY5ZUp5TnQ3M0hmOHdma2JTd2tKbk1FdGJIX2dLdmg4UVl6ZkRiQUtkQXhwdG1iZVFhbDJoTGxFaC1adzF3Z3o5TDNV?oc=5",
-          "description": "SG Flensburg-Handewitt mit höchstem Saisonsieg bei der SG BBM Bietigheim  sportschau.deDeutlicher Klassenunterschied in der Handball-Bundesliga: Flensburg mit Torfestival in Bietigheim  Handball-World",
-          "publisher": "sportschau.de",
-          "pub_date": "2026-12-20T16:12:00+00:00"
-        },
-        {
-          "title": "Doppelschlag in Engelberg: Marius Lindvik siegt erneut, zwei DSV-Adler zittern um die Vierschanzentournee",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbko2M1Q3MXluQmppQkRqV1ZRUEhDZTFZRWZDZjMwT2dpcEVtei03M0dtek5wUERqVTBjTEpJcXBKWExVaWRjbHF4MTBHN0duSUduYThFTmJhaVF6ZHU2VXpnb08zRjNOUW96NDBOS1FhcWhyaVVfMUlHZWFOcEJOeHI4LWs5SURUelFrcWc3cEtHTmljYkU3Wm93d2JPbjVFbklmbmExNHhQUHc3WFpNREk0enByODZNVl83TzNCdnVSWllNZlVEdUVnbm8?oc=5",
-          "description": "Doppelschlag in Engelberg: Marius Lindvik siegt erneut, zwei DSV-Adler zittern um die Vierschanzentournee  skispringen.comWeitere Schlagzeilen und Meinungen in Google News",
-          "publisher": "skispringen.com",
-          "pub_date": "2026-12-20T16:47:54+00:00"
-        },
-        {
-          "title": "2. Bundesliga: Hannover 96 feiert Heimsieg gegen 1. FC Kaiserslautern",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeDd2NTMxM1lfRXNtTGlhdUJOSUhEcXhpOFpUbGE4QXFQN1ZqUFB0Y0hIWGFpX1pjd3IydHhQTnVPOVJyc3hFdkVHalNFeVpmTWdtWTNDejh3QklhZ1BpOHdnZGdyVnQ1MlQzcGRoeXI0cEtaVWJ5MDZTNmhGLVh3MlBjTmZ3cEFaOGZGY2F3S0gtUHVYNVBqMkdPcDBOM2E5eV9NWW1IWDRlRjBXd3EtbTJLZTg3QmNBWjg4?oc=5",
-          "description": "2. Bundesliga: Hannover 96 feiert Heimsieg gegen 1. FC Kaiserslautern  NDR.de96 triumphiert gegen Lautern bei verrücktem Torwart-Debüt von Onohiol  sportschau.deVAR-Blackout, Elfer-Fehlschüsse und meh",
-          "publisher": "NDR.de",
-          "pub_date": "2026-12-20T15:38:49+00:00"
-        },
-        {
-          "title": "Filter und Njinkeu im All-Star-Team der EM 2026 - Handball-World",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2FHNG1vWFA0V1Nsc0ZvZHhESHBTM0lZQWkwQVQ3UjRZQlVfTnZpeTRHQWpyWEhsQ3VtUm9tWXJ3ckh1YUlVRVpyOEZtUDNsLVI4WkdYdGlLb20tMHpGZjRQQmlULXVhU0ZieWtyaE02T21EMnlJdlBhTDM3Zm4yenFRazVlbmdyNlZqVGZObnIyN1J2V1QtNUlZWQ?oc=5",
-          "description": "Filter und Njinkeu im All-Star-Team der EM 2026  Handball-WorldHandball-EM: Filter und Njinkeu im All-Star-Team  sportschau.deDHB-Frauen - Filter und Njinkeu im All-Star-Team der Handball-EM - Sport -",
-          "publisher": "",
-          "pub_date": "2026-12-20T13:03:22+00:00"
-        },
-        {
-          "title": "Die Serie von Rot-Weiss Essen reißt bei Fortuna Düsseldorf: Böller-Frust bei RWE-Fans nach Pleite",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRzRYRk5SakF2Q1FVc2QtS3IyaGFoaFRhdzdYWG45S0M3dkYzMWNrY2h1c1k4OUpJLWVCOC1TSkpPWW5Sb0owZVYwX05kUW1RTUM5UFpMNXRfeWsyX2FpMXIwTDlaM0FmazM1b2diMEIzdG1wYkwzdk96LVJhWTgyOW5NYjliMkVnQm1BSXpzTWcyTkl1bEhGakg4SkliMlpuemtwR0tWenR3cXc2OENoNjJTTnNuRklWc0xEb1VyX2tiQk1JcW13d2p2X0otRlMyZEE?oc=5",
-          "description": "Die Serie von Rot-Weiss Essen reißt bei Fortuna Düsseldorf: Böller-Frust bei RWE-Fans nach Pleite  WAZDoppelpack Schleusener: Essens Siegesserie reißt in Düsseldorf  KickerLiveticker zum Nachlesen: Fo",
-          "publisher": "WAZ",
-          "pub_date": "2026-12-20T20:27:00+00:00"
-        }
-      ],
-      "health": [
-        {
-          "title": "War zwischen 2012 und 2015 verbreitet WHO meldet drei Infektionen mit häufig tödlichem Mers-Coronavirus in China",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWjFUWThZUEJNVVlGZS13d1kzSmIyMWpEREZJQXhUNjRZVGNkbHh5emFoV0VQakQxLWZZSEtXTDExOE5qVU1wVDZUVWNqZlBDR3YyNXV0Nk9mZjlucl9uYi1iV2ZrZ3dfZmZraGZRRkdjZmVKMWFZTXl2YnVwQ0FIMFJvY3NNR3U5UmZSNFg0SXQ1dDNkaVRiblhRM2stalprVWoxMk40NXU5aFgxYkJaeWcyVUUyWjk4WUhpVnRvM0poUQ?oc=5",
-          "description": "War zwischen 2012 und 2015 verbreitet WHO meldet drei Infektionen mit häufig tödlichem Mers-Coronavirus in China  TagesspiegelEin Todesfall bestätigt: China meldet drei Infektionen mit dem Mers-Corona",
-          "publisher": "Tagesspiegel",
-          "pub_date": "2026-12-20T19:57:35+00:00"
-        },
-        {
-          "title": "„Das Gesundheitssystem kann man so auch entlasten“",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQblU4NE5paUFBbkNaZmlSM2dlM1NudUFQVzUya081WFc1bElsUTdRQzFtaUhodFJxUXVlaGN3R1d2UTVrWFJ5YWtINzB3UGt1cUY2bFk2YlAxZDFaNEJiR0doMWFMcFlLZDl1cE9fMXVmSHY0UVN1UElTb3hEek5MaElvZ0U0MUhFLW9yZDhaYmJhbFRSOUZuV0xSSmtvU0xIcEJySzlNS1NvTUZJbkdXTUVQQjhHLU9CZ1JLUFRWTnNwb1RaZ0c1dG1nNkxYTVhWX3ZvMlQ2eUx4alpISUtkOXhHRTJuX2lVTHc?oc=5",
-          "description": "„Das Gesundheitssystem kann man so auch entlasten“  FAZ",
-          "publisher": "FAZ",
-          "pub_date": "2026-12-20T13:30:00+00:00"
-        },
-        {
-          "title": "Wie CAR-T-Zellen bei Krebs und Lupus helfen und welche Risiken bleiben",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5",
-          "description": "Wie CAR-T-Zellen bei Krebs und Lupus helfen und welche Risiken bleiben  RiffReporter",
-          "publisher": "RiffReporter",
-          "pub_date": "2026-12-20T13:04:50+00:00"
-        },
-        {
-          "title": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXlXUk1GVEpReVE1NDZKemNoTmE3QUtheGc0eTRHMWV4TWhqYmhKWHZqM0lfbU9ITDE3S01kOFJEajhVM20zZDRfZHdTWVpmZnBVb19JeXhINGJpcVlZYjZqSE0wdXRmMXpBNE5jUGd6ZHRPdXFNWV9seDkyQU90NUh6TXBQdmhmRFVweGNaazVZWnN4d0NyZDFFZUFzWFptSTJRVmt0bHZrU3lwMW1DY2N3?oc=5",
-          "description": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann  DerWestenIch bin Vitamin-D-Experte – diese tägliche Dosis braucht ihr mit 50 wirklich  Business Insider DeutschlandMeistens ",
-          "publisher": "DerWesten",
-          "pub_date": "2026-12-20T21:45:15+00:00"
-        },
-        {
-          "title": "Schwere Influenza-Pneumonie auf Intensivstation: Fachgesellschaften raten vom routinemäßigen Einsatz von Oseltamivir ab - idw",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNaGtucnpnY01rakVUaHAwSVBxODZXbGlZb1R3OUVVOWZYZlpYZjdVTXdCMHI5N0U0d19GTU93RnNkeWRCbGtWUVoxa0pEREJ1R3QyT2tPM2JyTzR5bFlfZE1kSGdzRVU4U0t1TWJIdmZSUFhYTHdOaFhLalJNeFBxVVhldmJKeW9xWm1kc3ZmcG9JMlVfS0d0Z2ttTU85S1hLdWNZYUFuMXhNVi1WOTZDZ2xhY0h0aXpJbTFJbEhvaE0tVk5VbERXdVdQd3Nycld5MmdfUWdwQUpjVkFZbTNITU9TLWtlTG9FczZEejRNNW1LYm5ZaFNEX1RLWFB6MXZHTXBtb3dDa1JEQQ?oc=5",
-          "description": "Schwere Influenza-Pneumonie auf Intensivstation: Fachgesellschaften raten vom routinemäßigen Einsatz von Oseltamivir ab  idw - Informationsdienst WissenschaftIntensivstation: Zweifel am Nutzen von Ose",
-          "publisher": "Informationsdienst Wissenschaft",
-          "pub_date": "2026-12-17T07:11:00+00:00"
-        },
-        {
-          "title": "Das Immunsystem vergisst sozialen Stress nicht – bei Affen sind die Folgen noch ein Jahr später nachweisbar",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMEFKOVp3dE9maktmVkpsRXVVNF9sbldlR3JoQUhGNWFnZmxIT2drTWJXdDZISG13cXg1OWZqOXFROHAtc2pjdE5fMlUyTVh5U0tlLVgwSngzVFRoLVUxRTZkX05FLVY5SjJDU1Q4YnF5bnV2cTNMcHRrM0d0T0hsUmYtNUhhVFItZmR0d2VQVUtJLWZBWlpzSU9TTFN5TGhnRzhNSUJZS016cjVUN2ZtdDdadi1ySy13SWc0MmRJY0RUdFdIZ2d6azMxbTB0LWNJYmt4THo5eVVtcHFkQ216RnF3?oc=5",
-          "description": "Das Immunsystem vergisst sozialen Stress nicht – bei Affen sind die Folgen noch ein Jahr später nachweisbar  Frankfurter RundschauHoher Status, weniger Krankheiten?  MDR.deSozialer Status prägt noch l",
-          "publisher": "Frankfurter Rundschau",
-          "pub_date": "2026-12-20T16:19:00+00:00"
-        },
-        {
-          "title": "Dopamin hat Auswirkung auf Zeitempfinden",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT3FSZEtwRV9yQXlUbU1PeGs1VHUzZ09mak5LcmFrNW1iV29feThsMkI4UkFqRnJrUXc1N3dyWU5ubFlKSlVpcXg4Nk1DbGIxWWwxMF9mTlF4b3lVTmpMdnhDZjJidXBTeEJTc0lMWkU2dlpncl9Ia0RRYU1VQ1FBaDYtZ3pwYXFLdnFieHNTakhJUmpfOXpfNjhNOXpPNUZyMEN5TVRGZHVrdw?oc=5",
-          "description": "Dopamin hat Auswirkung auf Zeitempfinden  WEB.DEDopamin lässt das Zeitgefühl im wachen Gehirn anders ticken als gedacht  Forschung und WissenWie Dopamin unser Zeitgefühl beeinflusst  Bild der Wissensc",
-          "publisher": "WEB.DE",
-          "pub_date": "2026-12-20T04:58:07+00:00"
-        },
-        {
-          "title": "Drei Irrtümer über RSV, das Virus, das Kinder schon nach einem Kuss ins Krankenhaus bringen kann.",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOXdMOEJxc1Vqc0ZBeVRLNFlBckhmX0FJeFBSZ1BEWGFDdnVaaXRZTlkxSUpxN3dCSnpobFBCS1ZkQ0V6Yl91eUdHNkFKZTFWRHhnRU1VNmtRbjhQX1J1aGpnZkFNTzZRYmZlZlAtZ3lmd1hsX1lGenU1OUptMFFtN0F1YVdVbWhWQ1BodXVJTDJ3T28tTS1qSjZ5bnlNRjl0dEE?oc=5",
-          "description": "Drei Irrtümer über RSV, das Virus, das Kinder schon nach einem Kuss ins Krankenhaus bringen kann.  Vietnam.vnWeniger schwere RSV-Infektionen bei Säuglingen – News  Deutsches ÄrzteblattMit dem Wechsel ",
-          "publisher": "Vietnam.vn",
-          "pub_date": "2026-12-20T14:15:10+00:00"
-        },
-        {
-          "title": "Brain-on-Chip: Wie Blutbestandteile Alzheimer bei Frauen beeinflussen könnten - https://mt-portal.de/",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUGFubFNYZGVYTGVMYXhYWWZicXY1cHZrbXpiSWNrWU9OM3IwdlNGSEp0eGlOa2xVdjFER0dOczNlOEVta0VicU5yRnkzMHJjZUwya2pzZXdJRTJKODhKaVdUNWF0a2NSOWZremY4M1hCVjNvcmN4YkJBbVRmMHFwWTJrMFQySlRFN1h3QzF2NzItMm05OWhlbw?oc=5",
-          "description": "Brain-on-Chip: Wie Blutbestandteile Alzheimer bei Frauen beeinflussen könnten  https://mt-portal.de/",
-          "publisher": "",
-          "pub_date": "2026-12-19T06:03:19+00:00"
-        },
-        {
-          "title": "Frühzeitige Statintherapie senkt kardiovaskuläre Mortalität über Jahrzehnte – News",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcEJkRTlIMDR2b0FqenR5SUpKU0pvUURRc1BZRkd2ZHVDZXZaRjJaaW8xWDI5MTNHV1R2bFV6VnlxZTZ2X2xDeEhaeWFiY2lReDBjQkhOZEdRYW5mOGJocmY1dUxwWXVKUEJHQnl0TzlyczRsbnhfLXFwNzFtSnRxV0MzREtQNmZ2S2tyYWt4SkVNbVNNNC1vMlRuLXhCek42ZVZUcEExb3ZSTE1IX0lYejJhRzcwSHpHcEVzTmd1MjFRaEVJZm5NbXFBWWlVT0ZjSUxHZG5PUWwtWFBx?oc=5",
-          "description": "Frühzeitige Statintherapie senkt kardiovaskuläre Mortalität über Jahrzehnte – News  Deutsches ÄrzteblattWeitere Schlagzeilen und Meinungen in Google News",
-          "publisher": "Deutsches Ärzteblatt",
-          "pub_date": "2026-12-16T14:44:56+00:00"
-        },
-        {
-          "title": "Krebsforschung - Tübinger Forschende machen überlebende Krebszellen sichtbar",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb3ZYMWVFRlM1OUpYcEpzaUgtRnRpWDhZUXBpUkpqWFBYSVo3VVdzSTc2M2dGcEZxeXdHdEpIX2RqZjNnVy00ZDFhaFIxMWczMndQSkxkeFlsb0YySWQ2eG84Tk9wUmNyZ1JuMHNuYlZBTzg3dE13UlZWQnp3cTN5U2FMQ3VTNTI3RkNhSWlmN25SeGZPR0MxY1hjSFJwTmxhckpn?oc=5",
-          "description": "Krebsforschung - Tübinger Forschende machen überlebende Krebszellen sichtbar  DeutschlandfunkWeitere Schlagzeilen und Meinungen in Google News",
-          "publisher": "Deutschlandfunk",
-          "pub_date": "2026-12-20T12:24:39+00:00"
-        },
-        {
-          "title": "„Es gibt keine Risikogruppen“: Warum sich auch Menschen ohne Symptome auf HIV testen lassen sollten",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ0VzRFRtR25fdk5Lb280Zl9XQ0t4N096TTBJMDdUXzBULXBCN1hDd0xQSzRhSGs3bmE5ZE81SmVMU2tUSUNfZHF1aVplQzVIRWNhNXhFck1FWFNaQzVjWXpqbGIzOHQtcTZHZjBTS0JvM0JVcjNyY1ktUG9BdENhVVE3d1lndXQ1ZWtGR0V3TFlydndWd0FleXk0eklnMmo4eFo1Wg?oc=5",
-          "description": "„Es gibt keine Risikogruppen“: Warum sich auch Menschen ohne Symptome auf HIV testen lassen sollten  Frankfurter RundschauHIV: Kaum Schwerpunktpraxen auf dem Land  PTA IN LOVE",
-          "publisher": "Frankfurter Rundschau",
-          "pub_date": "2026-12-19T10:38:13+00:00"
-        },
-        {
-          "title": "Harnwegsinfektionen: Forscher finden verborgene Schwachstelle von E. coli - healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcFBXdUhmSjR5OWFVMko1MldyaFZBeVdHc3VKOE5XNVFwMk41QkxVTjJCbW1DT29HSUNPWFkzb1AxcjBZUnczN1otbjdKbmRHaF9vbTRwbVBFYUtQalhTdDRScHA1ZzBNR2pBR2dVXzJXblpNbWd2aVRJbFMzZmxfOWFtWkRvNkk?oc=5",
-          "description": "Harnwegsinfektionen: Forscher finden verborgene Schwachstelle von E. coli  healthcare-in-europe.comHarnwegsinfektionen: Verborgene Schwachstelle von Erreger gefunden  Biermann Medizin",
-          "publisher": "",
-          "pub_date": "2026-12-20T09:34:25+00:00"
-        },
-        {
-          "title": "Der berühmte Raubsaurier Velociraptor bestand aus vier getrennten Arten",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU3QzeE1zUWNOclBicW5oODRnejZZS0FFdU5NOGZnTjEyRXVFQ1VySnNDMEwyNmQ0eUFLSjM3eVRPWWRjNG10dDd0WGhZR2Jqd2ZQUmNxVHhoWGpIRzZKZ2Fnd2ZUMF81Q3V4QjU2N0owa0dDQjF1a1pMTER6RlN5REFIWlEwMUVBU1lPUTdVb3lMeDM0ZVMwR3FqSTd0dlI4VTdRVmpkQ3Fzczk5SDNtY0t0U3hiMmxOTE1JM2FwNmVrVUowb1R4MEVIUUJ1amdadjZodzBB?oc=5",
-          "description": "Der berühmte Raubsaurier Velociraptor bestand aus vier getrennten Arten  Forschung und Wissen",
-          "publisher": "Forschung und Wissen",
-          "pub_date": "2026-12-20T14:15:00+00:00"
-        },
-        {
-          "title": "Überraschender Seitenwechsel: Wie Immunzellen bei Adipositas zu Entzündungs­treibern werden",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pSWczNGF5WHo1ZGZ2WENNVHZ5OHgwT2plQWZOVlNocTI5RElPaWJsVkVtcWlWMzItMnZFTzdxS09HOGI2cUZ6V1dsVQ?oc=5",
-          "description": "Überraschender Seitenwechsel: Wie Immunzellen bei Adipositas zu Entzündungs­treibern werden  idw – Informationsdienst WissenschaftWeitere Schlagzeilen und Meinungen in Google News",
-          "publisher": "idw – Informationsdienst Wissenschaft",
-          "pub_date": "2026-12-17T08:19:00+00:00"
-        }
-      ]
+      "sports": [],
+      "health": []
     },
     "custom": {
       "der_spiegel": {
         "name": "Der Spiegel",
         "type": "articles",
         "items": [
+          {
+            "title": "Iran: Behörden und Schulen bleiben wegen Energie-Krise einen Tag geschlossen",
+            "link": "https://www.spiegel.de/ausland/iran-behoerden-und-schulen-bleiben-wegen-energie-krise-einen-tag-geschlossen-a-ae5a5e07-0937-406f-9cd4-f786e25b506a#ref=rss",
+            "description": "Am Dienstag steht Iran still: Behörden sind geschlossen, Regierungseinrichtungen haben zu, Schulunterricht fällt aus. Das Regime reagiert damit auf den gravierenden Gasmangel im Land.",
+            "pub_date": "2026-12-20T23:51:00+00:00"
+          },
           {
             "title": "SpaceX sagt Starship-Testflug wegen Problemen am Boden ab",
             "link": "https://www.spiegel.de/wissenschaft/weltall/spacex-sagt-starship-testflug-wegen-problemen-am-boden-ab-a-d4f46bb1-a2b2-4378-85b3-6bfc7e6332b0#ref=rss",
@@ -1222,12 +778,6 @@
             "link": "https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutsche-handballerinnen-verlieren-finale-gegen-frankreich-a-c7f0a3f2-a667-4bf8-a57d-4221f3e2a21c#ref=rss",
             "description": "Für Deutschland reicht es nach WM-Silber auch bei der Europameisterschaft nicht für den ganz großen Coup: Die DHB-Frauen unterliegen den Französinnen und zeigen ausgerechnet im Endspiel die schwächste",
             "pub_date": "2026-12-20T18:37:00+00:00"
-          },
-          {
-            "title": "A61 bei Alzey in Rheinland-Pfalz: 86-jähriger Geisterfahrer auf der Autobahn – zwei Tote bei Falschfahrerunfall",
-            "link": "https://www.spiegel.de/panorama/a61-bei-alzey-in-rheinland-pfalz-86-jaehriger-geisterfahrer-auf-der-autobahn-zwei-tote-bei-falschfahrerunfall-a-515f661f-caee-4bd0-ae5b-78a2a879d1d6#ref=rss",
-            "description": "In Rheinland-Pfalz sind bei einem schweren Unfall zwei Menschen ums Leben gekommen. Ein 86-Jähriger war auf der Autobahn entgegen der Fahrtrichtung unterwegs und prallte frontal mit einem anderen Fahr",
-            "pub_date": "2026-12-20T18:32:00+00:00"
           }
         ]
       }
